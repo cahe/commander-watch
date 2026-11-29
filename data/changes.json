@@ -1,38 +1,5 @@
 [
  {
-  "at": "2026-10-30T18:17:58Z",
-  "best": {
-   "price": 299.0,
-   "shop": "wargamer"
-  },
-  "deck": "Star Trek – Federation Fleet",
-  "group": "cardtrader-400888",
-  "id": "time4magic-998",
-  "inStock": 2,
-  "kind": "soldout",
-  "price": 289.0,
-  "shop": "time4magic",
-  "status": "out_of_stock",
-  "url": "https://time4magic.pl/mtg-star-trek-federation-fleet-commander-deck"
- },
- {
-  "at": "2026-10-30T18:17:58Z",
-  "best": {
-   "price": 299.0,
-   "shop": "wargamer"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – Federation Fleet",
-  "group": "cardtrader-400888",
-  "id": "cardtrader-400888",
-  "inStock": 2,
-  "kind": "cheapest",
-  "price": 293.93,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400888"
- },
- {
   "at": "2026-10-30T22:17:54Z",
   "best": {
    "price": 150,
@@ -6327,6 +6294,23 @@
   "inStock": 6,
   "kind": "notcheapest",
   "price": 261.52,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322098"
+ },
+ {
+  "at": "2026-11-29T19:17:16Z",
+  "best": {
+   "price": 223.25,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Final Fantasy Counter Blitz",
+  "group": "cardstore-29974",
+  "id": "cardtrader-322098",
+  "inStock": 6,
+  "kind": "cheapest",
+  "price": 201.61,
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/322098"
