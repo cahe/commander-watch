@@ -605,8 +605,8 @@
  {
   "baseline": true,
   "box": "data/boxes/151470.webp",
-  "change": "price 248.83 → 248.11 zł",
-  "changedAt": "2026-11-27T14:18:05Z",
+  "change": "price 248.11 → 248.52 zł",
+  "changedAt": "2026-11-29T14:17:13Z",
   "cheapest": false,
   "deck": "kaldheim-phantom-premonition",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -616,9 +616,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/151470/show_commander-kaldheim-phantom-premonition-deck-commander-kaldheim.jpg",
   "name": "Commander: Kaldheim: Phantom Premonition\" Deck",
   "pid": 151470,
-  "price": 248.11,
+  "price": 248.52,
   "recent": [
-   248.11
+   248.52
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1782,8 +1782,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246483.webp",
-  "change": "price 352.19 → 351.17 zł",
-  "changedAt": "2026-11-27T14:18:05Z",
+  "change": "price 351.17 → 351.22 zł",
+  "changedAt": "2026-11-29T14:17:13Z",
   "cheapest": true,
   "deck": "the-lord-of-the-rings-tales-of-middle-earth-riders-of-ro",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -1794,9 +1794,9 @@
   "lowLogged": 351.17,
   "name": "Commander: The Lord of the Rings | \"Riders Of Rohan\" Commander Deck",
   "pid": 246483,
-  "price": 351.17,
+  "price": 351.22,
   "recent": [
-   351.17
+   351.22
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2742,21 +2742,20 @@
  {
   "baseline": true,
   "box": "data/boxes/322098.webp",
-  "change": "price 226.13 → 201.61 zł",
-  "changedAt": "2026-11-29T09:17:16Z",
-  "cheapest": true,
+  "change": "price 201.61 → 261.52 zł",
+  "changedAt": "2026-11-29T14:17:13Z",
+  "cheapest": false,
   "deck": "final-fantasy-counter-blitz",
   "firstSeen": "2026-10-01T09:47:49Z",
   "group": "cardstore-29974",
   "groupName": "Final Fantasy Counter Blitz",
   "id": "cardtrader-322098",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322098/show_magic-the-gathering-final-fantasy-d20-counter-blitz-commander-deck-commander-magic-the-gathering-final-fantasy.jpg",
-  "lowLogged": 201.61,
   "name": "FINAL FANTASY: \"Counter Blitz\" Commander Deck",
   "pid": 322098,
-  "price": 201.61,
+  "price": 261.52,
   "recent": [
-   201.61
+   261.52
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3081,8 +3080,8 @@
  {
   "baseline": true,
   "box": "data/boxes/352408.webp",
-  "change": "price 206.45 → 205.85 zł",
-  "changedAt": "2026-11-27T14:18:05Z",
+  "change": "price 205.85 → 205.94 zł",
+  "changedAt": "2026-11-29T14:17:13Z",
   "cheapest": true,
   "deck": "lorwyn-eclipsed-blight-curse",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3093,9 +3092,9 @@
   "lowLogged": 172.53,
   "name": "Lorwyn Eclipsed: \"Blight Curse\" Commander Deck",
   "pid": 352408,
-  "price": 205.85,
+  "price": 205.94,
   "recent": [
-   205.85
+   205.94
   ],
   "shop": "cardtrader",
   "status": "in_stock",

@@ -1,21 +1,5 @@
 [
  {
-  "at": "2026-10-30T13:17:59Z",
-  "best": {
-   "price": 429.0,
-   "shop": "cardstore"
-  },
-  "deck": "Fallout Mutant Menace",
-  "group": "cardstore-28765",
-  "id": "panmysza-4387",
-  "inStock": 2,
-  "kind": "soldout",
-  "price": 410.0,
-  "shop": "panmysza",
-  "status": "out_of_stock",
-  "url": "https://panmysza.pl/pl/p/Universes-Beyond-Fallout-Commander-Deck-Mutant-Menace/4387"
- },
- {
   "at": "2026-10-30T18:17:58Z",
   "best": {
    "price": 299.0,
@@ -6329,5 +6313,22 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/280703"
+ },
+ {
+  "at": "2026-11-29T14:17:13Z",
+  "best": {
+   "price": 223.25,
+   "shop": "panmysza"
+  },
+  "cheapest": false,
+  "deck": "Final Fantasy Counter Blitz",
+  "group": "cardstore-29974",
+  "id": "cardtrader-322098",
+  "inStock": 6,
+  "kind": "notcheapest",
+  "price": 261.52,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322098"
  }
 ]
