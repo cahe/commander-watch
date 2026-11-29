@@ -1,21 +1,5 @@
 [
  {
-  "at": "2026-10-30T08:17:23Z",
-  "best": {
-   "price": 379.99,
-   "shop": "wilczek"
-  },
-  "deck": "Star Trek – We Are the Borg",
-  "group": "cardtrader-400891",
-  "id": "wargamer-18320",
-  "inStock": 1,
-  "kind": "soldout",
-  "price": 299.0,
-  "shop": "wargamer",
-  "status": "out_of_stock",
-  "url": "https://sklep.wargamer.pl/pl/przedsprzedaz/18320-mtg-st-cd-watb.html"
- },
- {
   "at": "2026-10-30T09:17:24Z",
   "best": {
    "price": 379.99,
@@ -6384,5 +6368,100 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/370598"
+ },
+ {
+  "at": "2026-11-29T09:17:16Z",
+  "best": {
+   "price": 223.25,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Final Fantasy Counter Blitz",
+  "group": "cardstore-29974",
+  "id": "cardtrader-322098",
+  "inStock": 6,
+  "kind": "cheapest",
+  "price": 201.61,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322098"
+ },
+ {
+  "at": "2026-11-29T09:17:16Z",
+  "deck": "Innistrad Crimson Vow | \"Vampiric Bloodline",
+  "group": "cardtrader-164140",
+  "id": "cardtrader-164140",
+  "inStock": 0,
+  "kind": "notcheapest",
+  "price": 471.84,
+  "shop": "cardtrader",
+  "status": "out_of_stock",
+  "url": "https://www.cardtrader.com/en/cards/164140"
+ },
+ {
+  "at": "2026-11-29T09:17:16Z",
+  "best": {
+   "price": 599.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Tarkir – Dragonstorm Sultai Arisen",
+  "group": "cardtrader-322533",
+  "id": "cardtrader-322533",
+  "inStock": 1,
+  "kind": "notcheapest",
+  "price": 624.48,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322533"
+ },
+ {
+  "at": "2026-11-29T09:17:16Z",
+  "best": {
+   "price": 279.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Edge of Eternities “World Shaper”",
+  "group": "cardtrader-322694",
+  "id": "cardtrader-322694",
+  "inStock": 1,
+  "kind": "notcheapest",
+  "price": 315.35,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322694"
+ },
+ {
+  "at": "2026-11-29T09:17:16Z",
+  "cheapest": true,
+  "deck": "Modern Horizons 3 |\"Tricky Terrain",
+  "group": "cardtrader-279377",
+  "id": "cardtrader-279377",
+  "inStock": 0,
+  "kind": "price",
+  "old": 946.86,
+  "price": 896.27,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/279377"
+ },
+ {
+  "at": "2026-11-29T09:17:16Z",
+  "best": {
+   "price": 449.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "Bloomburrow Animated Army",
+  "group": "cardtrader-280703",
+  "id": "cardtrader-280703",
+  "inStock": 1,
+  "kind": "price",
+  "old": 392.04,
+  "price": 378.11,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/280703"
  }
 ]
