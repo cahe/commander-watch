@@ -1,22 +1,5 @@
 [
  {
-  "at": "2026-10-31T19:17:56Z",
-  "best": {
-   "price": 279.99,
-   "shop": "magiccafe"
-  },
-  "cheapest": false,
-  "deck": "Edge of Eternities “World Shaper”",
-  "group": "cardtrader-322694",
-  "id": "cardtrader-322694",
-  "inStock": 1,
-  "kind": "notcheapest",
-  "price": 307.64,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/322694"
- },
- {
   "at": "2026-10-31T20:17:54Z",
   "best": {
    "price": 215.99,
