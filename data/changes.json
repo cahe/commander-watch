@@ -6301,5 +6301,127 @@
   "shop": "magiccafe",
   "status": "in_stock",
   "url": "https://magiccafe.eu/product/the-lord-of-the-rings-tales-of-middle-earth-commander-deck-riders-of-rohan/"
+ },
+ {
+  "at": "2026-11-30T14:17:42Z",
+  "best": {
+   "price": 599.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "Tarkir – Dragonstorm Sultai Arisen",
+  "group": "cardtrader-322533",
+  "id": "cardtrader-322533",
+  "inStock": 1,
+  "kind": "cheapest",
+  "price": 449.96,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322533"
+ },
+ {
+  "at": "2026-11-30T14:17:42Z",
+  "best": {
+   "price": 223.25,
+   "shop": "panmysza"
+  },
+  "cheapest": false,
+  "deck": "Final Fantasy Counter Blitz",
+  "group": "cardstore-29974",
+  "id": "cardtrader-322098",
+  "inStock": 6,
+  "kind": "notcheapest",
+  "price": 226.3,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322098"
+ },
+ {
+  "at": "2026-11-30T14:17:42Z",
+  "best": {
+   "price": 239.99,
+   "shop": "wilczek"
+  },
+  "cheapest": false,
+  "deck": "Star Trek – Landing Party",
+  "group": "cardstore-31903",
+  "id": "cardtrader-400889",
+  "inStock": 6,
+  "kind": "notcheapest",
+  "price": 248.58,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400889"
+ },
+ {
+  "at": "2026-11-30T14:17:42Z",
+  "best": {
+   "price": 349.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Streets of New Capenna Obscura Operation",
+  "group": "cardtrader-208726",
+  "id": "cardtrader-208726",
+  "inStock": 1,
+  "kind": "notcheapest",
+  "price": 413.23,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/208726"
+ },
+ {
+  "at": "2026-11-30T14:17:42Z",
+  "best": {
+   "price": 399.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "The Lord of the Rings Tales of Middle-earth Riders of Rohan",
+  "group": "cardtrader-246483",
+  "id": "cardtrader-246483",
+  "inStock": 1,
+  "kind": "price",
+  "old": 351.17,
+  "price": 338.13,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/246483"
+ },
+ {
+  "at": "2026-11-30T14:17:42Z",
+  "best": {
+   "price": 460.75,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Star Trek Federation Fleet",
+  "group": "cardtrader-400892",
+  "id": "cardtrader-400892",
+  "inStock": 1,
+  "kind": "price",
+  "old": 361.24,
+  "price": 338.35,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400892"
+ },
+ {
+  "at": "2026-11-30T14:17:42Z",
+  "best": {
+   "price": 399.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Star Trek Klingon Fury",
+  "group": "cardtrader-400894",
+  "id": "cardtrader-400894",
+  "inStock": 1,
+  "kind": "price",
+  "old": 338.84,
+  "price": 315.99,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400894"
  }
 ]
