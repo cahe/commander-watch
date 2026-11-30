@@ -6298,5 +6298,38 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/322098"
+ },
+ {
+  "at": "2026-11-30T00:17:15Z",
+  "best": {
+   "price": 189.0,
+   "shop": "time4magic"
+  },
+  "deck": "Secrets of Strixhaven Prismari Artistry",
+  "group": "cardtrader-370596",
+  "id": "dragoneye-12369",
+  "inStock": 4,
+  "kind": "soldout",
+  "price": 144.9,
+  "shop": "dragoneye",
+  "status": "out_of_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-secrets-of-strixhaven-prismari-artistry-p-12369.html"
+ },
+ {
+  "at": "2026-11-30T00:17:15Z",
+  "best": {
+   "price": 189.0,
+   "shop": "time4magic"
+  },
+  "cheapest": true,
+  "deck": "Secrets of Strixhaven Prismari Artistry",
+  "group": "cardtrader-370596",
+  "id": "cardtrader-370596",
+  "inStock": 4,
+  "kind": "cheapest",
+  "price": 169.58,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370596"
  }
 ]
