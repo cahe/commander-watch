@@ -11,349 +11,321 @@
 <meta name="theme-color" content="#1f5f8b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap">
 <style>
-body { margin: 0; }
-/* Layout: one reading column — status strip, "new" shelf, then a filterable catalog list. */
+/* One family (Archivo) across its widths: wide and heavy for the name, condensed for prices, normal for text.
+   Colours come from the app icon: card blue, iris rust, pupil ink. Green is kept for "in stock, cheapest". */
 :root {
-  --bg: #eef1f4;
+  --bg: #edf0f3;
   --surface: #ffffff;
   --fg: #16202b;
   --muted: #5b6878;
-  --line: #d5dce4;
+  --faint: #8a95a2;
+  --line: #d8dee5;
   --accent: #1f5f8b;
   --accent-soft: #dcebf6;
+  --shelf: #1f5f8b;
+  --label: #ffffff;
+  --label-ink: #16202b;
+  --label-muted: #4d5a69;
   --new: #b4531a;
-  --dot: #d93025;
   --new-soft: #fbe9dc;
-  --ok: #2f7a4b;
+  --dot: #d93025;
+  --ok: #2a7346;
   --ok-soft: #dff1e5;
   --warn: #8a6a12;
   --warn-soft: #f6eecf;
   --off: #7a8491;
   --off-soft: #e9ecf0;
-  --font-display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-  --font-body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --shadow: rgba(22, 32, 43, .16);
+  --font: "Archivo", "Segoe UI", system-ui, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0f151c; --surface: #17202a; --fg: #e5ebf1; --muted: #93a1b1; --line: #2a3643;
-    --accent: #7fb8e0; --accent-soft: #1b3346; --new: #f0a06a; --new-soft: #3a2517;
-    --ok: #7fd09c; --ok-soft: #173424; --warn: #e4c66a; --warn-soft: #362d12; --off: #8e99a6; --off-soft: #222c37;
+    --bg: #0f151c; --surface: #161f29; --fg: #e5ebf1; --muted: #93a1b1; --faint: #687685; --line: #26323f;
+    --accent: #7fb8e0; --accent-soft: #1b3346; --shelf: #2b6e9e; --label: #eef2f6; --label-ink: #16202b; --label-muted: #4d5a69;
+    --new: #f0a06a; --new-soft: #3a2517; --ok: #7fd09c; --ok-soft: #173424; --warn: #e4c66a; --warn-soft: #362d12;
+    --off: #8e99a6; --off-soft: #222c37; --shadow: rgba(0, 0, 0, .45);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0f151c; --surface: #17202a; --fg: #e5ebf1; --muted: #93a1b1; --line: #2a3643;
-  --accent: #7fb8e0; --accent-soft: #1b3346; --new: #f0a06a; --new-soft: #3a2517;
-  --ok: #7fd09c; --ok-soft: #173424; --warn: #e4c66a; --warn-soft: #362d12; --off: #8e99a6; --off-soft: #222c37;
+  --bg: #0f151c; --surface: #161f29; --fg: #e5ebf1; --muted: #93a1b1; --faint: #687685; --line: #26323f;
+  --accent: #7fb8e0; --accent-soft: #1b3346; --shelf: #2b6e9e; --label: #eef2f6; --label-ink: #16202b; --label-muted: #4d5a69;
+  --new: #f0a06a; --new-soft: #3a2517; --ok: #7fd09c; --ok-soft: #173424; --warn: #e4c66a; --warn-soft: #362d12;
+  --off: #8e99a6; --off-soft: #222c37; --shadow: rgba(0, 0, 0, .45);
   color-scheme: dark;
 }
 * { box-sizing: border-box; }
-body { background: var(--bg); color: var(--fg); font: 15px/1.5 var(--font-body); }
-.wrap { max-width: 980px; margin: 0 auto; padding-inline: 16px; padding-block: 28px 56px; display: grid; gap: 28px; }
-header { display: grid; gap: 6px; }
-h1 { font: 800 clamp(28px, 5vw, 40px)/1.05 var(--font-display); letter-spacing: -0.02em; margin: 0; text-wrap: balance; }
-h2 { font: 600 20px/1.2 var(--font-display); margin: 0; }
-.label { font: 500 11px/1 var(--font-body); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 400 15px/1.5 var(--font); font-variant-numeric: tabular-nums; }
+button { font-family: inherit; }
+a { color: var(--accent); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 36px 20px 64px; display: grid; gap: 44px; }
+h2 { margin: 0; font: 700 21px/1.2 var(--font); font-stretch: 112.5%; }
 
-.shops { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
-.shop { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: grid; gap: 4px; min-width: 0; }
-.shop-top { display: flex; align-items: center; gap: 8px; justify-content: space-between; }
-.shop-name { font-weight: 600; }
+/* Masthead: the name, what the page is, and how the watching is going right now. */
+.mast { display: grid; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.mark { width: clamp(30px, 5vw, 46px); height: auto; flex: none; }
+h1 { margin: 0; font: 800 clamp(32px, 6.4vw, 58px)/.95 var(--font); font-stretch: 125%; letter-spacing: -.02em; }
+.lede { margin: 0; max-width: 62ch; color: var(--muted); font-size: 16px; }
+.status { margin: 0; display: flex; flex-wrap: wrap; gap: 6px 24px; font-size: 14px; }
+.status a { display: inline-flex; align-items: center; gap: 8px; }
+.status b { font-weight: 650; }
+.status a { color: var(--new); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.status:empty { display: none; }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--off); flex: none; }
 .dot.ok { background: var(--ok); } .dot.err { background: var(--new); }
-.shop-meta { font: 12px/1.4 var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
-.lastcheck { font: 13px/1.4 var(--font-mono); color: var(--muted); }
-
-section { display: grid; gap: 12px; }
-.sec-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-#st-h + .lastcheck { margin-left: auto; }
 
 /* Panels: each can be folded to its title line and moved; the layout is remembered per browser. */
-.panels { display: grid; gap: 28px; }
-.ptoggle { display: inline; padding: 0; border: 0; border-radius: 4px; background: none; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+section { display: grid; gap: 14px; }
+.panels { display: grid; gap: 44px; }
+.phead { display: flex; align-items: baseline; gap: 6px 14px; flex-wrap: wrap; min-height: 30px; }
+.count, .sum { font-size: 14px; color: var(--muted); }
+.sum b { color: var(--fg); font-weight: 600; }
+.ptoggle { display: inline; padding: 0; border: 0; background: none; color: inherit; font: inherit; font-stretch: inherit; text-align: left; cursor: pointer; }
 .ptoggle .chev { width: 14px; height: 14px; margin: 0 6px 0 -2px; vertical-align: 1px; color: var(--muted); transition: transform .2s; }
 .ptoggle:hover .chev { color: var(--fg); }
-.ptoggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .panel.closed .chev { transform: rotate(-90deg); }
 .panel.closed > :not(.phead) { display: none; }
-section.changes.closed .changes-head { padding-bottom: 12px; }
 .pctl { margin-left: auto; align-self: center; display: inline-flex; align-items: center; gap: 2px; position: relative; }
 .soundbtn + .pctl { margin-left: 0; }
-.iconbtn { display: inline-grid; place-items: center; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 6px; background: none; color: var(--muted); cursor: pointer; }
+.iconbtn { display: inline-grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 0; border-radius: 6px; background: none; color: var(--muted); cursor: pointer; }
 .iconbtn svg { width: 16px; height: 16px; }
 .iconbtn:hover:not(:disabled), .iconbtn[aria-expanded="true"] { color: var(--fg); background: var(--off-soft); }
 .iconbtn:disabled { opacity: .3; cursor: default; }
-.iconbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
-.pmenu { position: absolute; top: calc(100% + 4px); right: 0; z-index: 20; min-width: 170px; padding: 4px; display: grid; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 8px 24px rgba(0,0,0,.18); }
+.pmenu { position: absolute; top: calc(100% + 4px); right: 0; z-index: 20; min-width: 180px; padding: 4px; display: grid; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 10px 28px var(--shadow); }
 .pmenu[hidden] { display: none; }
-.pmenu button { padding: 7px 10px; border: 0; border-radius: 5px; background: none; color: var(--fg); font: 14px var(--font-body); text-align: left; cursor: pointer; }
+.pmenu button { padding: 8px 10px; border: 0; border-radius: 5px; background: none; color: var(--fg); font: 14px var(--font); text-align: left; cursor: pointer; }
 .pmenu button:hover:not(:disabled), .pmenu button:focus-visible { background: var(--accent-soft); outline: none; }
 .pmenu button:disabled { color: var(--muted); opacity: .6; cursor: default; }
-/* Phones: title and controls on the first line, the count under them. */
-@media (max-width: 640px) { .phead .count, .phead .sum { order: 5; flex-basis: 100%; margin-top: -6px; } }
-.panel.dragging .phead { border-color: var(--accent); box-shadow: 0 8px 24px rgba(0,0,0,.2); cursor: grabbing; position: relative; z-index: 2; }
+@media (max-width: 640px) { .phead .count, .phead .sum { order: 5; flex-basis: 100%; margin-top: -8px; } }
+.sheet { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
 
-.newshelf { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--new); border-radius: 8px; overflow: hidden; }
-.newgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 1px; background: var(--line); }
-.newrow { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 12px; align-items: baseline; align-content: start; padding: 9px 14px; background: var(--surface); }
-.newrow > .box { grid-row: span 2; align-self: start; }
-.newrow strong { font-weight: 600; overflow-wrap: anywhere; }
-.newrow .offers { grid-column: 2 / -1; margin-top: 0; }
-.newrow > .avail { grid-column: 1 / -1; }
-.newmore { display: block; width: 100%; padding: 9px 14px; border: 0; border-top: 1px solid var(--line); background: none; color: var(--accent); font: 500 13px var(--font-body); text-align: left; cursor: pointer; }
-.newmore:hover { text-decoration: underline; }
-.newmore:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
-.empty { background: var(--surface); border: 1px dashed var(--line); border-radius: 8px; padding: 18px; color: var(--muted); }
-
-.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.chip { font: 500 13px/1 var(--font-body); padding: 8px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
-.chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-.chip:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-input[type="search"], select { font: 14px var(--font-body); padding: 8px 10px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); }
-input[type="search"] { flex: 1 1 200px; min-width: 0; }
-
-.list { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-.item { display: grid; grid-template-columns: minmax(0, 1fr) 110px 96px 150px; gap: 12px; align-items: center; padding: 10px 14px; border-top: 1px solid var(--line); }
-.item:first-child { border-top: 0; }
-.item.head { font: 500 11px/1 var(--font-body); text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); padding-block: 10px; }
-.deck { min-width: 0; display: grid; gap: 2px; }
-.deck.boxed { grid-template-columns: auto minmax(0, 1fr); column-gap: 12px; align-items: start; }
-.deck-main { min-width: 0; display: grid; gap: 2px; }
-/* The deck box: CardTrader's picture of it, or a plain tile where CardTrader has none. */
-/* A slot as tall as an upright deck box. The picture is the box alone (check.py cuts it out of CardTrader's white),
-   scaled to fit, so angled and open boxes come out wider and shorter. */
-.box { --size: 72px; width: var(--size); height: calc(var(--size) * 1.4); flex: none; display: grid; place-items: start center; }
-.box img { max-width: 100%; max-height: 100%; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .35)); }
-.tile { display: grid; place-items: center; width: calc(var(--size) * 1.4 * .68); aspect-ratio: .68; border-radius: 4px; background: var(--off-soft); color: var(--off); }
-.tile svg { width: 50%; height: 50%; }
-.pincard .box { --size: 88px; }
-/* Phones: the box beside the name, the shops under both. */
-@media (max-width: 640px) {
-  .box { --size: 56px; }
-  /* New listings: name, date and the shops (usually one to three) all beside the box. */
-  .newrow { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "box name" "box seen" "box offers"; grid-template-rows: auto auto 1fr;
-    column-gap: 12px; row-gap: 2px; align-items: start; padding-block: 12px; }
-  .newrow > .box { grid-area: box; }
-  .newrow > strong { grid-area: name; line-height: 1.3; }
-  .newrow > .seen { grid-area: seen; }  /* not the deck list's "seen" area */
-  .newrow .offers { grid-area: offers; margin-top: 6px; }
-}
-.deck a { color: var(--fg); text-decoration: none; overflow-wrap: anywhere; }
-.deck a:hover { color: var(--accent); text-decoration: underline; }
-.deck .shoptag { font-size: 12px; color: var(--muted); }
-.price { font: 500 14px var(--font-mono); font-variant-numeric: tabular-nums; text-align: right; display: grid; justify-items: end; gap: 3px; }
-.spark { display: block; color: var(--accent); overflow: visible; }
-.spark .spark-low, .hchart .dot-low { fill: var(--ok); }
-.alertbell { display: inline-flex; vertical-align: -3px; margin-left: 6px; padding: 3px; border-radius: 50%; color: var(--accent); }
-.alertbell svg { width: 17px; height: 17px; stroke-width: 1.7; }
-.alertbell { border: 0; background: none; cursor: pointer; }
-.alertbell:hover { background: var(--accent-soft); }
-.alertbell.on svg, .alertbtn.on svg { fill: currentColor; }
-.pinbtn { display: inline-flex; vertical-align: -3px; margin-left: 2px; padding: 3px; border: 0; border-radius: 50%; background: none; color: var(--muted); cursor: pointer; }
-.pinbtn svg { width: 16px; height: 16px; }
-.pinbtn:hover { color: var(--accent); background: var(--accent-soft); }
-.pinbtn[aria-pressed="true"] { color: var(--accent); }
-.pinbtn[aria-pressed="true"] svg { fill: currentColor; }
-.pinbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.pinned { display: grid; gap: 10px; }
-.pinned[hidden] { display: none; }
-.pincard { display: grid; gap: 10px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 8px; padding: 12px 14px 14px; }
-.pincard .offers { margin-top: 0; }
-.pin-top { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: center; }
-.pin-body { min-width: 0; display: grid; gap: 10px; }
-.offer.more { border: 1px dashed var(--off); background: none; color: var(--muted); font: 500 12px/1 var(--font-body); cursor: pointer; }
-.offer.more:hover { color: var(--fg); border-color: var(--muted); }
-.offer.more:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.pin-slim { display: flex; align-items: center; gap: 8px 18px; flex-wrap: wrap; }
-.pin-title { display: flex; align-items: center; gap: 4px 8px; }
-.pin-title h2 { font-size: 18px; }
-.pin-title .alertbell { margin-left: 0; }
-.pin-price { display: flex; align-items: baseline; gap: 4px 10px; flex-wrap: wrap; }
-.pin-price b { font: 500 16px var(--font-mono); font-variant-numeric: tabular-nums; }
-.pin-slim .hbtn { margin-left: auto; }
-@media (min-width: 641px) { .pin-slim { flex-wrap: nowrap; } .pin-price { flex-wrap: nowrap; white-space: nowrap; } }
-.toast { position: fixed; left: 50%; bottom: 20px; transform: translate(-50%, 20px); max-width: min(520px, calc(100vw - 32px)); padding: 10px 14px; border-radius: 8px; background: var(--fg); color: var(--bg); font: 14px/1.4 var(--font-body); box-shadow: 0 6px 24px rgba(0,0,0,.25); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 50; }
-.toast.show { opacity: 1; transform: translate(-50%, 0); }
-.alertbtn { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--accent); font: 500 12px var(--font-body); text-decoration: none; }
-.alertbtn { background: none; cursor: pointer; }
-.alertbtn:hover { border-color: var(--accent); background: var(--accent-soft); }
-.alertpop { position: absolute; z-index: 40; width: min(320px, calc(100vw - 32px)); display: grid; gap: 8px; padding: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.25); }
-.alertpop p { margin: 0; }
-.alertpop .avail { margin-top: -4px; }
-.alertpop .hint { font-size: 13px; color: var(--muted); }
-.popbtn { display: flex; align-items: center; gap: 8px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: none; color: var(--accent); font: 500 14px var(--font-body); text-align: left; text-decoration: none; cursor: pointer; }
-.popbtn:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
-.popbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.popbtn svg { width: 16px; height: 16px; flex: none; }
-.popbtn.device { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-.popbtn.device:hover:not(:disabled) { background: var(--accent); filter: brightness(1.08); }
-.popbtn.device.on { background: var(--ok-soft); border-color: var(--ok-soft); color: var(--ok); }
-.popbtn.device.on svg { fill: currentColor; }
-.popbtn.device .off { margin-left: auto; font-size: 12px; text-decoration: underline; }
-.popbtn:disabled { cursor: progress; opacity: .75; }
-.alertbell:focus-visible, .alertbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.hbtn { padding: 2px 0; border: 0; background: none; color: var(--accent); font: 500 12px var(--font-body); cursor: pointer; }
-.hbtn:hover .spark { color: var(--fg); }
-.hbtn[aria-expanded="true"] .spark { color: var(--fg); }
-.hbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
-.item.hrow { display: block; border-top: 0; padding-top: 0; }
-.hpanel { background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px 6px; }
-.hlegend { display: flex; flex-wrap: wrap; gap: 14px; font: 12px var(--font-body); color: var(--muted); }
-.hlegend .k { display: inline-flex; align-items: center; white-space: nowrap; }
-.hlegend .k::before { content: ""; display: inline-block; flex: none; width: 14px; height: 0; margin-right: 6px; vertical-align: middle; border-top: 2px solid var(--accent); }
-.hlegend .k.ct::before { border-top: 2px dashed var(--muted); }
-.hlegend .k.low::before { width: 7px; height: 7px; border: 0; border-radius: 50%; background: var(--ok); }
-.hwrap { position: relative; }
-.hchart { display: block; width: 100%; height: auto; margin-top: 4px; }
-.hchart .grid { stroke: var(--line); }
-.hchart .axis { font: 11px var(--font-mono); fill: var(--muted); }
-.hchart .line-shops { fill: none; stroke: var(--accent); stroke-width: 2; }
-.hchart .line-ct { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 4 3; }
-.hchart .guide { stroke: var(--muted); stroke-width: 1; }
-.htip { position: absolute; top: 4px; padding: 4px 8px; border-radius: 4px; background: var(--surface); border: 1px solid var(--line); font: 12px var(--font-mono); white-space: nowrap; pointer-events: none; }
-.seen { font: 12px var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
-.pill { display: inline-block; font: 500 12px/1 var(--font-body); padding: 5px 8px; border-radius: 4px; white-space: nowrap; }
-.pill.in_stock { background: var(--ok-soft); color: var(--ok); }
-.pill.preorder { background: var(--warn-soft); color: var(--warn); }
-.pill.out_of_stock { background: var(--off-soft); color: var(--off); }
-.pill.new { background: var(--new-soft); color: var(--new); }
-.count { font: 13px var(--font-mono); color: var(--muted); }
-.kind { font: 500 11px/1 var(--font-body); text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-left: 6px; white-space: nowrap; }
-.offers { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
-.offer { display: inline-flex; gap: 6px; align-items: baseline; font: 12px/1 var(--font-body); padding: 5px 8px; border-radius: 4px; text-decoration: none; border: 1px solid transparent; }
-.offer b { font: 500 12px var(--font-mono); font-variant-numeric: tabular-nums; }
-.offer.in_stock { background: var(--ok-soft); color: var(--ok); }
-.offer.out_of_stock { background: var(--off-soft); color: var(--off); }
-.offer i { font: 500 11px/1 var(--font-body); font-style: normal; text-transform: lowercase; opacity: .85; }
-.offer.out_of_stock b { text-decoration: line-through; text-decoration-thickness: 1px; }
-.offer.best { border-color: currentColor; }
-.offer:hover { text-decoration: underline; }
-.avail { font-size: 13px; color: var(--muted); }
-section.changes { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
-.changes-head { padding: 12px 14px 0; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
-.changes-head .sum { font-size: 13px; color: var(--muted); min-width: 0; }
-.changes-head .sum b { color: var(--fg); font-weight: 600; }
-.soundbtn { margin-left: auto; align-self: center; display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--muted); font: 500 12px var(--font-body); cursor: pointer; white-space: nowrap; }
-.soundbtn:hover { color: var(--fg); border-color: var(--muted); }
-.soundbtn[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+/* Changes */
+.soundbtn { margin-left: auto; align-self: center; display: inline-flex; align-items: center; gap: 6px; padding: 5px 10px; border: 0; border-radius: 6px; background: none; color: var(--muted); font: 500 13px var(--font); cursor: pointer; white-space: nowrap; }
+.soundbtn:hover { color: var(--fg); background: var(--off-soft); }
+.soundbtn[aria-pressed="true"] { color: var(--accent); }
 .soundbtn .wave { display: none; } .soundbtn[aria-pressed="true"] .wave { display: inline; } .soundbtn[aria-pressed="true"] .mute { display: none; }
-.soundbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.changes-body { padding: 0 14px 10px; display: grid; gap: 4px; }
-.changes-body > .day:first-child { margin-top: 10px; }
-#changes-filters { padding: 12px 14px 0; gap: 6px; }
-#changes-filters .chip { font-size: 12px; padding: 6px 10px; }
-#changes-filters:not(:empty) + #changes-list > .day:first-child { margin-top: 24px; }
-/* Folded: a button on the faded edge where the hidden rows continue. Expanded: a "Show less" bar that sticks
-   to the bottom of the screen while the list is in view. */
-.changes-edge { position: relative; display: flex; justify-content: center; margin-top: -26px; padding: 0 14px 12px; }
-.changes-less { position: sticky; bottom: 0; z-index: 1; display: flex; justify-content: center; padding: 8px 14px; background: var(--surface); border-top: 1px solid var(--line); border-radius: 0 0 8px 8px; }
-.changes-edge[hidden], .changes-less[hidden] { display: none; }
-.pillbtn { padding: 6px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--accent); font: 500 13px var(--font-body); cursor: pointer; }
-.pillbtn:hover, #changes-fold:has(.peek:hover) .pillbtn { background: var(--accent-soft); border-color: var(--accent); }
-.pillbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { font: 500 13px/1 var(--font); padding: 7px 11px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--fg); border-color: var(--fg); color: var(--surface); }
+#changes-filters { padding: 14px 16px 0; gap: 6px; }
 #changes-filters:empty { display: none; }
-/* Folded, the next earlier change peeks out under the latest ones and fades away; clicking it expands. */
+.changes-body { padding: 0 16px 12px; display: grid; }
+.day { font: 600 13px/1 var(--font); color: var(--muted); margin: 18px 0 6px; }
+.changes-body > .day:first-child { margin-top: 16px; }
+.change { display: grid; grid-template-columns: 52px 148px minmax(0, 1fr); gap: 14px; align-items: start; padding: 9px 0; border-top: 1px solid var(--line); }
+.change .when { font-size: 13px; line-height: 1.6; color: var(--muted); }
+.change .what { font-size: 15px; line-height: 1.45; min-width: 0; overflow-wrap: anywhere; }
+.change .what a { color: var(--fg); font-weight: 600; text-decoration: none; }
+.change .what a:hover { color: var(--accent); text-decoration: underline; }
+.change .num { font-weight: 500; white-space: nowrap; }
+.change .num.gone { color: var(--muted); text-decoration: line-through; }
+.change .num.down { color: var(--ok); } .change .num.upc { color: var(--new); }
+.change .ctx { font-size: 13px; color: var(--muted); margin-top: 1px; }
+.change .ctx.good { color: var(--ok); }
+.change.unseen { position: relative; }
+.change.unseen::before { content: ""; position: absolute; left: -11px; top: 16px; width: 6px; height: 6px; border-radius: 50%; background: var(--dot); }
+.change.unseen .when { color: var(--fg); font-weight: 600; }
+/* What happened: a coloured mark and a word, no badge. */
+.tag { display: inline-flex; align-items: center; gap: 8px; font: 600 13px/1.6 var(--font); color: var(--muted); white-space: nowrap; }
+.tag::before { content: ""; width: 8px; height: 8px; border-radius: 2px; background: currentColor; flex: none; }
+.tag.ok { color: var(--ok); } .tag.warn { color: var(--warn); } .tag.new, .tag.up { color: var(--new); } .tag.accent { color: var(--accent); }
+.tag.off { color: var(--off); }
+.tag.off::before { background: none; box-shadow: inset 0 0 0 1.5px currentColor; }
+.empty { padding: 18px; color: var(--muted); }
+.changes-edge { position: relative; display: flex; justify-content: center; margin-top: -26px; padding: 0 16px 14px; }
+.changes-less { position: sticky; bottom: 0; z-index: 1; display: flex; justify-content: center; padding: 8px 16px; background: var(--surface); border-top: 1px solid var(--line); border-radius: 0 0 10px 10px; }
+.changes-edge[hidden], .changes-less[hidden] { display: none; }
+.pillbtn { padding: 7px 14px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--accent); font: 500 13px var(--font); cursor: pointer; }
+.pillbtn:hover, #changes-fold:has(.peek:hover) .pillbtn { background: var(--accent-soft); border-color: var(--accent); }
 .peek { max-height: 52px; overflow: hidden; cursor: pointer; -webkit-mask-image: linear-gradient(#000, transparent); mask-image: linear-gradient(#000, transparent); }
 .peek > * { pointer-events: none; user-select: none; }
 .peek:hover { -webkit-mask-image: linear-gradient(#000 30%, transparent); mask-image: linear-gradient(#000 30%, transparent); }
-.change.unseen { position: relative; }
-.change.unseen::before { content: ""; position: absolute; left: -9px; top: 15px; width: 6px; height: 6px; border-radius: 50%; background: var(--dot); }
-.change.unseen .when { color: var(--fg); font-weight: 600; }
-.changes .day { font: 500 11px/1 var(--font-body); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 14px 0 4px; }
-.change { display: grid; grid-template-columns: 44px 150px minmax(0, 1fr); gap: 12px; align-items: start; padding: 8px 0; border-top: 1px solid var(--line); }
-.change .when { font: 12px/1.6 var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
-.change .what { font-size: 14px; line-height: 1.45; min-width: 0; overflow-wrap: anywhere; }
-.change .what a { color: var(--fg); font-weight: 600; text-decoration: none; }
-.change .what a:hover { color: var(--accent); text-decoration: underline; }
-.change .num { font: 500 13px var(--font-mono); font-variant-numeric: tabular-nums; }
-.change .num.gone { color: var(--muted); text-decoration: line-through; }
-.change .num.down { color: var(--ok); } .change .num.upc { color: var(--new); }
-.change .ctx { font-size: 13px; color: var(--muted); margin-top: 2px; }
-.change .ctx.good { color: var(--ok); }
-.tag { display: inline-block; font: 500 12px/1 var(--font-body); padding: 5px 8px; border-radius: 4px; white-space: nowrap; background: var(--off-soft); color: var(--off); }
-.tag.ok { background: var(--ok-soft); color: var(--ok); } .tag.warn { background: var(--warn-soft); color: var(--warn); }
-.tag.new, .tag.up { background: var(--new-soft); color: var(--new); } .tag.accent { background: var(--accent-soft); color: var(--accent); }
 @media (max-width: 640px) {
   .change { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "tag when" "what what"; row-gap: 4px; }
   .change > span:nth-child(2) { grid-area: tag; } .change .when { grid-area: when; text-align: right; } .change .what { grid-area: what; }
 }
 
-/* Narrow windows: price, availability and first seen stack in one column beside the deck, so the deck keeps its room. */
-@media (min-width: 641px) and (max-width: 900px) {
-  .item { grid-template-columns: minmax(0, 1fr) 150px; grid-template-areas: "deck price" "deck status" "deck seen"; grid-template-rows: auto auto 1fr; align-items: start; row-gap: 4px; }
-  .item.head { display: none; }
-  .deck { grid-area: deck; } .price { grid-area: price; } .st { grid-area: status; text-align: right; } .seen { grid-area: seen; text-align: right; }
-}
-/* Phones: the box beside the name, best price (with the alert and pin buttons at the end of its line) and
-   availability; under them the shops as a two-column price list. */
-.offer.fold { display: none; }
+/* New listings: deck boxes standing on a shelf, each with a shelf-edge label that gives the cheapest shop. */
+.shelf { --cols: 6; --zone: 150px; display: grid; grid-template-columns: repeat(var(--cols), minmax(0, 1fr)); row-gap: 30px; }
+.slot { display: grid; grid-template-rows: var(--zone) auto; justify-items: center; align-content: start; padding-inline: 10px; min-width: 0; text-align: center; }
+.slot-box { display: flex; align-items: flex-end; justify-content: center; width: 100%; height: 100%; padding: 0 0 1px; border: 0; background: none; cursor: pointer; }
+.slot-box .box { --size: calc(var(--zone) / 1.4); place-items: end center; }
+.slot-box .box img { filter: drop-shadow(0 5px 5px var(--shadow)); transition: transform .15s; }
+.slot-box:hover .box img { transform: translateY(-3px); }
+.slot-box .tile { background: none; border: 1.5px dashed var(--line); }
+.plank { justify-self: stretch; margin-inline: -10px; height: 12px; background: var(--shelf); box-shadow: inset 0 -3px 0 rgba(0, 0, 0, .2); }
+.pricetag { display: grid; justify-items: center; min-width: 92px; padding: 5px 10px 6px; background: var(--label); color: var(--label-ink); border-radius: 0 0 4px 4px; box-shadow: 0 2px 5px var(--shadow); text-decoration: none; }
+.pricetag b { font: 700 20px/1.15 var(--font); font-stretch: 75%; }
+.pricetag span { font-size: 12px; line-height: 1.3; color: var(--label-muted); }
+a.pricetag:hover b { text-decoration: underline; text-decoration-thickness: 2px; }
+.pricetag.none b { color: var(--label-muted); font-size: 16px; }
+.slot-name { margin-top: 10px; font-weight: 600; font-size: 14px; line-height: 1.3; overflow-wrap: anywhere; }
+.slot-meta { font-size: 12px; color: var(--muted); }
+.newmore { justify-self: start; padding: 6px 0; border: 0; background: none; color: var(--accent); font: 500 14px var(--font); cursor: pointer; }
+.newmore:hover { text-decoration: underline; }
+@media (max-width: 900px) { .shelf { --cols: 4; } }
 @media (max-width: 640px) {
-  .item { grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "box name name" "box price acts" "box status status" "offers offers offers" "seen seen seen";
-    column-gap: 12px; row-gap: 4px; align-items: center; padding-block: 14px; }
-  .item.head { display: none; }
-  .item > .deck:not(.boxed) { grid-column: 1 / -1; }
-  .deck.boxed, .deck.boxed .deck-main, .deck.boxed .deck-title { display: contents; }
-  .deck.boxed .box { grid-area: box; align-self: start; }
-  .deck-title > :first-child { grid-area: name; line-height: 1.3; }
-  .deck-title .acts { grid-area: acts; display: flex; }
-  .acts .alertbell, .acts .pinbtn { margin: -4px 0; padding: 7px; }
-  .price { grid-area: price; min-width: 0; grid-template-columns: auto minmax(0, 96px); align-items: center; gap: 10px; font-size: 15px; text-align: left; }
-  .price .hbtn { min-width: 0; }
-  .price .spark { width: 100%; height: auto; }  /* narrower screens: the sparkline shrinks rather than run under the buttons */
-  .st { grid-area: status; align-self: start; font-size: 12px; }
-  .seen { grid-area: seen; text-align: right; }
-  .seen.old { display: none; }
-  .deck.boxed .offers { grid-area: offers; margin-top: 8px; }
-
-  .item .offers, .newrow .offers { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
-  :is(.item, .newrow) .offer { display: flex; justify-content: space-between; gap: 6px; padding: 7px 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0;
-    background: none; color: var(--fg); white-space: nowrap; }
-  :is(.item, .newrow) .offer i { display: none; }  /* green price or struck-through grey says it */
-  :is(.item, .newrow) .offer.in_stock b { color: var(--ok); }
-  :is(.item, .newrow) .offer.out_of_stock { color: var(--muted); }
-  :is(.item, .newrow) .offer.best { margin-inline: -8px; padding-inline: 8px; border-radius: 4px; border-bottom-color: transparent; background: var(--ok-soft); font-weight: 700; }
-  :is(.item, .newrow) .offer.best b { font-weight: 700; }
-  :is(.item, .newrow) .offers:not(.all) > .extra { display: none; }
-  :is(.item, .newrow) .offer.fold { grid-column: 1 / -1; display: flex; justify-content: flex-start; padding-top: 9px; border-bottom: 0; color: var(--accent); font-size: 12px; }
-
-  @media (max-width: 360px) { .item .offers { grid-template-columns: 1fr; } }  /* "CardTrader ≈ 216,91 zł" needs ~150px a column */
-  /* New listings: one short list beside the box, each price right after its shop, no rules between them. */
-  .newrow .offers { grid-template-columns: 1fr; }
-  .newrow > .seen { text-align: left; }
-  .newrow .offer { justify-content: flex-start; gap: 8px; padding: 2px 0; border-bottom: 0; }
-  .newrow .offer.fold { padding-top: 4px; }
-
-  /* Filters: shops scroll in one line, search full width, the two selects share a row. */
-  #shopchips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; }
-  #shopchips::-webkit-scrollbar { display: none; }
-  #shopchips .chip { flex: none; }
-  #q { flex: 1 1 100%; }
-  #status, #sort { flex: 1 1 0; min-width: 0; }
+  .shelf { --cols: 3; --zone: 112px; row-gap: 24px; }
+  .slot { padding-inline: 6px; }
+  .plank { margin-inline: -6px; height: 10px; }
+  .pricetag { min-width: 0; width: 100%; padding-inline: 4px; }
+  .pricetag b { font-size: 17px; }
+  .slot-name { font-size: 13px; }
 }
-@media (prefers-reduced-motion: no-preference) { .chip { transition: background .15s, color .15s; } }
+
+/* Deck rows (pinned and the full list): box, name and buttons, the shops' prices, and the best price on the right. */
+input[type="search"], select { font: 15px var(--font); padding: 9px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); }
+#q { flex: 1 1 260px; min-width: 0; }
+.row { display: grid; grid-template-columns: auto minmax(0, 1fr) 176px; grid-template-areas: "box title price" "box prices price"; grid-template-rows: auto 1fr;
+  column-gap: 18px; row-gap: 8px; padding: 16px 18px; border-top: 1px solid var(--line); }
+.row:first-child { border-top: 0; }
+.row.note { display: block; color: var(--muted); }
+.row > .box { grid-area: box; }
+.row-title { grid-area: title; display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; min-width: 0; }
+.row-title .name { font-weight: 650; font-size: 16px; line-height: 1.3; overflow-wrap: anywhere; }
+.kind { font-size: 13px; font-weight: 600; color: var(--accent); white-space: nowrap; }
+.acts { display: inline-flex; margin-left: -4px; }
+.box { --size: 72px; width: var(--size); height: calc(var(--size) * 1.4); flex: none; display: grid; place-items: start center; }
+.box img { max-width: 100%; max-height: 100%; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .35)); }
+.tile { display: grid; place-items: center; width: calc(var(--size) * 1.4 * .68); aspect-ratio: .68; border-radius: 4px; background: var(--off-soft); color: var(--off); }
+.tile svg { width: 50%; height: 50%; }
+/* Shop prices as a price list: shop, a faint leader, price. Sold-out shops wait behind a button. */
+.prices { grid-area: prices; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 212px)); gap: 0 28px; align-content: start; }
+.sp { display: flex; align-items: baseline; gap: 8px; padding: 3px 0; color: var(--fg); text-decoration: none; font-size: 14px; white-space: nowrap; min-width: 0; }
+.sp .lead { flex: 1; min-width: 10px; border-bottom: 1px dotted var(--line); transform: translateY(-4px); }
+.sp b { font-weight: 500; }
+.sp:hover .shop { text-decoration: underline; }
+.sp.best .shop { font-weight: 600; }
+.sp.best b { color: var(--ok); font-weight: 700; }
+.sp.out_of_stock { color: var(--faint); }
+.sp.out_of_stock b { text-decoration: line-through; text-decoration-thickness: 1px; }
+.prices:not(.all) > .extra { display: none; }
+.sp-more { grid-column: 1 / -1; justify-self: start; margin-top: 2px; padding: 3px 0; border: 0; background: none; color: var(--accent); font: 500 13px var(--font); cursor: pointer; }
+.sp-more:hover { text-decoration: underline; }
+.row-price { grid-area: price; display: grid; justify-items: end; align-content: start; gap: 1px; text-align: right; }
+.buy { display: grid; justify-items: inherit; color: var(--fg); text-decoration: none; }
+a.buy:hover .big, a.buy:hover .where { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+a.buy:hover .where { color: var(--accent); }
+.big { font: 700 26px/1.1 var(--font); font-stretch: 80%; }
+.where { font-size: 14px; }
+.avail { font-size: 13px; color: var(--muted); }
+.fresh { font-size: 13px; font-weight: 600; color: var(--new); }
+.hbtn { margin-top: 6px; padding: 2px 0; border: 0; background: none; color: var(--accent); cursor: pointer; }
+.hbtn:hover .spark, .hbtn[aria-expanded="true"] .spark { color: var(--fg); }
+.spark { display: block; color: var(--accent); overflow: visible; }
+.spark .spark-low, .hchart .dot-low { fill: var(--ok); }
+.hrow { grid-column: 1 / -1; margin-top: 8px; }
+.alertbell, .pinbtn { display: inline-flex; padding: 5px; border: 0; border-radius: 50%; background: none; cursor: pointer; }
+.alertbell { color: var(--accent); }
+.alertbell svg { width: 17px; height: 17px; stroke-width: 1.7; }
+.alertbell:hover, .pinbtn:hover { background: var(--accent-soft); }
+.alertbell.on svg, .alertbtn.on svg { fill: currentColor; }
+.pinbtn { color: var(--muted); }
+.pinbtn svg { width: 16px; height: 16px; }
+.pinbtn:hover, .pinbtn[aria-pressed="true"] { color: var(--accent); }
+.pinbtn[aria-pressed="true"] svg { fill: currentColor; }
+.pinned .list { border-top: 3px solid var(--accent); }
+.pinned .box { --size: 84px; }
+.pinned[hidden] { display: none; }
+/* Narrow windows: the price column under the name. */
+@media (min-width: 641px) and (max-width: 820px) {
+  .row { grid-template-columns: auto minmax(0, 1fr) 140px; }
+  .big { font-size: 22px; }
+}
+@media (max-width: 640px) {
+  .wrap { padding: 22px 16px 48px; gap: 36px; }
+  .panels { gap: 36px; }
+  .status { gap: 4px 18px; }
+  .row { grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "box title" "box price" "prices prices"; grid-template-rows: auto 1fr auto;
+    column-gap: 14px; row-gap: 4px; padding: 14px; }
+  .box, .pinned .box { --size: 56px; }
+  .row-price { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: flex-start; gap: 0 10px; text-align: left; }
+  .big { font-size: 22px; }
+  .row-price .hbtn { margin: 0 0 0 auto; align-self: center; }
+  .row-price .buy, .row-price .avail, .row-price .fresh { flex-basis: 100%; }
+  .row-price .buy { order: 1; justify-items: start; flex-basis: auto; flex: 1; }
+  .row-price .hbtn { order: 2; } .row-price .avail { order: 4; } .row-price .fresh { order: 5; }
+  .prices { margin-top: 10px; grid-template-columns: minmax(0, 1fr); }
+  .sp { padding: 5px 0; }
+  #q { flex-basis: 100%; }
+  #shop, #status, #sort { flex: 1 1 0; min-width: 0; font-size: 14px; padding-inline: 8px; }
+}
+
+/* Shops: a plain list at the end; a shop that stops answering is also named in the masthead. */
+.shoplist { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); column-gap: 28px; }
+.shoplist li { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); min-width: 0; }
+.shoplist a { color: var(--fg); font-weight: 600; text-decoration: none; }
+.shoplist a:hover { color: var(--accent); text-decoration: underline; }
+.shoplist .n { margin-left: auto; font-size: 13px; color: var(--muted); text-align: right; }
+.shoplist .err .n { color: var(--new); }
+
+/* Price history chart */
+.hpanel { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px 6px; }
+.hlegend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--muted); }
+.hlegend .k { display: inline-flex; align-items: center; white-space: nowrap; }
+.hlegend .k::before { content: ""; display: inline-block; flex: none; width: 14px; height: 0; margin-right: 6px; border-top: 2px solid var(--accent); }
+.hlegend .k.ct::before { border-top: 2px dashed var(--muted); }
+.hlegend .k.low::before { width: 7px; height: 7px; border: 0; border-radius: 50%; background: var(--ok); }
+.hwrap { position: relative; }
+.hchart { display: block; width: 100%; height: auto; margin-top: 4px; }
+.hchart .grid { stroke: var(--line); }
+.hchart .axis { font: 11px var(--font); fill: var(--muted); }
+.hchart .line-shops { fill: none; stroke: var(--accent); stroke-width: 2; }
+.hchart .line-ct { fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 4 3; }
+.hchart .guide { stroke: var(--muted); stroke-width: 1; }
+.htip { position: absolute; top: 4px; padding: 4px 8px; border-radius: 4px; background: var(--surface); border: 1px solid var(--line); font-size: 12px; white-space: nowrap; pointer-events: none; }
+
+/* Alerts popover and toast */
+.alertbtn { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 999px; background: none; color: var(--accent); font: 500 13px var(--font); cursor: pointer; }
+.alertbtn:hover { border-color: var(--accent); background: var(--accent-soft); }
+.alertpop { position: absolute; z-index: 40; width: min(320px, calc(100vw - 32px)); display: grid; gap: 8px; padding: 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 12px 32px var(--shadow); }
+.alertpop p { margin: 0; }
+.alertpop .avail { margin-top: -4px; }
+.alertpop .hint { font-size: 13px; color: var(--muted); }
+.popbtn { display: flex; align-items: center; gap: 8px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: none; color: var(--accent); font: 500 14px var(--font); text-align: left; text-decoration: none; cursor: pointer; }
+.popbtn:hover:not(:disabled) { border-color: var(--accent); background: var(--accent-soft); }
+.popbtn svg { width: 16px; height: 16px; flex: none; }
+.popbtn.device { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.popbtn.device:hover:not(:disabled) { background: var(--accent); filter: brightness(1.08); }
+.popbtn.device.on { background: var(--ok-soft); border-color: var(--ok-soft); color: var(--ok); }
+.popbtn.device.on svg { fill: currentColor; }
+.popbtn.device .off { margin-left: auto; font-size: 12px; text-decoration: underline; }
+.popbtn:disabled { cursor: progress; opacity: .75; }
+.toast { position: fixed; left: 50%; bottom: 20px; transform: translate(-50%, 20px); max-width: min(520px, calc(100vw - 32px)); padding: 10px 14px; border-radius: 8px; background: var(--fg); color: var(--bg); font: 14px/1.4 var(--font); box-shadow: 0 6px 24px var(--shadow); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 50; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+@media (prefers-reduced-motion: reduce) { .slot-box .box img, .ptoggle .chev, .toast { transition: none; } }
 </style>
 
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <span class="label">Magic: The Gathering · Polish shops</span>
-    <h1>Commander Watch</h1>
+  <header class="mast">
+    <div class="brand">
+      <svg class="mark" viewBox="12 4 40 56" aria-hidden="true"><rect x="12" y="4" width="40" height="56" rx="7" fill="#1f5f8b"/><path d="M17 32 Q32 16 47 32 Q32 48 17 32 Z" fill="#fff"/><circle cx="32" cy="32" r="7" fill="#b4531a"/><circle cx="32" cy="32" r="3" fill="#16202b"/></svg>
+      <h1>Commander Watch</h1>
+    </div>
+    <p class="lede">Prices and stock of Magic: The Gathering Commander decks in Polish shops and on CardTrader, checked every hour.</p>
+    <p class="status" id="statusline"><span id="stat-stock">Loading decks…</span><span id="lastcheck"></span><a id="stat-fail" href="#shops" hidden></a></p>
   </header>
 
-  <section class="pinned" id="pinned" aria-label="Pinned deck" hidden></section>
+  <section class="pinned" id="pinned" aria-labelledby="pin-h" hidden>
+    <div class="phead"><h2 id="pin-h">Pinned</h2></div>
+    <div class="list sheet" id="pinlist" role="list"></div>
+  </section>
 
   <div class="panels" id="panels">
-  <section class="changes panel" data-panel="changes" aria-labelledby="changes-h">
-    <div class="changes-head phead"><h2 id="changes-h">Changes</h2><span class="sum" id="changes-sum">Loading…</span>
+  <section class="panel" data-panel="changes" aria-labelledby="changes-h">
+    <div class="phead"><h2 id="changes-h">Changes</h2><span class="sum" id="changes-sum">Loading…</span>
       <button class="soundbtn" id="sound" type="button" aria-pressed="false" title="Play a sound when a deck is back in stock, new, or the new cheapest option">
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M3 6h2.5L9 3v10L5.5 10H3z"/><path class="wave" d="M11.5 5.5a3.5 3.5 0 0 1 0 5M13.5 3.5a6.5 6.5 0 0 1 0 9"/><path class="mute" d="M11.5 6l4 4M15.5 6l-4 4"/>
         </svg><span>Sound off</span></button></div>
-    <div id="changes-fold">
+    <div id="changes-fold" class="sheet">
       <div class="controls" id="changes-filters" role="group" aria-label="Filter changes"></div>
       <div class="changes-body" id="changes-list"></div>
       <div class="changes-edge" id="changes-edge" hidden><button class="pillbtn" id="changes-more" type="button" aria-controls="changes-list" aria-expanded="false"></button></div>
@@ -362,19 +334,19 @@ section.changes { background: var(--surface); border: 1px solid var(--line); bor
   </section>
 
   <section class="panel" data-panel="new" aria-labelledby="new-h">
-    <div class="sec-head phead"><h2 id="new-h">New listings</h2><span class="count" id="newcount"></span></div>
-    <div id="newshelf" class="newshelf"></div>
+    <div class="phead"><h2 id="new-h">New listings</h2><span class="count" id="newcount"></span></div>
+    <div id="newshelf"></div>
   </section>
 
   <section class="panel" data-panel="decks" aria-labelledby="cat-h">
-    <div class="sec-head phead"><h2 id="cat-h">All tracked decks</h2><span class="count" id="catcount"></span></div>
-    <div class="controls" id="shopchips" role="group" aria-label="Filter by shop"></div>
+    <div class="phead"><h2 id="cat-h">All decks</h2><span class="count" id="catcount"></span></div>
     <div class="controls">
       <input type="search" id="q" placeholder="Search a deck, e.g. Multiverse Reforged" aria-label="Search decks">
+      <select id="shop" aria-label="Filter by shop"><option value="">All shops</option></select>
       <select id="status" aria-label="Filter by availability">
         <option value="">Any availability</option>
         <option value="in_stock" selected>In stock</option>
-        <option value="out_of_stock">Out of stock</option>
+        <option value="out_of_stock">Sold out</option>
       </select>
       <select id="sort" aria-label="Sort">
         <option value="seen">Newest first</option>
@@ -382,13 +354,13 @@ section.changes { background: var(--surface); border: 1px solid var(--line); bor
         <option value="name">Name A–Z</option>
       </select>
     </div>
-    <div class="list" id="list" role="table" aria-label="Tracked decks"></div>
+    <div class="list sheet" id="list" role="list" aria-label="Tracked decks"></div>
   </section>
   </div>
 
-  <section aria-labelledby="st-h">
-    <div class="sec-head"><h2 id="st-h">Shops</h2><span class="lastcheck" id="lastcheck">Checked hourly</span></div>
-    <div class="shops" id="shops"></div>
+  <section id="shops" aria-labelledby="st-h">
+    <div class="phead"><h2 id="st-h">Shops</h2><span class="count" id="shopcount"></span></div>
+    <ul class="shoplist" id="shoplist"></ul>
   </section>
 </div>
 
@@ -551,11 +523,15 @@ function showDeck(url) {
   const g = m && groupDecks().find(x => deckKey(x) === m[1]);
   if (!g) return;
   history.replaceState(null, "", location.pathname + location.search);
-  state.q = g.name; state.status = ""; state.shop = ""; state.openHistory = g.name;
-  $("q").value = g.name; $("status").value = "";
+  revealDeck(g);
+}
+// Narrows the deck list to one deck, with its price chart open, and scrolls to it.
+function revealDeck(g, smooth) {
+  state.q = g.name; state.status = ""; state.shop = ""; state.openHistory = deckKey(g) || g.name;
+  $("q").value = g.name; $("status").value = ""; $("shop").value = "";
   if (layout.closed.includes("decks")) { layout.closed = layout.closed.filter(p => p !== "decks"); saveLayout(); applyLayout(); }
-  renderChips(); renderList();
-  $("list").closest("section").scrollIntoView({ block: "start" });
+  renderList();
+  $("list").closest("section").scrollIntoView({ block: "start", behavior: smooth && !calmMotion() ? "smooth" : "auto" });
 }
 let toastTimer = null;
 function toast(text) {
@@ -571,7 +547,6 @@ const shownStatus = (s) => (s === "preorder" ? "in_stock" : STATUS_LABEL[s] ? s 
 const state = { decks: [], meta: null, changes: null, changeFilter: "", shop: "", q: "", status: "in_stock", sort: "seen" };
 const $ = (id) => document.getElementById(id);
 const pln = new Intl.NumberFormat("pl-PL", { style: "currency", currency: "PLN" });
-const dfmt = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric" });
 const tfmt = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
 
 function el(tag, attrs = {}, ...kids) {
@@ -583,27 +558,43 @@ function el(tag, attrs = {}, ...kids) {
   return e;
 }
 function safeUrl(u) { try { const x = new URL(u); return x.protocol === "https:" ? x.href : "#"; } catch { return "#"; } }
-function pill(s) { return el("span", { class: "pill " + (STATUS_LABEL[s] ? s : "out_of_stock"), text: STATUS_LABEL[s] || "Unknown" }); }
-function fmtDate(iso) { const d = new Date(iso); return isNaN(d) ? "—" : dfmt.format(d); }
 
+// Shops at the end of the page, and the masthead's status line: decks in stock, and any shop that stopped answering.
 function renderShops() {
-  const box = $("shops"); box.replaceChildren();
+  const box = $("shoplist"); box.replaceChildren();
   const m = state.meta?.shops || {};
+  const failing = [];
   for (const [key, s] of Object.entries(SHOPS)) {
     const info = m[key] || {};
     const n = state.decks.filter(d => d.shop === key).length;
-    const failing = (info.failStreak || 0) > 0;
-    const dot = el("span", { class: "dot " + (state.meta ? (failing ? "err" : "ok") : ""), "aria-hidden": "true" });
-    const status = !state.meta ? "Not checked yet" : failing ? `Unreachable for the last ${info.failStreak} check${info.failStreak > 1 ? "s" : ""}` : "Reachable";
-    box.append(el("div", { class: "shop" },
-      el("div", { class: "shop-top" }, el("a", { class: "shop-name", href: s.home, target: "_blank", rel: "noopener", text: s.name, style: "color:inherit" }), dot),
-      el("span", { class: "shop-meta", text: n + (n === 1 ? " deck · " : " decks · ") + status })
-    ));
+    const streak = info.failStreak || 0;
+    if (streak) failing.push([s.name, streak]);
+    const status = !state.meta ? "not checked yet" : streak ? `not answering for ${streak} ${streak === 1 ? "check" : "checks"}` : "";
+    box.append(el("li", { class: streak ? "err" : "" },
+      el("span", { class: "dot " + (state.meta ? (streak ? "err" : "ok") : ""), "aria-hidden": "true" }),
+      el("a", { href: s.home, target: "_blank", rel: "noopener", text: s.name }),
+      el("span", { class: "n", text: `${n} ${n === 1 ? "listing" : "listings"}` + (status ? `, ${status}` : "") })));
+  }
+  $("shopcount").textContent = state.meta ? `${Object.keys(SHOPS).length - failing.length} of ${Object.keys(SHOPS).length} answering` : "";
+  if (!state.decks.length) return;
+  const listed = groupDecks().filter(g => g.offers.some(o => !SHOPS[o.shop]?.extra));
+  const inStock = listed.filter(g => g.offers.some(orderable)).length;
+  $("stat-stock").replaceChildren(el("b", { text: `${inStock} of ${listed.length}` }), " decks in stock");
+  const fail = $("stat-fail");
+  fail.hidden = !failing.length;
+  fail.replaceChildren(el("span", { class: "dot err", "aria-hidden": "true" }),
+    failing.length === 1 ? `${failing[0][0]} isn't answering` : `${failing.length} shops aren't answering`);
+  // Until the last run's time is known (GitHub API, on the live page), the newest data says how fresh it is.
+  if (!$("lastcheck").dataset.run) {
+    const newest = state.decks.reduce((m, d) => (String(d.changedAt || "") > m ? String(d.changedAt) : m), "");
+    $("lastcheck").textContent = newest ? `Last change ${tfmt.format(new Date(newest))}` : "";
   }
 }
 
-// New listings: one compact row per deck (a deck several shops added counts once), latest first.
-const NEW_SHOWN = () => matchMedia("(max-width: 640px)").matches ? 3 : 6;  // one column on phones, two of three on wide screens
+// New listings: deck boxes on a shelf, latest first (a deck several shops added counts once). The label under
+// each box gives the cheapest shop that has it; the box shows the deck in the list below.
+const SHELF_COLS = () => matchMedia("(max-width: 640px)").matches ? 3 : matchMedia("(max-width: 900px)").matches ? 4 : 6;
+const shortDate = (iso) => { const d = new Date(iso); return isNaN(d) ? "" : shortDay.format(d); };
 function renderNew() {
   const decks = new Map();
   for (const d of state.decks.filter(d => !d.baseline)) {
@@ -616,34 +607,41 @@ function renderNew() {
   const shelf = $("newshelf"); shelf.replaceChildren();
   $("newcount").textContent = rows.length ? `${rows.length} ${rows.length === 1 ? "deck" : "decks"} since tracking started` : "";
   if (!rows.length) {
-    shelf.append(el("div", { class: "newrow" }, el("span", { class: "avail", text: "Nothing new yet. When a shop adds a Commander deck it hasn't listed before, it shows up here within the hour." })));
+    shelf.append(el("p", { class: "avail", text: "Nothing new yet. When a shop adds a Commander deck it hasn't listed before, it shows up here within the hour." }));
     return;
   }
-  const grid = el("div", { class: "newgrid" });
-  shelf.append(grid);
-  const limit = NEW_SHOWN();
-  for (const g of state.newAll ? rows : rows.slice(0, limit)) {
-    const items = g.items.sort((a, b) => (a.price ?? 1e9) - (b.price ?? 1e9));
-    const offers = foldOffers(offerChips({ offers: items }), items, null, "new:" + g.key, renderNew);
-    grid.append(el("div", { class: "newrow" }, deckBox(state.decks.filter(d => (d.group || d.id) === g.key)), el("strong", { text: g.name }), el("span", { class: "seen", text: fmtDate(g.at) }), offers));
+  const cols = SHELF_COLS();
+  const grid = el("div", { class: "shelf", role: "list" });
+  for (const g of state.newAll ? rows : rows.slice(0, cols)) {
+    const offers = state.decks.filter(d => (d.group || d.id) === g.key).sort((a, b) => (a.price ?? 1e9) - (b.price ?? 1e9));
+    const best = offers.find(o => orderable(o) && typeof o.price === "number");
+    const boxBtn = el("button", { class: "slot-box", type: "button", "aria-label": `Show ${g.name} in the deck list` }, deckBox(offers));
+    boxBtn.addEventListener("click", () => { const x = groupDecks().find(x => x.offers.some(o => (o.group || o.id) === g.key)); if (x) revealDeck(x, true); });
+    const tag = best
+      ? el("a", { class: "pricetag", href: safeUrl(best.url), target: "_blank", rel: "noopener", title: `Cheapest in stock, at ${shopName(best.shop)}` },
+          el("b", { text: money(best.shop, best.price) }), el("span", { text: shopName(best.shop) }))
+      : el("span", { class: "pricetag none" }, el("b", { text: "Sold out" }), el("span", { text: `at ${offers.length} ${offers.length === 1 ? "shop" : "shops"}` }));
+    grid.append(el("div", { class: "slot", role: "listitem" }, boxBtn, el("span", { class: "plank", "aria-hidden": "true" }), tag,
+      el("strong", { class: "slot-name", text: g.name }),
+      el("span", { class: "slot-meta", text: `Listed ${shortDate(g.at)}` })));
   }
-  if (rows.length > limit) {
+  shelf.append(grid);
+  if (rows.length > cols) {
     const more = el("button", { class: "newmore", type: "button", "aria-expanded": String(!!state.newAll),
-      text: state.newAll ? "Show fewer" : `Show all ${rows.length} decks` });
+      text: state.newAll ? "Show fewer" : `Show all ${rows.length}` });
     more.addEventListener("click", () => { state.newAll = !state.newAll; renderNew(); });
     shelf.append(more);
   }
 }
+let shelfCols = SHELF_COLS();
+addEventListener("resize", () => { if (SHELF_COLS() !== shelfCols) { shelfCols = SHELF_COLS(); renderNew(); } });
 
 function renderChips() {
-  const box = $("shopchips"); box.replaceChildren();
-  const opts = [["", "All shops"], ...Object.entries(SHOPS).map(([k, s]) => [k, s.name])];
-  for (const [k, label] of opts) {
-    const b = el("button", { class: "chip", type: "button", "aria-pressed": String(state.shop === k), text: label });
-    b.addEventListener("click", () => { state.shop = k; renderChips(); renderList(); });
-    box.append(b);
-  }
+  const sel = $("shop");
+  sel.replaceChildren(el("option", { value: "", text: "All shops" }), ...Object.entries(SHOPS).map(([k, s]) => el("option", { value: k, text: s.name })));
+  sel.value = state.shop;
 }
+$("shop").addEventListener("change", (e) => { state.shop = e.target.value; renderList(); });
 
 // One row per deck: check.py gives listings of the same deck a shared "group" and "groupName".
 function groupDecks() {
@@ -677,46 +675,42 @@ function groupDecks() {
   return [...groups.values()];
 }
 
-// A deck's shops, cheapest first. Colour and word both give the shop's stock status; "best" gets an outline.
-function offerChips(g, best, bestNote) {
-  const offers = el("div", { class: "offers" });
-  for (const o of g.offers) {
-    const status = shownStatus(o.status);
-    offers.append(el("a", { class: "offer " + status + (o === best ? " best" : ""), href: safeUrl(o.url), target: "_blank", rel: "noopener",
-        title: `${o.name} · ${STATUS_LABEL[status]}${o === best ? " · " + bestNote : ""}` },
-      el("span", { text: SHOPS[o.shop]?.name || o.shop }), el("b", { text: money(o.shop, o.price) }),
-      el("i", { text: OFFER_WORD[status] })));
-  }
-  return offers;
-}
+// A deck's shops as a price list, cheapest first: shop, leader, price. The best one for the current filters is green.
+// Only the 2 cheapest shops that have it show (plus the best for the filters); a button shows every shop.
 const orderable = (o) => o.status === "in_stock" || o.status === "preorder";
-// Phones show a deck's 3 cheapest shops that have it (plus the best price for the filters); a "⋯" chip shows the rest.
-// Wide screens show every shop, so the chip and the folding only apply under 640px.
-const OFFERS_SHOWN = 3;
+const OFFERS_SHOWN = 2;
 state.offersOpen = new Set();
-function foldOffers(chips, offers, best, key, rerender) {
-  const avail = offers.filter(orderable), shown = new Set((avail.length ? avail : offers).slice(0, OFFERS_SHOWN));
+function shopPrices(g, best, key, rerender) {
+  const open = state.offersOpen.has(key);
+  const avail = g.offers.filter(orderable);
+  const shown = new Set((avail.length ? avail : g.offers).slice(0, OFFERS_SHOWN));
   if (best) shown.add(best);
-  const hidden = offers.filter(o => !shown.has(o));
-  if (!hidden.length) return chips;
-  [...chips.children].forEach((c, i) => c.classList.toggle("extra", !shown.has(offers[i])));
-  const open = state.offersOpen.has(key), sold = hidden.filter(o => !orderable(o)).length, more = hidden.length - sold;
-  chips.classList.toggle("all", open);
-  const b = el("button", { class: "offer more fold", type: "button", "aria-expanded": String(open),
-    text: open ? "Show fewer" : "⋯ " + [more && `${more} more in stock`, sold && `${sold} sold out`].filter(Boolean).join(" · ") });
-  b.addEventListener("click", () => {
-    open ? state.offersOpen.delete(key) : state.offersOpen.add(key);
-    const box = chips.closest("[id]");
-    rerender();
-    box?.querySelector(`.offer.fold[data-key="${CSS.escape(key)}"]`)?.focus();
-  });
-  b.dataset.key = key;
-  chips.append(b);
-  return chips;
+  const box = el("div", { class: "prices" + (open ? " all" : "") });
+  for (const o of g.offers) {
+    const status = shownStatus(o.status), cls = ["sp", status];
+    if (o === best) cls.push("best");
+    if (!shown.has(o)) cls.push("extra");
+    box.append(el("a", { class: cls.join(" "), href: safeUrl(o.url), target: "_blank", rel: "noopener", title: `${o.name}: ${OFFER_WORD[status]}` },
+      el("span", { class: "shop", text: shopName(o.shop) }), el("span", { class: "lead", "aria-hidden": "true" }),
+      el("b", { text: money(o.shop, o.price) }), status === "out_of_stock" ? el("span", { class: "vh", text: ", sold out" }) : null));
+  }
+  const hidden = g.offers.length - shown.size;
+  if (hidden) {
+    const b = el("button", { class: "sp-more", type: "button", "aria-expanded": String(open),
+      text: open ? "Show fewer" : `Show all ${g.offers.length} shops` });
+    b.dataset.key = key;
+    b.addEventListener("click", () => {
+      open ? state.offersOpen.delete(key) : state.offersOpen.add(key);
+      rerender();
+      document.querySelector(`.sp-more[data-key="${CSS.escape(key)}"]`)?.focus();
+    });
+    box.append(b);
+  }
+  return box;
 }
 function stockText(g) {
   const n = g.offers.filter(orderable).length;
-  return n ? `In stock at ${n} of ${g.offers.length}` : `Out of stock (${g.offers.length})`;
+  return n ? `In stock at ${n} of ${g.offers.length} shops` : `Sold out at ${g.offers.length === 1 ? "its only shop" : `all ${g.offers.length} shops`}`;
 }
 
 const BOX = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6z"/><path d="M6 7h12M9 3v4"/></svg>';
@@ -737,7 +731,7 @@ function deckBox(offers) {
 // a 4th unpins the oldest. Remembered per browser by the decks' permanent keys, so regrouping doesn't lose them.
 const PIN_MAX = 3;
 const PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17v5"/><path d="M5 17h14v-1.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V6h1a2 2 0 0 0 0-4H8a2 2 0 0 0 0 4h1v4.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24Z"/></svg>';
-state.pinned = []; state.pinAll = new Set();
+state.pinned = [];
 try { state.pinned = (JSON.parse(localStorage.getItem("pinnedDecks") || "[]") || []).filter(k => typeof k === "string").slice(-PIN_MAX); } catch {}
 const deckKey = (g) => g.offers.find(o => o.deck)?.deck || "";
 function setPinned(keys) {
@@ -762,40 +756,31 @@ function pinButton(g, cls = "pinbtn") {
   });
   return b;
 }
-// One card per pinned deck: name, cheapest price in stock and sparkline on one line, the shops under it.
-// The sparkline opens the price chart, as in the deck list.
+// One deck: box, name with its alert and pin buttons, the shops' prices, and the best price with its sparkline.
+// opts: key (remembers the open price list), rerender, chartOpen, onChart.
+function deckRow(g, best, opts) {
+  const title = el("div", { class: "row-title" },
+    el("strong", { class: "name", text: g.name }), g.kind ? el("span", { class: "kind", text: g.kind }) : null,
+    el("span", { class: "acts" }, alertLink(g, "alertbell"), pinButton(g)));
+  return el("div", { class: "row", role: "listitem" }, deckBox(g.offers), title,
+    shopPrices(g, best, opts.key, opts.rerender), priceCell(g, best, opts));
+}
+
+// Pinned decks: the same rows, kept at the top of the page.
 function renderPinned() {
-  const box = $("pinned");
+  const box = $("pinlist");
   const all = groupDecks();
   const decks = state.pinned.map(k => all.find(x => deckKey(x) === k)).filter(Boolean);  // a deck no shop lists any more is skipped
-  box.hidden = !decks.length;
+  $("pinned").hidden = !decks.length;
   box.replaceChildren();
   for (const g of decks) {
     const best = g.offers.find(o => orderable(o) && typeof o.price === "number") || null;
-    const h = deckHistory(g), key = deckKey(g), open = state.pinChart === key;
-    const title = el("div", { class: "pin-title" },
-      el("h2", {}, g.name, g.kind ? el("span", { class: "kind", text: g.kind }) : null), alertLink(g, "alertbell"), pinButton(g));
-    const price = el("div", { class: "pin-price" },
-      el("b", { text: best ? money(best.shop, best.price) : "—" }),
-      el("span", { class: "avail", text: best ? `cheapest at ${shopName(best.shop)} · ${stockText(g)}` : stockText(g) }));
-    let spark = null;
-    if (h) {
-      spark = el("button", { class: "hbtn", type: "button", "aria-expanded": String(open), title: historySummary(h),
-        "aria-label": `Price history for ${g.name}. ${historySummary(h)}` }, sparkline(h));
-      spark.addEventListener("click", () => { state.pinChart = open ? null : key; renderPinned(); });
-    }
-    // Only the shops that have it; the "⋯" chip at the end shows the sold-out ones too.
-    const all = state.pinAll.has(key), sold = g.offers.filter(o => !orderable(o)).length;
-    const chips = offerChips(all ? g : { offers: g.offers.filter(orderable) }, best, "cheapest in stock");
-    if (sold) {
-      const more = el("button", { class: "offer more", type: "button", "aria-expanded": String(all),
-        text: all ? "Show fewer" : `⋯ ${sold} sold out`, title: all ? "Show only the shops that have it" : "Show all listings" });
-      more.addEventListener("click", () => { all ? state.pinAll.delete(key) : state.pinAll.add(key); renderPinned(); $("pinned").querySelector(`[data-key="${key}"] .offer.more`)?.focus(); });
-      chips.append(more);
-    }
-    box.append(el("div", { class: "pincard", "data-key": key },
-      el("div", { class: "pin-top" }, deckBox(g.offers), el("div", { class: "pin-body" }, el("div", { class: "pin-slim" }, title, price, spark), chips)),
-      h && open ? historyChart(h, g.name) : null));
+    const key = deckKey(g), open = state.pinChart === key;
+    const row = deckRow(g, best, { key: "pin:" + key, rerender: renderPinned, chartOpen: open,
+      onChart: () => { state.pinChart = open ? null : key; renderPinned(); } });
+    const h = open && deckHistory(g);
+    if (h) row.append(el("div", { class: "hrow" }, historyChart(h, g.name)));
+    box.append(row);
   }
 }
 
@@ -814,36 +799,26 @@ function renderList() {
   // Decks found since tracking began first, then by how recently the shops added them.
   else rows.sort((a, b) => b.newest.localeCompare(a.newest) || b.recency - a.recency || a.name.localeCompare(b.name));
   const list = $("list"); list.replaceChildren();
-  list.append(el("div", { class: "item head", role: "row" },
-    el("span", { text: "Deck · price per shop" }), el("span", { text: "Availability" }), el("span", { text: "Best price", style: "text-align:right" }), el("span", { text: "First seen" })));
   if (!state.decks.length) {
-    list.append(el("div", { class: "item" }, el("span", { class: "deck", text: "Loading tracked decks…" })));
+    list.append(el("div", { class: "row note", role: "listitem", text: "Loading tracked decks…" }));
   } else if (!rows.length) {
-    list.append(el("div", { class: "item" }, el("span", { class: "deck", text: state.status === "in_stock" ? "No decks in stock match these filters. Set availability to “Any availability” to see all." : "No decks match these filters." })));
+    list.append(el("div", { class: "row note", role: "listitem", text: state.status === "in_stock" ? "No decks in stock match these filters. Set availability to “Any availability” to see all." : "No decks match these filters." }));
   }
   for (const g of rows) {
-    const offers = foldOffers(offerChips(g, g.best, "best price for these filters"), g.offers, g.best, deckKey(g) || g.name, renderList);
-    const st = el("span", { class: "st avail", text: stockText(g) });
-    if (g.firstSeen) st.append(" ", el("span", { class: "pill new", text: "New" }));
-    list.append(el("div", { class: "item", role: "row" },
-      el("div", { class: "deck boxed" }, deckBox(g.offers), el("div", { class: "deck-main" }, el("span", { class: "deck-title" },
-        el("span", {}, el("strong", { text: g.name }), g.kind ? el("span", { class: "kind", text: g.kind }) : null),
-        el("span", { class: "acts" }, alertLink(g, "alertbell"), pinButton(g))), offers)),
-      st,
-      priceCell(g),
-      el("span", { class: "seen" + (g.firstSeen ? "" : " old"), text: g.firstSeen ? fmtDate(g.firstSeen) : "Before tracking" })));
-    if (state.openHistory === g.name) {
-      const h = deckHistory(g);
-      if (h) {
-        const panel = historyChart(h, g.name);
-        // People looking at a deck's prices are the likeliest to want alerts for it.
-        const a = alertLink(g, "alertbtn", "Get alerts when it gets cheaper or is back in stock");
-        if (a) panel.append(a);
-        list.append(el("div", { class: "item hrow" }, panel));
-      }
+    const key = deckKey(g) || g.name, open = state.openHistory === key;
+    const row = deckRow(g, g.best, { key, rerender: renderList, chartOpen: open,
+      onChart: () => { state.openHistory = open ? null : key; renderList(); } });
+    const h = open && deckHistory(g);
+    if (h) {
+      const panel = historyChart(h, g.name);
+      // People looking at a deck's prices are the likeliest to want alerts for it.
+      const a = alertLink(g, "alertbtn", "Get alerts when it gets cheaper or is back in stock");
+      if (a) panel.append(a);
+      row.append(el("div", { class: "hrow" }, panel));
     }
+    list.append(row);
   }
-  $("catcount").textContent = `${rows.length} of ${listed.length} decks`;
+  $("catcount").textContent = `${rows.length} of ${listed.length}`;
 }
 
 // Price history: data/history.json keeps [day, price or null] points per listing (written by check.py) wherever
@@ -953,7 +928,7 @@ function historyChart(h, name) {
     guide.setAttribute("x1", x(i) + 2); guide.setAttribute("x2", x(i) + 2); guide.setAttribute("visibility", "visible");
     const s = h.shops[i], c = h.ct[i];
     tip.textContent = `${shortDay.format(new Date(h.days[i]))}: ${typeof s === "number" ? pln.format(s) : "not in stock"}`
-      + (typeof c === "number" ? ` · CardTrader ≈ ${pln.format(c)}` : "");
+      + (typeof c === "number" ? `, CardTrader ≈ ${pln.format(c)}` : "");
     tip.hidden = false;
     tip.style.left = `${Math.min(r.width - 230, Math.max(0, (x(i) / w) * r.width - 60))}px`;
   });
@@ -965,15 +940,23 @@ function historyChart(h, name) {
   return el("div", { class: "hpanel" }, legend, wrap);
 }
 
-// Best price, with the deck's sparkline under it; the sparkline opens the full chart below the row.
-function priceCell(g) {
-  const cell = el("div", { class: "price" }, el("span", { text: g.best ? pln.format(g.best.price) : "—" }));
+// The answer for a deck: its best price for the filters and where, how many shops have it, and the sparkline,
+// which opens the full chart under the row.
+function priceCell(g, best, opts) {
+  // The best price and its shop are one link to that shop's listing.
+  const head = best
+    ? el("a", { class: "buy", href: safeUrl(best.url), target: "_blank", rel: "noopener", title: `Open ${best.name} at ${shopName(best.shop)}` },
+        el("b", { class: "big", text: money(best.shop, best.price) }), " ",
+        el("span", { class: "where", text: `at ${shopName(best.shop)}` + (orderable(best) ? "" : ", sold out") }))
+    : el("span", { class: "buy" }, el("b", { class: "big", text: "—" }), el("span", { class: "where", text: "No price" }));
+  const cell = el("div", { class: "row-price" }, head,
+    el("span", { class: "avail", text: stockText(g) }),
+    g.firstSeen ? el("span", { class: "fresh", text: `New, listed ${shortDate(g.firstSeen)}` }) : null);
   const h = deckHistory(g);
   if (!h) return cell;
-  const open = state.openHistory === g.name;
-  const btn = el("button", { class: "hbtn", type: "button", "aria-expanded": String(open), title: historySummary(h),
+  const btn = el("button", { class: "hbtn", type: "button", "aria-expanded": String(!!opts.chartOpen), title: historySummary(h),
     "aria-label": `Price history for ${g.name}. ${historySummary(h)}` }, sparkline(h));
-  btn.addEventListener("click", () => { state.openHistory = open ? null : g.name; renderList(); });
+  btn.addEventListener("click", opts.onChart);
   cell.append(btn);
   return cell;
 }
@@ -1002,22 +985,22 @@ function dayLabel(d) {
   const today = new Date(); today.setHours(0, 0, 0, 0);
   const that = new Date(d); that.setHours(0, 0, 0, 0);
   const diff = Math.round((today - that) / 86400000);
-  return diff === 0 ? "Today" : diff === 1 ? "Yesterday · " + dayfmt.format(d) : dayfmt.format(d);
+  return diff === 0 ? "Today" : diff === 1 ? "Yesterday, " + dayfmt.format(d) : dayfmt.format(d);
 }
 
 function changeContext(e) {
   const best = e.best ? `${shopName(e.best.shop)} ${money(e.best.shop, e.best.price)}` : null;
   switch (e.kind) {
     case "soldout":
-      return best ? `Still in stock at ${e.inStock} ${e.inStock === 1 ? "shop" : "shops"} · from ${best}` : "Not in stock at any shop now";
+      return best ? `Still in stock at ${e.inStock} ${e.inStock === 1 ? "shop" : "shops"}, from ${best}` : "Not in stock at any shop now";
     case "cheapest":
-      return best ? `Below every shop · next ${best}` : "No shop has it in stock";
+      return best ? `Below every shop, next ${best}` : "No shop has it in stock";
     case "notcheapest":
       return best ? `Now cheaper at ${best}` : "";
     default:
-      if (e.cheapest && best) return { good: true, text: `Now the cheapest · next ${best}` };
+      if (e.cheapest && best) return { good: true, text: `Now the cheapest, next ${best}` };
       if (e.cheapest) return { good: true, text: "The only shop with it in stock" };
-      return best ? `In stock at ${e.inStock} shops · cheapest ${best}` : "";
+      return best ? `In stock at ${e.inStock} shops, cheapest ${best}` : "";
   }
 }
 
@@ -1040,12 +1023,12 @@ function renderChangeRow(r) {
   let label = k.label, cls = k.cls, main, sub = "";
   const deck = (x) => el("a", { href: safeUrl(x.url), target: "_blank", rel: "noopener", text: x.deck });
   if (r.items.length > 1) {
-    // "Foundations Starter – Keen Engineering" ×5 → "5 Foundations Starter decks: Keen Engineering 130,00 zł · …"
+    // "Foundations Starter – Keen Engineering" ×5 → "5 Foundations Starter decks: Keen Engineering 130,00 zł, …"
     const sets = new Set(r.items.map(x => x.deck.split(" – ")[0]));
     const set = sets.size === 1 && r.items.every(x => x.deck.includes(" – ")) ? [...sets][0] : "";
     label = `${r.items.length} new listings`;
     main = el("span", {}, `${shopName(e.shop)} listed ${r.items.length} ${set ? set + " " : ""}decks`);
-    sub = r.items.map(x => `${set ? x.deck.slice(set.length + 3) : x.deck} ${money(x.shop, x.price)}`).join(" · ");
+    sub = r.items.map(x => `${set ? x.deck.slice(set.length + 3) : x.deck} ${money(x.shop, x.price)}`).join(", ");
   } else if (e.kind === "price") {
     const down = e.price < e.old, pct = Math.round((e.price - e.old) / e.old * 100);
     label = down ? "Price down" : "Price up"; cls = down ? "ok" : "up";
@@ -1168,7 +1151,7 @@ $("changes-fewer").addEventListener("click", toggleChanges);
 
 // Panels: each visitor can fold a panel down to its title line and change their order (remembered per browser).
 const PANELS = ["changes", "new", "decks"];
-const PANEL_NAME = { changes: "Changes", new: "New listings", decks: "All tracked decks" };
+const PANEL_NAME = { changes: "Changes", new: "New listings", decks: "All decks" };
 const ICON = {
   chev: '<svg class="chev" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg>',
   more: '<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><circle cx="3.5" cy="8" r="1.4"/><circle cx="8" cy="8" r="1.4"/><circle cx="12.5" cy="8" r="1.4"/></svg>'
@@ -1405,7 +1388,7 @@ async function load() {
     updateBadge();
     lookedAt();
   } catch (e) {
-    if (!dataKey) $("list").replaceChildren(el("div", { class: "item" }, el("span", { class: "deck", text: "Couldn't load data/decks.json. Check that the repository has the data folder." })));
+    if (!dataKey) $("list").replaceChildren(el("div", { class: "row note", role: "listitem", text: "Couldn't load data/decks.json. Check that the repository has the data folder." }));
   }
   // Last run time comes from the GitHub API (works for public repos).
   const owner = location.hostname.split(".")[0];
@@ -1416,8 +1399,9 @@ async function load() {
       const run = (await r.json()).workflow_runs?.[0];
       if (run) {
         const when = tfmt.format(new Date(run.updated_at || run.created_at));
-        const how = run.status !== "completed" ? "running now" : run.conclusion === "success" ? "OK" : run.conclusion;
-        $("lastcheck").textContent = `Last check ${when} · ${how}`;
+        const how = run.status !== "completed" ? ", running now" : run.conclusion === "success" ? "" : `, ${run.conclusion}`;
+        $("lastcheck").dataset.run = "1";
+        $("lastcheck").textContent = `Last check ${when}${how}`;
       }
     } catch {}
   }
