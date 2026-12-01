@@ -1,17 +1,5 @@
 [
  {
-  "at": "2026-11-01T08:17:54Z",
-  "deck": "Foundations Starter – Keen Engineering",
-  "group": "cardstore-31681",
-  "id": "panmysza-12568",
-  "inStock": 0,
-  "kind": "soldout",
-  "price": 145.0,
-  "shop": "panmysza",
-  "status": "out_of_stock",
-  "url": "https://panmysza.pl/pl/p/MtG-Foundations-Commander-Deck-Keen-Enginering/12568"
- },
- {
   "at": "2026-11-01T09:17:54Z",
   "best": {
    "price": 279.99,
@@ -6328,5 +6316,111 @@
   "shop": "panmysza",
   "status": "in_stock",
   "url": "https://panmysza.pl/pl/p/MtG-Star-Trek-We-Are-the-Borg-Commander-Deck-/13128"
+ },
+ {
+  "at": "2026-12-01T09:17:42Z",
+  "best": {
+   "price": 239.99,
+   "shop": "wilczek"
+  },
+  "cheapest": true,
+  "deck": "Star Trek Landing Party",
+  "group": "cardstore-31903",
+  "id": "cardtrader-400889",
+  "inStock": 7,
+  "kind": "cheapest",
+  "price": 239.72,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400889"
+ },
+ {
+  "at": "2026-12-01T09:17:42Z",
+  "best": {
+   "price": 279.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "Edge of Eternities “World Shaper”",
+  "group": "cardtrader-322694",
+  "id": "cardtrader-322694",
+  "inStock": 1,
+  "kind": "cheapest",
+  "price": 266.56,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322694"
+ },
+ {
+  "at": "2026-12-01T09:17:42Z",
+  "best": {
+   "price": 532.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Fantastic Four",
+  "group": "cardstore-31278",
+  "id": "cardtrader-370637",
+  "inStock": 3,
+  "kind": "price",
+  "old": 270.14,
+  "price": 248.44,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370637"
+ },
+ {
+  "at": "2026-12-01T09:17:42Z",
+  "best": {
+   "price": 460.75,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Star Trek Federation Fleet",
+  "group": "cardtrader-400892",
+  "id": "cardtrader-400892",
+  "inStock": 1,
+  "kind": "price",
+  "old": 338.35,
+  "price": 315.54,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400892"
+ },
+ {
+  "at": "2026-12-01T09:17:42Z",
+  "best": {
+   "price": 460.75,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Star Trek Landing Party",
+  "group": "cardtrader-400893",
+  "id": "cardtrader-400893",
+  "inStock": 1,
+  "kind": "price",
+  "old": 426.12,
+  "price": 405.0,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400893"
+ },
+ {
+  "at": "2026-12-01T09:17:42Z",
+  "best": {
+   "price": 399.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Star Trek Klingon Fury",
+  "group": "cardtrader-400894",
+  "id": "cardtrader-400894",
+  "inStock": 1,
+  "kind": "price",
+  "old": 315.99,
+  "price": 293.62,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400894"
  }
 ]
