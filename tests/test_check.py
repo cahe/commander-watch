@@ -5,7 +5,6 @@ Run: python -m pytest -q   (or: python tests/test_check.py)
 import json
 from datetime import datetime
 import re
-import shutil
 import sys
 import tempfile
 from pathlib import Path
@@ -328,9 +327,14 @@ def test_rate_limit_spacing():
 def test_diff_new_vs_catch_up(monkeypatch=None):
     tmp = Path(tempfile.mkdtemp())
     (tmp / "data").mkdir()
-    shutil.copy(Path(check.ROOT) / "data" / "decks.json", tmp / "data" / "decks.json")
-    shutil.copy(Path(check.ROOT) / "data" / "state.json", tmp / "data" / "state.json")
     check.DECKS_FILE, check.STATE_FILE = tmp / "data" / "decks.json", tmp / "data" / "state.json"
+    # Its own starting data: the live files change every hour.
+    check.DECKS_FILE.write_text(json.dumps([{
+        "id": "time4magic-766", "shop": "time4magic", "pid": 766, "name": "Secrets of Strixhaven Lorehold Spirit Commander Deck",
+        "price": 199.0, "url": "https://time4magic.pl/secrets-of-strixhaven-lorehold-spirit-commander-deck",
+        "status": "in_stock", "firstSeen": "2026-01-01T00:00:00Z", "baseline": True}]))
+    check.STATE_FILE.write_text(json.dumps({"shops": {"time4magic": {"maxId": 998, "failStreak": 0},
+                                                      "mrpuggy": {"maxId": 0, "failStreak": 0}}}))
     sent = []
     check.notify = lambda title, lines, tags="": sent.append((title, lines))
     shoper = (FIX / "shoper.html").read_text()
@@ -357,7 +361,6 @@ def test_diff_new_vs_catch_up(monkeypatch=None):
     d766["status"], d766["price"] = "out_of_stock", 250.0
     check.DECKS_FILE.write_text(json.dumps(data))
     check.main()
-    # (the live data can make other pushes due on the same run, e.g. a CardTrader price; only the restock matters here)
     restock = [t for t in sent if "back in stock" in t[0]]
     assert len(restock) == 1 and "766" not in restock[0][0]
     after = {d["id"]: d for d in json.loads(check.DECKS_FILE.read_text(encoding="utf-8"))}
