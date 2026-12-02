@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-11-24",
+ "heartbeat": "2026-12-02",
  "shops": {
   "cardstore": {
    "failStreak": 0,
@@ -38,7 +38,7 @@
    "maxId": 18320
   },
   "wilczek": {
-   "failStreak": 173,
+   "failStreak": 174,
    "maxId": 15690
   },
   "xjoy": {
