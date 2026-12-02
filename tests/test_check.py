@@ -5,7 +5,6 @@ Run: python -m pytest -q   (or: python tests/test_check.py)
 import json
 from datetime import datetime
 import re
-import shutil
 import sys
 import tempfile
 from pathlib import Path
@@ -303,7 +302,7 @@ def test_changelog_events():
 def test_empty_category_is_a_failure():
     block_page = "<html><head><title>Just a moment...</title></head><body></body></html>"
     real_fetch = check.fetch
-    check.fetch = lambda url, s: block_page
+    check.fetch = lambda url, s, *_: block_page
     try:
         parse = lambda h: check.parse_presta(h, "https://www.xjoy.pl")
         page_re = re.compile(r"p=(\d+)")
@@ -328,9 +327,14 @@ def test_rate_limit_spacing():
 def test_diff_new_vs_catch_up(monkeypatch=None):
     tmp = Path(tempfile.mkdtemp())
     (tmp / "data").mkdir()
-    shutil.copy(Path(check.ROOT) / "data" / "decks.json", tmp / "data" / "decks.json")
-    shutil.copy(Path(check.ROOT) / "data" / "state.json", tmp / "data" / "state.json")
     check.DECKS_FILE, check.STATE_FILE = tmp / "data" / "decks.json", tmp / "data" / "state.json"
+    # Its own starting data: the live files change every hour.
+    check.DECKS_FILE.write_text(json.dumps([{
+        "id": "time4magic-766", "shop": "time4magic", "pid": 766, "name": "Secrets of Strixhaven Lorehold Spirit Commander Deck",
+        "price": 199.0, "url": "https://time4magic.pl/secrets-of-strixhaven-lorehold-spirit-commander-deck",
+        "status": "in_stock", "firstSeen": "2026-01-01T00:00:00Z", "baseline": True}]))
+    check.STATE_FILE.write_text(json.dumps({"shops": {"time4magic": {"maxId": 998, "failStreak": 0},
+                                                      "mrpuggy": {"maxId": 0, "failStreak": 0}}}))
     sent = []
     check.notify = lambda title, lines, tags="": sent.append((title, lines))
     shoper = (FIX / "shoper.html").read_text()
@@ -357,7 +361,6 @@ def test_diff_new_vs_catch_up(monkeypatch=None):
     d766["status"], d766["price"] = "out_of_stock", 250.0
     check.DECKS_FILE.write_text(json.dumps(data))
     check.main()
-    # (the live data can make other pushes due on the same run, e.g. a CardTrader price; only the restock matters here)
     restock = [t for t in sent if "back in stock" in t[0]]
     assert len(restock) == 1 and "766" not in restock[0][0]
     after = {d["id"]: d for d in json.loads(check.DECKS_FILE.read_text(encoding="utf-8"))}
@@ -534,6 +537,72 @@ def test_vanished_listing_is_sold_out():
                         {"a": "in_stock", "b": "out_of_stock"}, {"a": "in_stock", "b": "in_stock"}]
     kinds = [e["kind"] for e in json.loads(check.changes_file().read_text(encoding="utf-8"))]
     assert kinds == ["soldout", "restock"]
+
+
+def test_vanished_dragoneye_and_panmysza_decks_are_sold_out(monkeypatch, tmp_path):
+    (tmp_path / "data").mkdir()
+    monkeypatch.setattr(check, "DECKS_FILE", tmp_path / "data" / "decks.json")
+    monkeypatch.setattr(check, "STATE_FILE", tmp_path / "data" / "state.json")
+    monkeypatch.setattr(check, "notify", lambda title, lines, tags="": None)
+    deck = lambda shop, pid: {"pid": pid, "name": f"Deck {pid} Commander Deck", "price": 124.9,
+                              "url": f"https://{shop}.pl/{shop}-deck-p-{pid}.html", "status": "in_stock"}
+    for pids in ([1, 2], [1]):
+        monkeypatch.setattr(check, "SHOPS", {shop: (shop, lambda s, shop=shop, pids=pids: ([deck(shop, p) for p in pids], []))
+                                             for shop in ("dragoneye", "panmysza", "wargamer")})
+        check.main()
+    status = {d["id"]: d["status"] for d in json.loads(check.DECKS_FILE.read_text())}
+    assert status == {"dragoneye-1": "in_stock", "dragoneye-2": "out_of_stock",
+                      "panmysza-1": "in_stock", "panmysza-2": "out_of_stock",
+                      "wargamer-1": "in_stock", "wargamer-2": "in_stock"}  # marks sold-out decks itself
+
+
+def test_dragoneye_reads_every_preorder_page(monkeypatch):
+    asked = []
+    links = '<a href="https://dragoneye.pl/przedsprzedaz-c-75.html?sort=4d&page=7">7</a>'
+    monkeypatch.setattr(check, "fetch", lambda url, s, *_: asked.append(url) or links)
+    check.scan_dragoneye(None)
+    assert sum("c-75" in u for u in asked) == 7
+
+
+def test_wilczek_403_pauses_for_a_day(monkeypatch, tmp_path):
+    (tmp_path / "data").mkdir()
+    monkeypatch.setattr(check, "DECKS_FILE", tmp_path / "data" / "decks.json")
+    monkeypatch.setattr(check, "STATE_FILE", tmp_path / "data" / "state.json")
+    monkeypatch.setattr(check, "notify", lambda title, lines, tags="": None)
+    monkeypatch.setattr(check, "SHOPS", {"wilczek": ("Wilczek", check.scan_wilczek)})
+    monkeypatch.setattr(check.time, "sleep", lambda seconds: None)
+    sote = (FIX / "sote.html").read_text(encoding="utf-8")
+    asked, code = [], [403]
+
+    class Reply:
+        encoding, text = "utf-8", sote
+
+        def __init__(self):
+            self.status_code = code[0]
+
+    monkeypatch.setattr(check.requests.Session, "get", lambda self, url, **kw: asked.append(url) or Reply())
+    wilczek = lambda: json.loads(check.STATE_FILE.read_text())["shops"]["wilczek"]
+    check.main()
+    until = wilczek()["pausedUntil"]
+    assert len(asked) == 1  # no retries
+    left = check.datetime.fromisoformat(until) - check.datetime.now(check.timezone.utc)
+    assert check.timedelta(hours=23, minutes=59) < left <= check.timedelta(hours=24)
+    check.main()  # paused: not asked, still counted as failing, and the pause isn't extended
+    assert len(asked) == 1
+    assert wilczek()["failStreak"] == 2 and wilczek()["pausedUntil"] == until
+
+    def pause_over():
+        state = json.loads(check.STATE_FILE.read_text())
+        state["shops"]["wilczek"]["pausedUntil"] = "2026-01-01T00:00:00Z"
+        check.STATE_FILE.write_text(json.dumps(state))
+
+    pause_over()
+    check.main()  # still refused: one more request, another day
+    assert len(asked) == 2 and wilczek()["pausedUntil"] >= until
+    pause_over()
+    code[0] = 200
+    check.main()
+    assert wilczek()["failStreak"] == 0 and "pausedUntil" not in wilczek()
 
 
 def test_cardtrader_rolling_low():
