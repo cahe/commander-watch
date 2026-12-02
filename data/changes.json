@@ -6442,5 +6442,372 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/322694"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 229.99,
+   "shop": "xjoy"
+  },
+  "cheapest": false,
+  "deck": "Final Fantasy Counter Blitz",
+  "group": "cardstore-29974",
+  "id": "panmysza-8234",
+  "inStock": 6,
+  "kind": "price",
+  "old": 223.25,
+  "price": 235.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Final-Fantasy-Commander-Deck-Counter-Blitz/8234"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 219.99,
+   "shop": "xjoy"
+  },
+  "cheapest": false,
+  "deck": "Final Fantasy Limit Break",
+  "group": "cardstore-29973",
+  "id": "panmysza-8237",
+  "inStock": 6,
+  "kind": "price",
+  "old": 223.25,
+  "price": 235.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Final-Fantasy-Commander-Deck-Limit-Break/8237"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 168,
+   "shop": "frostmagic"
+  },
+  "cheapest": false,
+  "deck": "Final Fantasy Revival Trance",
+  "group": "cardstore-29972",
+  "id": "panmysza-8236",
+  "inStock": 8,
+  "kind": "price",
+  "old": 159.6,
+  "price": 168.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Final-Fantasy-Commander-Deck-Revival-Trance/8236"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 249.99,
+   "shop": "xjoy"
+  },
+  "cheapest": true,
+  "deck": "Final Fantasy Scions & Spellcraft",
+  "group": "cardstore-29975",
+  "id": "panmysza-8238",
+  "inStock": 3,
+  "kind": "price",
+  "old": 223.25,
+  "price": 235.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Final-Fantasy-Commander-Deck-Scions-and-Spellcraft/8238"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 449.99,
+   "shop": "magiccafe"
+  },
+  "deck": "Foundations Starter – Calling All Angels",
+  "group": "cardstore-31679",
+  "id": "panmysza-12567",
+  "inStock": 1,
+  "kind": "price",
+  "old": 175.75,
+  "price": 185.0,
+  "shop": "panmysza",
+  "status": "out_of_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Foundations-Commander-Deck-Calling-All-Angels/12567"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "deck": "Foundations Starter – Keen Engineering",
+  "group": "cardstore-31681",
+  "id": "panmysza-12568",
+  "inStock": 0,
+  "kind": "price",
+  "old": 137.75,
+  "price": 145.0,
+  "shop": "panmysza",
+  "status": "out_of_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Foundations-Commander-Deck-Keen-Enginering/12568"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "deck": "Foundations Starter – Reign of Dragons",
+  "group": "cardstore-31683",
+  "id": "panmysza-12570",
+  "inStock": 0,
+  "kind": "price",
+  "old": 175.75,
+  "price": 185.0,
+  "shop": "panmysza",
+  "status": "out_of_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Foundations-Commander-Deck-Reign-of-Dragons/12570"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "deck": "Foundations Starter – Tramplesaurus Rex",
+  "group": "cardstore-31684",
+  "id": "panmysza-12571",
+  "inStock": 0,
+  "kind": "price",
+  "old": 175.75,
+  "price": 185.0,
+  "shop": "panmysza",
+  "status": "out_of_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Foundations-Commander-Deck-Tramplesaurus-Rex/12571"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "deck": "Foundations Starter – Wretched Ranks",
+  "group": "cardstore-31682",
+  "id": "panmysza-12569",
+  "inStock": 0,
+  "kind": "price",
+  "old": 156.75,
+  "price": 165.0,
+  "shop": "panmysza",
+  "status": "out_of_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Foundations-Commander-Deck-Wretched-Ranks/12569"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 240,
+   "shop": "frostmagic"
+  },
+  "deck": "Marvel Super Heroes – Avengers Assemble",
+  "group": "cardstore-31272",
+  "id": "panmysza-11771",
+  "inStock": 6,
+  "kind": "price",
+  "old": 190.0,
+  "price": 200.0,
+  "shop": "panmysza",
+  "status": "out_of_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Avengers-Assemble/11771"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 566.0,
+   "shop": "cardstore"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Avengers Assemble",
+  "group": "cardstore-31276",
+  "id": "panmysza-11767",
+  "inStock": 3,
+  "kind": "price",
+  "old": 532.0,
+  "price": 560.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Collectors-Edition-Avengers-Assemble/11767"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 566.0,
+   "shop": "cardstore"
+  },
+  "cheapest": false,
+  "deck": "Marvel Super Heroes – Doom Prevails",
+  "group": "cardstore-31279",
+  "id": "panmysza-11765",
+  "inStock": 3,
+  "kind": "price",
+  "old": 608.0,
+  "price": 640.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Collectors-Edition-Doom-Prevails/11765"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 566.0,
+   "shop": "cardstore"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Fantastic Four",
+  "group": "cardstore-31278",
+  "id": "panmysza-11764",
+  "inStock": 3,
+  "kind": "price",
+  "old": 532.0,
+  "price": 560.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Collectors-Edition-Fantastic-Four/11764"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 429.99,
+   "shop": "wilczek"
+  },
+  "cheapest": false,
+  "deck": "Marvel Super Heroes – Wakanda Forever",
+  "group": "cardstore-31277",
+  "id": "panmysza-11766",
+  "inStock": 4,
+  "kind": "price",
+  "old": 551.0,
+  "price": 580.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Collectors-Edition-Wakanda-Forever/11766"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 260.0,
+   "shop": "cardstore"
+  },
+  "cheapest": false,
+  "deck": "Marvel Super Heroes – Doom Prevails",
+  "group": "cardstore-31275",
+  "id": "panmysza-11769",
+  "inStock": 6,
+  "kind": "price",
+  "old": 251.75,
+  "price": 265.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Doom-Prevails/11769"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 220,
+   "shop": "frostmagic"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Fantastic Four",
+  "group": "cardstore-31274",
+  "id": "panmysza-11768",
+  "inStock": 7,
+  "kind": "price",
+  "old": 152.0,
+  "price": 160.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Fantastic-Four/11768"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 209.0,
+   "shop": "time4magic"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Wakanda Forever",
+  "group": "cardstore-31273",
+  "id": "panmysza-11770",
+  "inStock": 7,
+  "kind": "price",
+  "old": 171.0,
+  "price": 180.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Wakanda-Forever/11770"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 1850,
+   "shop": "frostmagic"
+  },
+  "cheapest": false,
+  "deck": "Marvel Super Heroes",
+  "group": "frostmagic-mtg-marvel-super-heroes-commander-deck-collector-s-edition-set",
+  "id": "panmysza-11635",
+  "inStock": 3,
+  "kind": "price",
+  "old": 1757.5,
+  "price": 1850.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Collectors-Edition-Display-4/11635"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 234.9,
+   "shop": "dragoneye"
+  },
+  "deck": "Reality Fracture – Multiverse Reforged",
+  "group": "cardstore-31606",
+  "id": "panmysza-12455",
+  "inStock": 3,
+  "kind": "price",
+  "old": 228.0,
+  "price": 240.0,
+  "shop": "panmysza",
+  "status": "out_of_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Reality-Fracture-Commander-Deck-Multiverse-Reforged/12455"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "cheapest": true,
+  "deck": "Star Trek Federation Fleet",
+  "group": "cardtrader-400892",
+  "id": "panmysza-13001",
+  "inStock": 1,
+  "kind": "price",
+  "old": 460.75,
+  "price": 485.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Star-Trek-Federation-Fleet-Collectors-Edition-Commander-Deck/13001"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 229.99,
+   "shop": "xjoy"
+  },
+  "cheapest": true,
+  "deck": "Final Fantasy Counter Blitz",
+  "group": "cardstore-29974",
+  "id": "cardtrader-322098",
+  "inStock": 6,
+  "kind": "cheapest",
+  "price": 224.21,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322098"
+ },
+ {
+  "at": "2026-12-02T23:17:30Z",
+  "best": {
+   "price": 160.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Fantastic Four",
+  "group": "cardstore-31274",
+  "id": "cardtrader-370632",
+  "inStock": 7,
+  "kind": "cheapest",
+  "price": 152.9,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370632"
  }
 ]

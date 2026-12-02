@@ -420,9 +420,9 @@
    "ctPrice": 224.21,
    "ctUrl": "https://www.cardtrader.com/en/cards/322098",
    "name": "Final Fantasy Counter Blitz",
-   "shopName": "Pan Mysza",
-   "shopPrice": 223.25,
-   "shopUrl": "https://panmysza.pl/pl/p/MtG-Final-Fantasy-Commander-Deck-Counter-Blitz/8234"
+   "shopName": "XJoy",
+   "shopPrice": 229.99,
+   "shopUrl": "https://www.xjoy.pl/final-fantasy/23120-mtg-final-fantasy-commander-deck-counter-blitz.html"
   },
   "final-fantasy-counter-blitz-collector-deck": {
    "ctPrice": 554.0,
@@ -452,9 +452,9 @@
    "ctPrice": 179.36,
    "ctUrl": "https://www.cardtrader.com/en/cards/322101",
    "name": "Final Fantasy Revival Trance",
-   "shopName": "Pan Mysza",
-   "shopPrice": 159.6,
-   "shopUrl": "https://panmysza.pl/pl/p/MtG-Final-Fantasy-Commander-Deck-Revival-Trance/8236"
+   "shopName": "Frost Magic",
+   "shopPrice": 168,
+   "shopUrl": "https://frostmagic.pl/pl/products/final-fantasy-revival-trance-commander-deck"
   },
   "final-fantasy-revival-trance-collector-deck": {
    "ctPrice": 379.51,
@@ -469,7 +469,7 @@
    "ctUrl": "https://www.cardtrader.com/en/cards/322100",
    "name": "Final Fantasy Scions & Spellcraft",
    "shopName": "Pan Mysza",
-   "shopPrice": 223.25,
+   "shopPrice": 235.0,
    "shopUrl": "https://panmysza.pl/pl/p/MtG-Final-Fantasy-Commander-Deck-Scions-and-Spellcraft/8238"
   },
   "final-fantasy-scions-spellcraft-collector-deck": {
@@ -797,24 +797,24 @@
    "ctUrl": "https://www.cardtrader.com/en/cards/370635",
    "name": "Marvel Super Heroes – Avengers Assemble",
    "shopName": "Pan Mysza",
-   "shopPrice": 532.0,
+   "shopPrice": 560.0,
    "shopUrl": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Collectors-Edition-Avengers-Assemble/11767"
   },
   "marvel-super-heroes-collector-set": {
    "ctPrice": null,
    "ctUrl": null,
    "name": "Marvel Super Heroes",
-   "shopName": "Pan Mysza",
-   "shopPrice": 1757.5,
-   "shopUrl": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Collectors-Edition-Display-4/11635"
+   "shopName": "Frost Magic",
+   "shopPrice": 1850,
+   "shopUrl": "https://frostmagic.pl/pl/products/mtg-marvel-super-heroes-commander-deck-collector-s-edition-set"
   },
   "marvel-super-heroes-doom-prevails": {
    "ctPrice": 244.82,
    "ctUrl": "https://www.cardtrader.com/en/cards/370633",
    "name": "Marvel Super Heroes – Doom Prevails",
-   "shopName": "Pan Mysza",
-   "shopPrice": 251.75,
-   "shopUrl": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Doom-Prevails/11769"
+   "shopName": "Cardstore",
+   "shopPrice": 260.0,
+   "shopUrl": "https://cardstore.pl/commander/31275-commander-marvel-super-heroes-doom-prevails.html"
   },
   "marvel-super-heroes-doom-prevails-collector-deck": {
    "ctPrice": 397.28,
@@ -829,7 +829,7 @@
    "ctUrl": "https://www.cardtrader.com/en/cards/370632",
    "name": "Marvel Super Heroes – Fantastic Four",
    "shopName": "Pan Mysza",
-   "shopPrice": 152.0,
+   "shopPrice": 160.0,
    "shopUrl": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Fantastic-Four/11768"
   },
   "marvel-super-heroes-fantastic-four-collector-deck": {
@@ -837,7 +837,7 @@
    "ctUrl": "https://www.cardtrader.com/en/cards/370637",
    "name": "Marvel Super Heroes – Fantastic Four",
    "shopName": "Pan Mysza",
-   "shopPrice": 532.0,
+   "shopPrice": 560.0,
    "shopUrl": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Collectors-Edition-Fantastic-Four/11764"
   },
   "marvel-super-heroes-set": {
@@ -853,7 +853,7 @@
    "ctUrl": "https://www.cardtrader.com/en/cards/370630",
    "name": "Marvel Super Heroes – Wakanda Forever",
    "shopName": "Pan Mysza",
-   "shopPrice": 171.0,
+   "shopPrice": 180.0,
    "shopUrl": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Wakanda-Forever/11770"
   },
   "marvel-super-heroes-wakanda-forever-collector-deck": {
@@ -1181,7 +1181,7 @@
    "ctUrl": "https://www.cardtrader.com/en/cards/400892",
    "name": "Star Trek Federation Fleet",
    "shopName": "Pan Mysza",
-   "shopPrice": 460.75,
+   "shopPrice": 485.0,
    "shopUrl": "https://panmysza.pl/pl/p/MtG-Star-Trek-Federation-Fleet-Collectors-Edition-Commander-Deck/13001"
   },
   "star-trek-klingon-fury": {
