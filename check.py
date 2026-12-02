@@ -63,8 +63,12 @@ OTHER_MTG = re.compile(
 
 # --------------------------------------------------------------------------- HTTP
 
-def fetch(url: str, session: requests.Session) -> str:
-    """GET with retries; raises on final failure."""
+class Refused(RuntimeError):
+    """HTTP 403 from a shop we don't ask again (see PAUSE_ON_403)."""
+
+
+def fetch(url: str, session: requests.Session, stop_on_403: bool = False) -> str:
+    """GET with retries; raises on final failure. With stop_on_403, a 403 raises Refused at once."""
     last = None
     for attempt in range(4):
         try:
@@ -73,6 +77,8 @@ def fetch(url: str, session: requests.Session) -> str:
                 r.encoding = r.encoding or "utf-8"
                 return r.text
             last = f"HTTP {r.status_code}"
+            if stop_on_403 and r.status_code == 403:
+                raise Refused(f"{last} for {url}")
             if r.status_code < 500 and r.status_code not in (403, 429):  # 403: bot protection, often transient
                 break
         except requests.RequestException as e:  # timeouts, resets
@@ -373,10 +379,10 @@ def scan_dragoneye(s):
     base = "https://dragoneye.pl"
     mtg = scan_paged(s, lambda n: f"{base}/magic-the-gathering-c-16_211.html" + (f"?page={n}" if n > 1 else ""),
                      lambda h: parse_sstore(h, base), re.compile(r"c-16_211\.html\?(?:.*&)?page=(\d+)"))
-    # All games' preorders; sort=4d lists the newest additions first.
+    # All games' preorders, newest first. Read in full: a deck missing from the scan counts as sold out (VANISHING_SHOPS).
     pre = scan_paged(s, lambda n: f"{base}/przedsprzedaz-c-75.html?sort=4d&page={n}",
                      lambda h: parse_sstore(h, base, preorder_category=True),
-                     re.compile(r"c-75\.html\?(?:.*&)?page=(\d+)"), max_pages=3, may_be_empty=True)
+                     re.compile(r"c-75\.html\?(?:.*&)?page=(\d+)"), may_be_empty=True)
     return merge_scans(mtg, pre)
 
 
@@ -408,7 +414,7 @@ def scan_wilczek(s):
         return f"{base}/product/search/{n}/long/created_at/desc/0?query=commander"
 
     return scan_paged(s, url,
-                      lambda h: parse_sote(h, base), re.compile(r"/product/search/(\d+)/long/"))
+                      lambda h: parse_sote(h, base), re.compile(r"/product/search/(\d+)/long/"), stop_on_403=True)
 
 
 def scan_frostmagic(s):
@@ -445,7 +451,7 @@ def merge_scans(*scans):
     return list(products.values()), errors
 
 
-def scan_paged(s, url_for, parse, page_re, max_pages=MAX_PAGES, may_be_empty=False):
+def scan_paged(s, url_for, parse, page_re, max_pages=MAX_PAGES, may_be_empty=False, stop_on_403=False):
     """Fetch page 1, read how many pages exist, fetch the rest. Returns (products, errors).
 
     A category that should always hold decks but yields none is reported as an error, with the
@@ -456,7 +462,7 @@ def scan_paged(s, url_for, parse, page_re, max_pages=MAX_PAGES, may_be_empty=Fal
     last_page, n, first = 1, 1, None
     while n <= min(last_page, max_pages):
         try:
-            html = fetch(url_for(n), s)
+            html = fetch(url_for(n), s, stop_on_403)
             first = first or html
             items, soup = parse(html)
             last_page = max(last_page, page_numbers(soup, page_re))
@@ -464,7 +470,7 @@ def scan_paged(s, url_for, parse, page_re, max_pages=MAX_PAGES, may_be_empty=Fal
                 products.setdefault(norm_url(it["url"]), it)
         except Exception as e:  # keep going; a failed page is not a removal
             errors.append(str(e))
-            if n == 1:
+            if n == 1 or isinstance(e, Refused):
                 break
         n += 1
     if not products and not errors and not may_be_empty:
@@ -704,7 +710,10 @@ def rolling_low(p: dict, known: dict | None) -> dict:
             "status": "in_stock" if prices else "out_of_stock"}
 # Shops whose listings leave out sold-out decks instead of marking them: after a complete scan,
 # a known deck that isn't listed any more has sold out.
-VANISHING_SHOPS = {"frostmagic"}
+VANISHING_SHOPS = {"frostmagic", "dragoneye", "panmysza"}
+# Shops we leave alone for PAUSE_HOURS after an HTTP 403 (state.json: pausedUntil). Paused checks still count as failed.
+PAUSE_ON_403 = {"wilczek"}
+PAUSE_HOURS = 24
 
 
 # ---------------------------------------------------------------------- grouping
@@ -1212,8 +1221,11 @@ def main() -> int:
     pending: list[tuple[str, dict, float | None]] = []  # changelog events, finished after grouping
 
     def run(item):
-        _, (_, scan) = item
+        shop, (_, scan) = item
         started = time.monotonic()
+        until = state["shops"].get(shop, {}).get("pausedUntil")
+        if until and now < datetime.fromisoformat(until):
+            return ([], [f"refused earlier, paused until {until}"]), 0.0  # no "HTTP 403" here: it would extend the pause
         try:
             result = scan(requests.Session())
         except Exception as e:  # one broken scanner shouldn't stop the other shops
@@ -1244,6 +1256,11 @@ def main() -> int:
                 alerts.append(f"{label}: no data for {FAIL_ALERT_AFTER} checks in a row ({errors[0]})")
         else:
             st["failStreak"] = 0
+
+        if shop in PAUSE_ON_403 and any("HTTP 403" in e for e in errors):
+            st["pausedUntil"] = (now + timedelta(hours=PAUSE_HOURS)).isoformat().replace("+00:00", "Z")
+        elif found:
+            st.pop("pausedUntil", None)
 
         max_seen = st.get("maxId", 0)
         seen = set()
