@@ -6412,5 +6412,52 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/370598"
+ },
+ {
+  "at": "2026-12-02T09:17:41Z",
+  "cheapest": true,
+  "deck": "Innistrad Crimson Vow | \"Vampiric Bloodline",
+  "group": "cardtrader-164140",
+  "id": "cardtrader-164140",
+  "inStock": 0,
+  "kind": "cheapest",
+  "price": 470.24,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/164140"
+ },
+ {
+  "at": "2026-12-02T09:17:41Z",
+  "best": {
+   "price": 429.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Outlaws of Thunder Junction Most Wanted",
+  "group": "cardtrader-279473",
+  "id": "cardtrader-279473",
+  "inStock": 1,
+  "kind": "notcheapest",
+  "price": 566.1,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/279473"
+ },
+ {
+  "at": "2026-12-02T09:17:41Z",
+  "best": {
+   "price": 279.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Edge of Eternities “World Shaper”",
+  "group": "cardtrader-322694",
+  "id": "cardtrader-322694",
+  "inStock": 1,
+  "kind": "notcheapest",
+  "price": 314.28,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322694"
  }
 ]
