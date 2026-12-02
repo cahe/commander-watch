@@ -3198,13 +3198,14 @@
   "box": "data/boxes/370598.webp",
   "change": "price 167.57 → 166.78 zł",
   "changedAt": "2026-12-01T14:17:46Z",
-  "cheapest": false,
+  "cheapest": true,
   "deck": "secrets-of-strixhaven-lorehold-spirit",
   "firstSeen": "2026-10-01T09:47:49Z",
   "group": "cardtrader-370598",
   "groupName": "Secrets of Strixhaven Lorehold Spirit",
   "id": "cardtrader-370598",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/370598/show_commander-secrets-of-strixhaven-lorehold-spirit-commander-deck-commander-secrets-of-strixhaven.jpg",
+  "lowLogged": 166.78,
   "name": "Commander: Secrets of Strixhaven | \"Lorehold Spirit\" Commander Deck",
   "pid": 370598,
   "price": 166.78,
@@ -3929,8 +3930,8 @@
  },
  {
   "baseline": true,
-  "change": "price 259.90 → 239.90 zł",
-  "changedAt": "2026-11-28T09:18:04Z",
+  "change": "sold out",
+  "changedAt": "2026-12-02T08:17:26Z",
   "deck": "teenage-mutant-ninja-turtles-turtle-power",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardstore-30911",
@@ -3940,13 +3941,13 @@
   "pid": 12044,
   "price": 239.9,
   "shop": "dragoneye",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-teenage-mutant-ninja-turtles-commander-deck-turtle-power-p-12044.html"
  },
  {
   "baseline": true,
-  "change": "price 184.90 → 124.90 zł",
-  "changedAt": "2026-11-28T09:18:04Z",
+  "change": "sold out",
+  "changedAt": "2026-12-02T08:17:26Z",
   "deck": "secrets-of-strixhaven-lorehold-spirit",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardtrader-370598",
@@ -3956,7 +3957,7 @@
   "pid": 12368,
   "price": 124.9,
   "shop": "dragoneye",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-secrets-of-strixhaven-lorehold-spirit-p-12368.html"
  },
  {
@@ -4007,8 +4008,8 @@
  },
  {
   "baseline": true,
-  "change": "price 329.90 → 279.90 zł",
-  "changedAt": "2026-11-28T09:18:04Z",
+  "change": "sold out",
+  "changedAt": "2026-12-02T08:17:26Z",
   "deck": "marvel-super-heroes-avengers-assemble",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardstore-31272",
@@ -4018,13 +4019,13 @@
   "pid": 12544,
   "price": 279.9,
   "shop": "dragoneye",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-avengers-assemble-p-12544.html"
  },
  {
   "baseline": true,
-  "change": "price 329.90 → 279.90 zł",
-  "changedAt": "2026-11-28T09:18:04Z",
+  "change": "sold out",
+  "changedAt": "2026-12-02T08:17:26Z",
   "deck": "marvel-super-heroes-doom-prevails",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardstore-31275",
@@ -4034,13 +4035,13 @@
   "pid": 12545,
   "price": 279.9,
   "shop": "dragoneye",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-doom-prevails-p-12545.html"
  },
  {
   "baseline": true,
-  "change": "price 329.90 → 279.90 zł",
-  "changedAt": "2026-11-28T09:18:04Z",
+  "change": "sold out",
+  "changedAt": "2026-12-02T08:17:26Z",
   "deck": "marvel-super-heroes-fantastic-four",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardstore-31274",
@@ -4050,13 +4051,13 @@
   "pid": 12546,
   "price": 279.9,
   "shop": "dragoneye",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-the-fantastic-four-p-12546.html"
  },
  {
   "baseline": true,
-  "change": "price 329.90 → 279.90 zł",
-  "changedAt": "2026-11-28T09:18:04Z",
+  "change": "sold out",
+  "changedAt": "2026-12-02T08:17:26Z",
   "deck": "marvel-super-heroes-wakanda-forever",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardstore-31273",
@@ -4066,7 +4067,7 @@
   "pid": 12547,
   "price": 279.9,
   "shop": "dragoneye",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-wakanda-forever-p-12547.html"
  },
  {
@@ -4165,8 +4166,8 @@
  },
  {
   "baseline": true,
-  "change": "price 199.90 → 149.90 zł",
-  "changedAt": "2026-11-28T09:18:04Z",
+  "change": "sold out",
+  "changedAt": "2026-12-02T08:17:26Z",
   "deck": "aetherdrift-living-energy",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardtrader-314238",
@@ -4176,7 +4177,7 @@
   "pid": 9549,
   "price": 149.9,
   "shop": "dragoneye",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-aetherdrift-commander-deck-living-energy-p-9549.html"
  },
  {
@@ -7903,8 +7904,8 @@
  },
  {
   "baseline": true,
-  "change": "price 215.00 → 204.25 zł",
-  "changedAt": "2026-11-24T21:17:41Z",
+  "change": "sold out",
+  "changedAt": "2026-12-02T08:17:26Z",
   "deck": "doctor-who-blast-from-the-past",
   "firstSeen": "2026-10-01T00:39:10Z",
   "group": "cardtrader-246951",
@@ -7914,13 +7915,13 @@
   "pid": 3501,
   "price": 204.25,
   "shop": "panmysza",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://panmysza.pl/pl/p/Universes-Beyond-Doctor-Who-Commander-Deck-Blast-From-The-Past/3501"
  },
  {
   "baseline": true,
-  "change": "price 195.00 → 185.25 zł",
-  "changedAt": "2026-11-24T21:17:41Z",
+  "change": "sold out",
+  "changedAt": "2026-12-02T08:17:26Z",
   "deck": "doctor-who-paradox-power",
   "firstSeen": "2026-10-01T00:39:10Z",
   "group": "cardtrader-246953",
@@ -7930,7 +7931,7 @@
   "pid": 3503,
   "price": 185.25,
   "shop": "panmysza",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://panmysza.pl/pl/p/Universes-Beyond-Doctor-Who-Commander-Deck-Paradox-Power/3503"
  },
  {
