@@ -7097,8 +7097,8 @@
  },
  {
   "baseline": true,
-  "change": "back in stock, price 1.00 → 2499.99 zł",
-  "changedAt": "2026-11-09T19:17:53Z",
+  "change": "price 2499.99 → 2199.99 zł",
+  "changedAt": "2026-12-03T16:18:12Z",
   "deck": "star-trek-collector-set",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "frostmagic-magic-the-gathering-star-trek-commander-display-collector-s-edition",
@@ -7106,7 +7106,7 @@
   "id": "mrpuggy-14255",
   "name": "Magic: The Gathering - Star Trek - Commander Decks Set – Collector's Editions",
   "pid": 14255,
-  "price": 2499.99,
+  "price": 2199.99,
   "shop": "mrpuggy",
   "status": "in_stock",
   "url": "https://mrpuggy.pl/pl/p/Magic-The-Gathering-Star-Trek-Commander-Decks-Set-Collectors-Editions/14255"

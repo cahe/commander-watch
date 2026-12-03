@@ -6890,5 +6890,19 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/400889"
+ },
+ {
+  "at": "2026-12-03T16:18:12Z",
+  "cheapest": true,
+  "deck": "Star Trek",
+  "group": "frostmagic-magic-the-gathering-star-trek-commander-display-collector-s-edition",
+  "id": "mrpuggy-14255",
+  "inStock": 1,
+  "kind": "price",
+  "old": 2499.99,
+  "price": 2199.99,
+  "shop": "mrpuggy",
+  "status": "in_stock",
+  "url": "https://mrpuggy.pl/pl/p/Magic-The-Gathering-Star-Trek-Commander-Decks-Set-Collectors-Editions/14255"
  }
 ]
