@@ -582,8 +582,8 @@
  {
   "baseline": true,
   "box": "data/boxes/151469.webp",
-  "change": "price 894.05 → 890.08 zł",
-  "changedAt": "2026-12-02T14:17:28Z",
+  "change": "price 890.08 → 889.99 zł",
+  "changedAt": "2026-12-03T09:17:36Z",
   "cheapest": true,
   "deck": "kaldheim-elven-empire",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -594,9 +594,9 @@
   "lowLogged": 664.17,
   "name": "Commander: Kaldheim: \"Elven Empire\" Deck",
   "pid": 151469,
-  "price": 890.08,
+  "price": 889.99,
   "recent": [
-   890.08
+   889.99
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -787,8 +787,8 @@
  {
   "baseline": true,
   "box": "data/boxes/160508.webp",
-  "change": "price 892.84 → 887.69 zł",
-  "changedAt": "2026-12-02T14:17:28Z",
+  "change": "price 887.69 → 888.79 zł",
+  "changedAt": "2026-12-03T09:17:36Z",
   "cheapest": true,
   "deck": "adventures-in-the-forgotten-realms-planar-portal",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -799,9 +799,9 @@
   "lowLogged": 549.61,
   "name": "Commander: Adventures in the Forgotten Realms | \"Planar Portal\" Deck",
   "pid": 160508,
-  "price": 887.69,
+  "price": 888.79,
   "recent": [
-   887.69
+   888.79
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -994,8 +994,8 @@
  {
   "baseline": true,
   "box": "data/boxes/208726.webp",
-  "change": "price 411.38 → 409.56 zł",
-  "changedAt": "2026-12-02T14:17:28Z",
+  "change": "price 409.56 → 409.52 zł",
+  "changedAt": "2026-12-03T09:17:36Z",
   "cheapest": false,
   "deck": "streets-of-new-capenna-obscura-operation",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1005,9 +1005,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/208726/show_commander-streets-of-new-capenna-obscura-operation-deck-commander-streets-of-new-capenna.jpg",
   "name": "Commander: Streets of New Capenna | \"Obscura Operation\" Deck",
   "pid": 208726,
-  "price": 409.56,
+  "price": 409.52,
   "recent": [
-   409.56
+   409.52
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2765,8 +2765,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322100.webp",
-  "change": "price 266.24 → 264.68 zł",
-  "changedAt": "2026-12-02T14:17:28Z",
+  "change": "price 264.68 → 265.03 zł",
+  "changedAt": "2026-12-03T09:17:36Z",
   "cheapest": false,
   "deck": "final-fantasy-scions-spellcraft",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2776,9 +2776,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322100/show_magic-the-gathering-final-fantasy-d20-scions-spellcraft-commander-deck-commander-magic-the-gathering-final-fantasy.jpg",
   "name": "FINAL FANTASY: \"Scions & Spellcraft\" Commander Deck",
   "pid": 322100,
-  "price": 264.68,
+  "price": 265.03,
   "recent": [
-   264.68
+   265.03
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2947,8 +2947,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322531.webp",
-  "change": "price 324.65 → 322.78 zł",
-  "changedAt": "2026-12-02T14:17:28Z",
+  "change": "price 322.78 → 323.18 zł",
+  "changedAt": "2026-12-03T09:17:36Z",
   "cheapest": true,
   "deck": "tarkir-dragonstorm-abzan-armor",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2959,9 +2959,9 @@
   "lowLogged": 282.77,
   "name": "Commander: Tarkir Dragonstorm | \"Abzan Armor\" Commander Deck",
   "pid": 322531,
-  "price": 322.78,
+  "price": 323.18,
   "recent": [
-   322.78
+   323.18
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3082,8 +3082,8 @@
  {
   "baseline": true,
   "box": "data/boxes/352408.webp",
-  "change": "price 205.25 → 206.49 zł",
-  "changedAt": "2026-12-02T14:17:28Z",
+  "change": "price 206.49 → 204.32 zł",
+  "changedAt": "2026-12-03T09:17:36Z",
   "cheapest": true,
   "deck": "lorwyn-eclipsed-blight-curse",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3094,9 +3094,9 @@
   "lowLogged": 172.53,
   "name": "Lorwyn Eclipsed: \"Blight Curse\" Commander Deck",
   "pid": 352408,
-  "price": 206.49,
+  "price": 204.32,
   "recent": [
-   206.49
+   204.32
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3105,8 +3105,8 @@
  {
   "baseline": true,
   "box": "data/boxes/354096.webp",
-  "change": "price 178.18 → 179.36 zł",
-  "changedAt": "2026-12-02T14:17:28Z",
+  "change": "price 179.36 → 177.37 zł",
+  "changedAt": "2026-12-03T09:17:36Z",
   "cheapest": false,
   "deck": "teenage-mutant-ninja-turtles-turtle-power",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3116,9 +3116,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/354096/show_teenage-mutant-ninja-turtles-turtle-power-commander-deck-commander-teenage-mutant-ninja-turtles.jpg",
   "name": "Teenage Mutant Ninja Turtles: \"Turtle Power!\" Commander Deck",
   "pid": 354096,
-  "price": 179.36,
+  "price": 177.37,
   "recent": [
-   179.36
+   177.37
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3426,8 +3426,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389398.webp",
-  "change": "price 305.47 → 423.34 zł",
-  "changedAt": "2026-12-02T14:17:28Z",
+  "change": "price 423.34 → 304.08 zł",
+  "changedAt": "2026-12-03T09:17:36Z",
   "cheapest": true,
   "deck": "foundations-starter-calling-all-angels",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3438,9 +3438,9 @@
   "lowLogged": 172.21,
   "name": "Foundations: \"Calling All Angels\" Commander Deck",
   "pid": 389398,
-  "price": 423.34,
+  "price": 304.08,
   "recent": [
-   423.34
+   304.08
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3449,8 +3449,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389399.webp",
-  "change": "price 130.89 → 148.56 zł",
-  "changedAt": "2026-12-02T14:17:28Z",
+  "change": "price 148.56 → 130.30 zł",
+  "changedAt": "2026-12-03T09:17:36Z",
   "cheapest": true,
   "deck": "foundations-starter-keen-engineering",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3461,9 +3461,9 @@
   "lowLogged": 111.01,
   "name": "Foundations: \"Keen Engineering\" Commander Deck",
   "pid": 389399,
-  "price": 148.56,
+  "price": 130.3,
   "recent": [
-   148.56
+   130.3
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3472,8 +3472,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389400.webp",
-  "change": "price 252.08 → 367.28 zł",
-  "changedAt": "2026-12-02T14:17:28Z",
+  "change": "price 367.28 → 250.94 zł",
+  "changedAt": "2026-12-03T09:17:36Z",
   "cheapest": true,
   "deck": "foundations-starter-wretched-ranks",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3484,9 +3484,9 @@
   "lowLogged": 146.74,
   "name": "Foundations: \"Wretched Ranks\" Commander Deck",
   "pid": 389400,
-  "price": 367.28,
+  "price": 250.94,
   "recent": [
-   367.28
+   250.94
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3495,8 +3495,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389401.webp",
-  "change": "price 269.89 → 395.25 zł",
-  "changedAt": "2026-12-02T14:17:28Z",
+  "change": "price 395.25 → 268.67 zł",
+  "changedAt": "2026-12-03T09:17:36Z",
   "cheapest": true,
   "deck": "foundations-starter-reign-of-dragons",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3507,9 +3507,9 @@
   "lowLogged": 190.73,
   "name": "Foundations: \"Reign of Dragons\" Commander Deck",
   "pid": 389401,
-  "price": 395.25,
+  "price": 268.67,
   "recent": [
-   395.25
+   268.67
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3518,8 +3518,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389402.webp",
-  "change": "price 314.41 → 507.46 zł",
-  "changedAt": "2026-12-02T14:17:28Z",
+  "change": "price 507.46 → 312.99 zł",
+  "changedAt": "2026-12-03T09:17:36Z",
   "cheapest": true,
   "deck": "foundations-starter-tramplesaurus-rex",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3530,9 +3530,9 @@
   "lowLogged": 190.68,
   "name": "Foundations: \"Tramplesaurus Rex\" Commander Deck",
   "pid": 389402,
-  "price": 507.46,
+  "price": 312.99,
   "recent": [
-   507.46
+   312.99
   ],
   "shop": "cardtrader",
   "status": "in_stock",
