@@ -7040,5 +7040,89 @@
   "shop": "panmysza",
   "status": "out_of_stock",
   "url": "https://panmysza.pl/pl/p/Universes-Beyond-Fallout-Commander-Deck-Scrappy-Survivors-ENG/4384"
+ },
+ {
+  "at": "2026-12-03T14:17:30Z",
+  "best": {
+   "price": 240,
+   "shop": "frostmagic"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Avengers Assemble",
+  "group": "cardstore-31272",
+  "id": "panmysza-11771",
+  "inStock": 7,
+  "kind": "restock",
+  "price": 200.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Avengers-Assemble/11771"
+ },
+ {
+  "at": "2026-12-03T14:17:30Z",
+  "best": {
+   "price": 234.9,
+   "shop": "dragoneye"
+  },
+  "cheapest": false,
+  "deck": "Reality Fracture – Multiverse Reforged",
+  "group": "cardstore-31606",
+  "id": "panmysza-12455",
+  "inStock": 4,
+  "kind": "restock",
+  "price": 240.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Reality-Fracture-Commander-Deck-Multiverse-Reforged/12455"
+ },
+ {
+  "at": "2026-12-03T14:17:30Z",
+  "cheapest": true,
+  "deck": "Warhammer 40K Necron Dynasties",
+  "group": "cardtrader-211580",
+  "id": "cardtrader-211580",
+  "inStock": 0,
+  "kind": "price",
+  "old": 1277.72,
+  "price": 1064.43,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/211580"
+ },
+ {
+  "at": "2026-12-03T14:17:30Z",
+  "best": {
+   "price": 180,
+   "shop": "frostmagic"
+  },
+  "cheapest": true,
+  "deck": "Secrets of Strixhaven Quandrix Unlimited",
+  "group": "cardtrader-370599",
+  "id": "cardtrader-370599",
+  "inStock": 4,
+  "kind": "price",
+  "old": 179.82,
+  "price": 175.54,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370599"
+ },
+ {
+  "at": "2026-12-03T14:17:30Z",
+  "best": {
+   "price": 239.99,
+   "shop": "wilczek"
+  },
+  "cheapest": true,
+  "deck": "Star Trek Landing Party",
+  "group": "cardstore-31903",
+  "id": "cardtrader-400889",
+  "inStock": 7,
+  "kind": "price",
+  "old": 239.72,
+  "price": 233.73,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400889"
  }
 ]
