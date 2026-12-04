@@ -6990,5 +6990,54 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/400895"
+ },
+ {
+  "at": "2026-12-04T13:18:11Z",
+  "best": {
+   "price": 279.0,
+   "shop": "time4magic"
+  },
+  "deck": "Secrets of Strixhaven Silverquill Influence",
+  "group": "cardtrader-370595",
+  "id": "panmysza-10750",
+  "inStock": 3,
+  "kind": "soldout",
+  "price": 325.0,
+  "shop": "panmysza",
+  "status": "out_of_stock",
+  "url": "https://panmysza.pl/pl/p/Secrets-of-Strixhaven-Commander-Deck-Silverquill-Influence/10750"
+ },
+ {
+  "at": "2026-12-04T13:18:11Z",
+  "best": {
+   "price": 190.0,
+   "shop": "wargamer"
+  },
+  "deck": "Teenage Mutant Ninja Turtles – Turtle Power!",
+  "group": "cardstore-30911",
+  "id": "panmysza-9933",
+  "inStock": 5,
+  "kind": "soldout",
+  "price": 165.0,
+  "shop": "panmysza",
+  "status": "out_of_stock",
+  "url": "https://panmysza.pl/pl/p/Teenage-Mutant-Ninja-Turtles-Commander-Deck/9933"
+ },
+ {
+  "at": "2026-12-04T13:18:11Z",
+  "best": {
+   "price": 190.0,
+   "shop": "wargamer"
+  },
+  "cheapest": true,
+  "deck": "Teenage Mutant Ninja Turtles – Turtle Power!",
+  "group": "cardstore-30911",
+  "id": "cardtrader-354096",
+  "inStock": 5,
+  "kind": "cheapest",
+  "price": 175.45,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/354096"
  }
 ]
