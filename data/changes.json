@@ -6904,5 +6904,91 @@
   "shop": "mrpuggy",
   "status": "in_stock",
   "url": "https://mrpuggy.pl/pl/p/Magic-The-Gathering-Star-Trek-Commander-Decks-Set-Collectors-Editions/14255"
+ },
+ {
+  "at": "2026-12-04T09:18:09Z",
+  "cheapest": true,
+  "deck": "Warhammer 40K Necron Dynasties",
+  "group": "cardtrader-211580",
+  "id": "cardtrader-211580",
+  "inStock": 0,
+  "kind": "price",
+  "old": 1064.43,
+  "price": 977.15,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/211580"
+ },
+ {
+  "at": "2026-12-04T09:18:09Z",
+  "best": {
+   "price": 485.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Star Trek Federation Fleet",
+  "group": "cardtrader-400892",
+  "id": "cardtrader-400892",
+  "inStock": 1,
+  "kind": "price",
+  "old": 315.54,
+  "price": 304.89,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400892"
+ },
+ {
+  "at": "2026-12-04T09:18:09Z",
+  "best": {
+   "price": 485.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Star Trek Landing Party",
+  "group": "cardtrader-400893",
+  "id": "cardtrader-400893",
+  "inStock": 1,
+  "kind": "price",
+  "old": 405.0,
+  "price": 380.4,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400893"
+ },
+ {
+  "at": "2026-12-04T09:18:09Z",
+  "best": {
+   "price": 420.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Star Trek Klingon Fury",
+  "group": "cardtrader-400894",
+  "id": "cardtrader-400894",
+  "inStock": 1,
+  "kind": "price",
+  "old": 293.62,
+  "price": 260.47,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400894"
+ },
+ {
+  "at": "2026-12-04T09:18:09Z",
+  "best": {
+   "price": 600.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Star Trek We Are The Borg",
+  "group": "cardtrader-400895",
+  "id": "cardtrader-400895",
+  "inStock": 1,
+  "kind": "price",
+  "old": 559.84,
+  "price": 535.86,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400895"
  }
 ]
