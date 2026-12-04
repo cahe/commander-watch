@@ -8704,6 +8704,8 @@
  },
  {
   "baseline": true,
+  "change": "sold out",
+  "changedAt": "2026-12-04T22:18:10Z",
   "deck": "evergreen-starter-commadner-token-triumph",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardtrader-224266",
@@ -8713,7 +8715,7 @@
   "pid": 456,
   "price": 169.0,
   "shop": "time4magic",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://time4magic.pl/pl/p/Starter-Commander-Deck-Token-Triump/456"
  },
  {
