@@ -6336,8 +6336,8 @@
  },
  {
   "baseline": true,
-  "change": "price 1599.99 → 1669.99 zł",
-  "changedAt": "2026-11-30T09:17:15Z",
+  "change": "price 1669.99 → 1799.99 zł",
+  "changedAt": "2026-12-04T16:18:12Z",
   "deck": "the-lord-of-the-rings-tales-of-middle-earth-set",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "magiccafe-22922",
@@ -6345,7 +6345,7 @@
   "id": "magiccafe-22922",
   "name": "The Lord of the Rings: Tales of Middle-earth Commander Deck Set (4)",
   "pid": 22922,
-  "price": 1669.99,
+  "price": 1799.99,
   "shop": "magiccafe",
   "status": "in_stock",
   "url": "https://magiccafe.eu/product/the-lord-of-the-rings-tales-of-middle-earth-commander-deck-set-4/"

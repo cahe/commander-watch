@@ -7089,5 +7089,19 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/354096"
+ },
+ {
+  "at": "2026-12-04T16:18:12Z",
+  "cheapest": true,
+  "deck": "The Lord of the Rings – Tales of Middle-earth",
+  "group": "magiccafe-22922",
+  "id": "magiccafe-22922",
+  "inStock": 1,
+  "kind": "price",
+  "old": 1669.99,
+  "price": 1799.99,
+  "shop": "magiccafe",
+  "status": "in_stock",
+  "url": "https://magiccafe.eu/product/the-lord-of-the-rings-tales-of-middle-earth-commander-deck-set-4/"
  }
 ]
