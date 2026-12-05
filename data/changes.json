@@ -6733,5 +6733,40 @@
   "shop": "time4magic",
   "status": "out_of_stock",
   "url": "https://time4magic.pl/pl/p/Starter-Commander-Deck-Token-Triump/456"
+ },
+ {
+  "at": "2026-12-05T13:17:38Z",
+  "best": {
+   "price": 209.99,
+   "shop": "wilczek"
+  },
+  "deck": "Secrets of Strixhaven Lorehold Spirit",
+  "group": "cardtrader-370598",
+  "id": "magiccafe-28223",
+  "inStock": 1,
+  "kind": "price",
+  "old": 229.99,
+  "price": 249.99,
+  "shop": "magiccafe",
+  "status": "out_of_stock",
+  "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-deck-lorehold-spirit/"
+ },
+ {
+  "at": "2026-12-05T13:17:38Z",
+  "best": {
+   "price": 1099.99,
+   "shop": "wilczek"
+  },
+  "cheapest": false,
+  "deck": "Secrets of Strixhaven",
+  "group": "magiccafe-28221",
+  "id": "magiccafe-28221",
+  "inStock": 2,
+  "kind": "price",
+  "old": 1399.99,
+  "price": 1149.99,
+  "shop": "magiccafe",
+  "status": "in_stock",
+  "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-decks-set-5/"
  }
 ]

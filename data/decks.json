@@ -6752,8 +6752,8 @@
  },
  {
   "baseline": true,
-  "change": "price 999.99 → 1399.99 zł",
-  "changedAt": "2026-11-12T20:17:15Z",
+  "change": "price 1399.99 → 1149.99 zł",
+  "changedAt": "2026-12-05T13:17:38Z",
   "deck": "secrets-of-strixhaven-set",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "magiccafe-28221",
@@ -6761,15 +6761,15 @@
   "id": "magiccafe-28221",
   "name": "Secrets of Strixhaven Commander Decks Set (5)",
   "pid": 28221,
-  "price": 1399.99,
+  "price": 1149.99,
   "shop": "magiccafe",
   "status": "in_stock",
   "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-decks-set-5/"
  },
  {
   "baseline": true,
-  "change": "price 193.99 → 229.99 zł",
-  "changedAt": "2026-11-12T20:17:15Z",
+  "change": "price 229.99 → 249.99 zł",
+  "changedAt": "2026-12-05T13:17:38Z",
   "deck": "secrets-of-strixhaven-lorehold-spirit",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardtrader-370598",
@@ -6777,7 +6777,7 @@
   "id": "magiccafe-28223",
   "name": "Secrets of Strixhaven Commander Deck Lorehold Spirit",
   "pid": 28223,
-  "price": 229.99,
+  "price": 249.99,
   "shop": "magiccafe",
   "status": "out_of_stock",
   "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-deck-lorehold-spirit/"
