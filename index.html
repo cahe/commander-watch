@@ -204,6 +204,8 @@ input[type="search"], select { font: 15px var(--font); padding: 9px 12px; border
 .sp.best b { color: var(--ok); font-weight: 700; }
 .sp.out_of_stock { color: var(--faint); }
 .sp.out_of_stock b { text-decoration: line-through; text-decoration-thickness: 1px; }
+.sp.unknown { color: var(--faint); }
+.sp.unknown b::after { content: "?"; margin-left: 1px; }
 .prices:not(.all) > .extra { display: none; }
 .sp-more { grid-column: 1 / -1; justify-self: start; margin-top: 2px; padding: 3px 0; border: 0; background: none; color: var(--accent); font: 500 13px var(--font); cursor: pointer; }
 .sp-more:hover { text-decoration: underline; }
@@ -540,8 +542,13 @@ function toast(text) {
   t.textContent = text; t.classList.add("show");
   clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove("show"), 9000);
 }
-const STATUS_LABEL = { in_stock: "In stock", preorder: "Pre-order", out_of_stock: "Out of stock" };
-const OFFER_WORD = { in_stock: "in stock", preorder: "pre-order", out_of_stock: "sold out" };
+const STATUS_LABEL = { in_stock: "In stock", preorder: "Pre-order", out_of_stock: "Out of stock", unknown: "Shop not answering" };
+const OFFER_WORD = { in_stock: "in stock", preorder: "pre-order", out_of_stock: "sold out", unknown: "shop not answering, last known price" };
+// A shop that hasn't answered for about a day: its listings keep their last price but count as neither in stock nor sold out.
+const STALE_AFTER = 24;  // failed checks in a row
+function markStale(decks, meta) {
+  for (const d of decks) if ((meta?.shops?.[d.shop]?.failStreak || 0) >= STALE_AFTER) d.status = "unknown";
+}
 // A preorder is shown as in stock: shops label the same release differently, and it ships when the others do.
 const shownStatus = (s) => (s === "preorder" ? "in_stock" : STATUS_LABEL[s] ? s : "out_of_stock");
 const state = { decks: [], meta: null, changes: null, changeFilter: "", shop: "", q: "", status: "in_stock", sort: "seen" };
@@ -692,7 +699,7 @@ function shopPrices(g, best, key, rerender) {
     if (!shown.has(o)) cls.push("extra");
     box.append(el("a", { class: cls.join(" "), href: safeUrl(o.url), target: "_blank", rel: "noopener", title: `${o.name}: ${OFFER_WORD[status]}` },
       el("span", { class: "shop", text: shopName(o.shop) }), el("span", { class: "lead", "aria-hidden": "true" }),
-      el("b", { text: money(o.shop, o.price) }), status === "out_of_stock" ? el("span", { class: "vh", text: ", sold out" }) : null));
+      el("b", { text: money(o.shop, o.price) }), status === "in_stock" ? null : el("span", { class: "vh", text: ", " + OFFER_WORD[status] })));
   }
   const hidden = g.offers.length - shown.size;
   if (hidden) {
@@ -709,8 +716,12 @@ function shopPrices(g, best, key, rerender) {
   return box;
 }
 function stockText(g) {
-  const n = g.offers.filter(orderable).length;
-  return n ? `In stock at ${n} of ${g.offers.length} shops` : `Sold out at ${g.offers.length === 1 ? "its only shop" : `all ${g.offers.length} shops`}`;
+  const n = g.offers.filter(orderable).length, all = g.offers.length;
+  if (n) return `In stock at ${n} of ${all} shops`;
+  const quiet = g.offers.filter(o => o.status === "unknown").length, known = all - quiet;
+  if (!known) return all === 1 ? "Its only shop isn't answering" : `None of its ${all} shops are answering`;
+  const sold = `Sold out at ${known === 1 ? (quiet ? "1 shop" : "its only shop") : `all ${known} shops`}`;
+  return quiet ? `${sold}; ${quiet} more ${quiet === 1 ? "isn't" : "aren't"} answering` : sold;
 }
 
 const BOX = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6z"/><path d="M6 7h12M9 3v4"/></svg>';
@@ -947,7 +958,7 @@ function priceCell(g, best, opts) {
   const head = best
     ? el("a", { class: "buy", href: safeUrl(best.url), target: "_blank", rel: "noopener", title: `Open ${best.name} at ${shopName(best.shop)}` },
         el("b", { class: "big", text: money(best.shop, best.price) }), " ",
-        el("span", { class: "where", text: `at ${shopName(best.shop)}` + (orderable(best) ? "" : ", sold out") }))
+        el("span", { class: "where", text: `at ${shopName(best.shop)}` + (orderable(best) ? "" : ", " + OFFER_WORD[shownStatus(best.status)].split(",")[0]) }))
     : el("span", { class: "buy" }, el("b", { class: "big", text: "—" }), el("span", { class: "where", text: "No price" }));
   const cell = el("div", { class: "row-price" }, head,
     el("span", { class: "avail", text: stockText(g) }),
@@ -1378,6 +1389,7 @@ async function load() {
       const before = dataKey ? newestChange() : null;  // null on the first load: no sound for what's already there
       state.decks = JSON.parse(decks);
       state.meta = JSON.parse(meta);
+      markStale(state.decks, state.meta);
       state.changes = JSON.parse(changes);
       state.history = JSON.parse(history);
       dataKey = key;

@@ -591,14 +591,19 @@ def test_wilczek_403_pauses_for_a_day(monkeypatch, tmp_path):
     assert len(asked) == 1
     assert wilczek()["failStreak"] == 2 and wilczek()["pausedUntil"] == until
 
-    def pause_over():
+    def pause_over(until="2026-01-01T00:00:00Z"):
         state = json.loads(check.STATE_FILE.read_text())
-        state["shops"]["wilczek"]["pausedUntil"] = "2026-01-01T00:00:00Z"
+        state["shops"]["wilczek"]["pausedUntil"] = until
         check.STATE_FILE.write_text(json.dumps(state))
 
     pause_over()
     check.main()  # still refused: one more request, another day
     assert len(asked) == 2 and wilczek()["pausedUntil"] >= until
+    # A run a little before the pause ends (the next day's run started a minute earlier) asks too.
+    soon = check.datetime.now(check.timezone.utc) + check.timedelta(minutes=5)
+    pause_over(soon.isoformat().replace("+00:00", "Z"))
+    check.main()
+    assert len(asked) == 3
     pause_over()
     code[0] = 200
     check.main()

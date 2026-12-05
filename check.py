@@ -714,6 +714,7 @@ VANISHING_SHOPS = {"frostmagic", "dragoneye", "panmysza"}
 # Shops we leave alone for PAUSE_HOURS after an HTTP 403 (state.json: pausedUntil). Paused checks still count as failed.
 PAUSE_ON_403 = {"wilczek"}
 PAUSE_HOURS = 24
+PAUSE_SLACK = timedelta(minutes=15)
 
 
 # ---------------------------------------------------------------------- grouping
@@ -1224,7 +1225,8 @@ def main() -> int:
         shop, (_, scan) = item
         started = time.monotonic()
         until = state["shops"].get(shop, {}).get("pausedUntil")
-        if until and now < datetime.fromisoformat(until):
+        # The slack lets the same hourly slot ask again: its start time varies by a minute or so.
+        if until and now < datetime.fromisoformat(until) - PAUSE_SLACK:
             return ([], [f"refused earlier, paused until {until}"]), 0.0  # no "HTTP 403" here: it would extend the pause
         try:
             result = scan(requests.Session())
