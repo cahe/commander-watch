@@ -787,8 +787,8 @@
  {
   "baseline": true,
   "box": "data/boxes/160508.webp",
-  "change": "price 893.87 → 897.72 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 897.72 → 4451.85 zł",
+  "changedAt": "2026-12-05T19:17:35Z",
   "cheapest": true,
   "deck": "adventures-in-the-forgotten-realms-planar-portal",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -799,9 +799,9 @@
   "lowLogged": 549.61,
   "name": "Commander: Adventures in the Forgotten Realms | \"Planar Portal\" Deck",
   "pid": 160508,
-  "price": 897.72,
+  "price": 4451.85,
   "recent": [
-   897.72
+   4451.85
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3521,8 +3521,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389402.webp",
-  "change": "price 509.41 → 309.83 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 309.83 → 348.58 zł",
+  "changedAt": "2026-12-05T19:17:35Z",
   "cheapest": true,
   "deck": "foundations-starter-tramplesaurus-rex",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3533,9 +3533,9 @@
   "lowLogged": 190.68,
   "name": "Foundations: \"Tramplesaurus Rex\" Commander Deck",
   "pid": 389402,
-  "price": 309.83,
+  "price": 348.58,
   "recent": [
-   309.83
+   348.58
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3636,8 +3636,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400891.webp",
-  "change": "price 335.62 → 336.17 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 336.17 → 332.03 zł",
+  "changedAt": "2026-12-05T19:17:35Z",
   "cheapest": true,
   "deck": "star-trek-we-are-the-borg",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3648,9 +3648,9 @@
   "lowLogged": 334.36,
   "name": "Star Trek | \"We Are the Borg\" Commander Deck",
   "pid": 400891,
-  "price": 336.17,
+  "price": 332.03,
   "recent": [
-   336.17
+   332.03
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -8538,6 +8538,8 @@
  },
  {
   "baseline": true,
+  "change": "sold out",
+  "changedAt": "2026-12-05T19:17:35Z",
   "deck": "doctor-who-blast-from-the-past",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardtrader-246951",
@@ -8547,7 +8549,7 @@
   "pid": 378,
   "price": 179.0,
   "shop": "time4magic",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://time4magic.pl/pl/p/Doctor-Who-Commander-Deck-Blast-from-the-Past/378"
  },
  {
