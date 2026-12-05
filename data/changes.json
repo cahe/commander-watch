@@ -1,105 +1,5 @@
 [
  {
-  "at": "2026-11-05T14:17:42Z",
-  "deck": "Secrets of Strixhaven Witherbloom Pestilence",
-  "group": "cardtrader-370597",
-  "id": "magiccafe-28227",
-  "inStock": 0,
-  "kind": "soldout",
-  "price": 254.5,
-  "shop": "magiccafe",
-  "status": "out_of_stock",
-  "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-deck-witherbloom-pestilence/"
- },
- {
-  "at": "2026-11-05T14:17:42Z",
-  "best": {
-   "price": 184.9,
-   "shop": "dragoneye"
-  },
-  "deck": "Secrets of Strixhaven Lorehold Spirit",
-  "group": "cardtrader-370598",
-  "id": "magiccafe-28223",
-  "inStock": 2,
-  "kind": "soldout",
-  "price": 193.99,
-  "shop": "magiccafe",
-  "status": "out_of_stock",
-  "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-deck-lorehold-spirit/"
- },
- {
-  "at": "2026-11-05T14:17:42Z",
-  "best": {
-   "price": 699.99,
-   "shop": "wilczek"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – Federation Fleet",
-  "group": "cardtrader-400892",
-  "id": "cardtrader-400892",
-  "inStock": 1,
-  "kind": "price",
-  "old": 644.21,
-  "price": 617.63,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400892"
- },
- {
-  "at": "2026-11-05T14:17:42Z",
-  "best": {
-   "price": 699.99,
-   "shop": "wilczek"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – Landing Party",
-  "group": "cardtrader-400893",
-  "id": "cardtrader-400893",
-  "inStock": 1,
-  "kind": "price",
-  "old": 644.21,
-  "price": 617.63,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400893"
- },
- {
-  "at": "2026-11-05T14:17:42Z",
-  "best": {
-   "price": 699.99,
-   "shop": "wilczek"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – Klingon Fury",
-  "group": "cardtrader-400894",
-  "id": "cardtrader-400894",
-  "inStock": 1,
-  "kind": "price",
-  "old": 644.21,
-  "price": 617.63,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400894"
- },
- {
-  "at": "2026-11-05T14:17:42Z",
-  "best": {
-   "price": 699.99,
-   "shop": "wilczek"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – We Are The Borg",
-  "group": "cardtrader-400895",
-  "id": "cardtrader-400895",
-  "inStock": 1,
-  "kind": "price",
-  "old": 666.33,
-  "price": 639.59,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400895"
- },
- {
   "at": "2026-11-06T08:17:48Z",
   "best": {
    "price": 199.0,
@@ -6768,5 +6668,53 @@
   "shop": "magiccafe",
   "status": "in_stock",
   "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-decks-set-5/"
+ },
+ {
+  "at": "2026-12-05T14:17:49Z",
+  "best": {
+   "price": 199.0,
+   "shop": "time4magic"
+  },
+  "cheapest": true,
+  "deck": "Evergreen – Starter Commadner – Grave Danger",
+  "group": "cardtrader-224263",
+  "id": "cardtrader-224263",
+  "inStock": 2,
+  "kind": "cheapest",
+  "price": 193.93,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/224263"
+ },
+ {
+  "at": "2026-12-05T14:17:49Z",
+  "best": {
+   "price": 279.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "Edge of Eternities “World Shaper”",
+  "group": "cardtrader-322694",
+  "id": "cardtrader-322694",
+  "inStock": 1,
+  "kind": "cheapest",
+  "price": 269.56,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322694"
+ },
+ {
+  "at": "2026-12-05T14:17:49Z",
+  "cheapest": true,
+  "deck": "Outlaws of Thunder Junction Quick Draw",
+  "group": "cardtrader-279478",
+  "id": "cardtrader-279478",
+  "inStock": 0,
+  "kind": "price",
+  "old": 596.96,
+  "price": 576.77,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/279478"
  }
 ]
