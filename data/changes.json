@@ -6656,5 +6656,21 @@
   "shop": "time4magic",
   "status": "out_of_stock",
   "url": "https://time4magic.pl/pl/p/Doctor-Who-Commander-Deck-Blast-from-the-Past/378"
+ },
+ {
+  "at": "2026-12-06T17:17:38Z",
+  "best": {
+   "price": 379.99,
+   "shop": "wilczek"
+  },
+  "deck": "Fallout Mutant Menace",
+  "group": "cardstore-28765",
+  "id": "magiccafe-19066",
+  "inStock": 3,
+  "kind": "soldout",
+  "price": 387.99,
+  "shop": "magiccafe",
+  "status": "out_of_stock",
+  "url": "https://magiccafe.eu/product/magic-the-gathering-fallout-commander-deck-mutant-menace/"
  }
 ]

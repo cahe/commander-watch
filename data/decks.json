@@ -6002,8 +6002,8 @@
  },
  {
   "baseline": true,
-  "change": "back in stock",
-  "changedAt": "2026-11-12T20:17:15Z",
+  "change": "sold out",
+  "changedAt": "2026-12-06T17:17:38Z",
   "deck": "fallout-mutant-menace",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardstore-28765",
@@ -6013,7 +6013,7 @@
   "pid": 19066,
   "price": 387.99,
   "shop": "magiccafe",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://magiccafe.eu/product/magic-the-gathering-fallout-commander-deck-mutant-menace/"
  },
  {
