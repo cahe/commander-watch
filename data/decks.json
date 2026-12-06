@@ -6689,8 +6689,8 @@
  },
  {
   "baseline": true,
-  "change": "listed",
-  "changedAt": "2026-10-02T14:29:54Z",
+  "change": "sold out",
+  "changedAt": "2026-12-06T23:17:59Z",
   "deck": "lorwyn-eclipsed-blight-curse",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardtrader-352408",
@@ -6700,7 +6700,7 @@
   "pid": 27522,
   "price": 219.99,
   "shop": "magiccafe",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://magiccafe.eu/product/lorwyn-eclipsed-commander-decks-blight-curse/"
  },
  {

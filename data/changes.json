@@ -6690,5 +6690,21 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/400891"
+ },
+ {
+  "at": "2026-12-06T23:17:59Z",
+  "best": {
+   "price": 299.99,
+   "shop": "wilczek"
+  },
+  "deck": "Lorwyn Eclipsed – Blight Curse",
+  "group": "cardtrader-352408",
+  "id": "magiccafe-27522",
+  "inStock": 1,
+  "kind": "soldout",
+  "price": 219.99,
+  "shop": "magiccafe",
+  "status": "out_of_stock",
+  "url": "https://magiccafe.eu/product/lorwyn-eclipsed-commander-decks-blight-curse/"
  }
 ]
