@@ -1,22 +1,5 @@
 [
  {
-  "at": "2026-11-06T17:17:47Z",
-  "best": {
-   "price": 379.99,
-   "shop": "wilczek"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – We Are the Borg",
-  "group": "cardstore-31905",
-  "id": "wargamer-18320",
-  "inStock": 2,
-  "kind": "preorder",
-  "price": 319.0,
-  "shop": "wargamer",
-  "status": "preorder",
-  "url": "https://sklep.wargamer.pl/pl/przedsprzedaz/18320-mtg-st-cd-watb.html"
- },
- {
   "at": "2026-11-07T09:17:46Z",
   "cheapest": true,
   "deck": "Phyrexia All Will Be One | \"Rebellion Rising",
