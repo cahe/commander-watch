@@ -1,23 +1,5 @@
 [
  {
-  "at": "2026-11-07T17:17:43Z",
-  "best": {
-   "price": 235.0,
-   "shop": "panmysza"
-  },
-  "cheapest": false,
-  "deck": "Final Fantasy Scions & Spellcraft",
-  "group": "cardstore-29975",
-  "id": "xjoy-23118",
-  "inStock": 3,
-  "kind": "price",
-  "old": 319.99,
-  "price": 279.99,
-  "shop": "xjoy",
-  "status": "in_stock",
-  "url": "https://www.xjoy.pl/final-fantasy/23118-mtg-final-fantasy-commander-deck-scions-spellcraft.html"
- },
- {
   "at": "2026-11-07T19:17:46Z",
   "cheapest": true,
   "deck": "Phyrexia All Will Be One | \"Rebellion Rising",
@@ -6591,5 +6573,21 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/389403"
+ },
+ {
+  "at": "2026-12-07T17:18:01Z",
+  "best": {
+   "price": 279.0,
+   "shop": "time4magic"
+  },
+  "deck": "Secrets of Strixhaven Silverquill Influence",
+  "group": "cardtrader-370595",
+  "id": "magiccafe-28225",
+  "inStock": 3,
+  "kind": "soldout",
+  "price": 292.99,
+  "shop": "magiccafe",
+  "status": "out_of_stock",
+  "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-deck-silverquill-influence/"
  }
 ]

@@ -6784,8 +6784,8 @@
  },
  {
   "baseline": true,
-  "change": "price 262.99 → 292.99 zł",
-  "changedAt": "2026-11-12T20:17:15Z",
+  "change": "sold out",
+  "changedAt": "2026-12-07T17:18:01Z",
   "deck": "secrets-of-strixhaven-silverquill-influence",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardtrader-370595",
@@ -6795,7 +6795,7 @@
   "pid": 28225,
   "price": 292.99,
   "shop": "magiccafe",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-deck-silverquill-influence/"
  },
  {
