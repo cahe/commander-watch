@@ -6589,5 +6589,21 @@
   "shop": "magiccafe",
   "status": "out_of_stock",
   "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-deck-silverquill-influence/"
+ },
+ {
+  "at": "2026-12-07T18:18:02Z",
+  "best": {
+   "price": 301.99,
+   "shop": "magiccafe"
+  },
+  "deck": "Modern Horizons 3 |\"Tricky Terrain",
+  "group": "cardtrader-279381",
+  "id": "xjoy-21144",
+  "inStock": 1,
+  "kind": "soldout",
+  "price": 269.99,
+  "shop": "xjoy",
+  "status": "out_of_stock",
+  "url": "https://www.xjoy.pl/mtg-commander/21144-mtg-modern-horizons-3-commander-deck-tricky-terrain.html"
  }
 ]

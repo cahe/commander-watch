@@ -12540,6 +12540,8 @@
  },
  {
   "baseline": true,
+  "change": "sold out",
+  "changedAt": "2026-12-07T18:18:02Z",
   "deck": "modern-horizons-3-tricky-terrain",
   "firstSeen": "2026-09-30T16:17:16Z",
   "group": "cardtrader-279381",
@@ -12549,7 +12551,7 @@
   "pid": 21144,
   "price": 269.99,
   "shop": "xjoy",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://www.xjoy.pl/mtg-commander/21144-mtg-modern-horizons-3-commander-deck-tricky-terrain.html"
  },
  {
