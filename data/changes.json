@@ -1,52 +1,5 @@
 [
  {
-  "at": "2026-11-07T19:17:46Z",
-  "cheapest": true,
-  "deck": "Phyrexia All Will Be One | \"Rebellion Rising",
-  "group": "cardtrader-231931",
-  "id": "cardtrader-231931",
-  "inStock": 0,
-  "kind": "cheapest",
-  "price": 310.2,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/231931"
- },
- {
-  "at": "2026-11-07T19:17:46Z",
-  "best": {
-   "price": 168,
-   "shop": "frostmagic"
-  },
-  "cheapest": false,
-  "deck": "Final Fantasy Revival Trance",
-  "group": "cardstore-29972",
-  "id": "cardtrader-322101",
-  "inStock": 9,
-  "kind": "notcheapest",
-  "price": 173.55,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/322101"
- },
- {
-  "at": "2026-11-07T19:17:46Z",
-  "best": {
-   "price": 234.99,
-   "shop": "frostmagic"
-  },
-  "cheapest": false,
-  "deck": "Final Fantasy Limit Break",
-  "group": "cardstore-29973",
-  "id": "cardtrader-322095",
-  "inStock": 6,
-  "kind": "notcheapest",
-  "price": 243.96,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/322095"
- },
- {
   "at": "2026-11-08T13:17:44Z",
   "best": {
    "price": 259.0,
@@ -6605,5 +6558,23 @@
   "shop": "xjoy",
   "status": "out_of_stock",
   "url": "https://www.xjoy.pl/mtg-commander/21144-mtg-modern-horizons-3-commander-deck-tricky-terrain.html"
+ },
+ {
+  "at": "2026-12-07T20:18:02Z",
+  "best": {
+   "price": 239.99,
+   "shop": "wilczek"
+  },
+  "cheapest": true,
+  "deck": "Star Trek Landing Party",
+  "group": "cardstore-31903",
+  "id": "cardtrader-400889",
+  "inStock": 7,
+  "kind": "price",
+  "old": 233.73,
+  "price": 222.55,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/400889"
  }
 ]
