@@ -424,8 +424,8 @@
  {
   "baseline": true,
   "box": "data/boxes/107979.webp",
-  "change": "price 666.23 → 667.31 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 667.31 → 665.88 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "ikoria-lair-of-behemoths-arcane-maelstrom",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -436,9 +436,9 @@
   "lowLogged": 656.13,
   "name": "Commander: Ikoria: \"Arcane Maelstrom\" Deck",
   "pid": 107979,
-  "price": 667.31,
+  "price": 665.88,
   "recent": [
-   667.31
+   665.88
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -447,8 +447,8 @@
  {
   "baseline": true,
   "box": "data/boxes/107980.webp",
-  "change": "price 532.97 → 533.84 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 533.84 → 532.70 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "ikoria-lair-of-behemoths-timeless-wisdom",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -458,9 +458,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/107980/show_commander-ikoria-timeless-wisdom-deck-commander-ikoria.jpg",
   "name": "Commander: Ikoria: \"Timeless Wisdom\" Deck",
   "pid": 107980,
-  "price": 533.84,
+  "price": 532.7,
   "recent": [
-   533.84
+   532.7
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -469,8 +469,8 @@
  {
   "baseline": true,
   "box": "data/boxes/107981.webp",
-  "change": "price 444.09 → 444.81 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 444.81 → 443.86 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "ikoria-lair-of-behemoths-enchanced-evolution",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -480,9 +480,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/107981/show_commander-ikoria-enhanced-evolution-deck-commander-ikoria.jpg",
   "name": "Commander: Ikoria: \"Enhanced Evolution\" Deck",
   "pid": 107981,
-  "price": 444.81,
+  "price": 443.86,
   "recent": [
-   444.81
+   443.86
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -491,8 +491,8 @@
  {
   "baseline": true,
   "box": "data/boxes/107982.webp",
-  "change": "price 333.09 → 333.63 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 333.63 → 332.92 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "ikoria-lair-of-behemoths-ruthless-regiment",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -503,9 +503,9 @@
   "lowLogged": 323.67,
   "name": "Commander: Ikoria: \"Ruthless Regiment\" Deck",
   "pid": 107982,
-  "price": 333.63,
+  "price": 332.92,
   "recent": [
-   333.63
+   332.92
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -514,8 +514,8 @@
  {
   "baseline": true,
   "box": "data/boxes/107983.webp",
-  "change": "price 335.89 → 336.43 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 336.43 → 335.71 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "ikoria-lair-of-behemoths-symbiotic-swarm",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -526,9 +526,9 @@
   "lowLogged": 330.01,
   "name": "Commander: Ikoria: \"Symbiotic Swarm\" Deck",
   "pid": 107983,
-  "price": 336.43,
+  "price": 335.71,
   "recent": [
-   336.43
+   335.71
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -559,8 +559,8 @@
  {
   "baseline": true,
   "box": "data/boxes/146528.webp",
-  "change": "price 247.14 → 247.54 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 247.54 → 247.01 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "zendikar-rising-sneak-attack",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -571,9 +571,9 @@
   "lowLogged": 244.89,
   "name": "Commander: Zendikar Rising: \"Sneak Attack\" Deck",
   "pid": 146528,
-  "price": 247.54,
+  "price": 247.01,
   "recent": [
-   247.54
+   247.01
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -582,8 +582,8 @@
  {
   "baseline": true,
   "box": "data/boxes/151469.webp",
-  "change": "price 894.38 → 893.67 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 893.67 → 891.90 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "kaldheim-elven-empire",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -594,9 +594,9 @@
   "lowLogged": 664.17,
   "name": "Commander: Kaldheim: \"Elven Empire\" Deck",
   "pid": 151469,
-  "price": 893.67,
+  "price": 891.9,
   "recent": [
-   893.67
+   891.9
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -605,8 +605,8 @@
  {
   "baseline": true,
   "box": "data/boxes/151470.webp",
-  "change": "price 246.70 → 247.10 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 247.10 → 246.57 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "kaldheim-phantom-premonition",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -616,9 +616,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/151470/show_commander-kaldheim-phantom-premonition-deck-commander-kaldheim.jpg",
   "name": "Commander: Kaldheim: Phantom Premonition\" Deck",
   "pid": 151470,
-  "price": 247.1,
+  "price": 246.57,
   "recent": [
-   247.1
+   246.57
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -627,8 +627,8 @@
  {
   "baseline": true,
   "box": "data/boxes/154975.webp",
-  "change": "price 444.14 → 444.86 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 444.86 → 443.91 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "strixhaven-school-of-mages-lorehold-legacies",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -639,9 +639,9 @@
   "lowLogged": 437.41,
   "name": "Commander: Strixhaven: \"Lorehold Legacies\" Deck",
   "pid": 154975,
-  "price": 444.86,
+  "price": 443.91,
   "recent": [
-   444.86
+   443.91
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -650,8 +650,8 @@
  {
   "baseline": true,
   "box": "data/boxes/154976.webp",
-  "change": "price 444.14 → 444.86 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 444.86 → 443.91 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "strixhaven-school-of-mages-quantum-quandrix",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -662,9 +662,9 @@
   "lowLogged": 437.41,
   "name": "Commander: Strixhaven: \"Quantum Quandrix\" Deck",
   "pid": 154976,
-  "price": 444.86,
+  "price": 443.91,
   "recent": [
-   444.86
+   443.91
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -673,8 +673,8 @@
  {
   "baseline": true,
   "box": "data/boxes/154977.webp",
-  "change": "price 532.97 → 533.84 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 533.84 → 532.70 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "strixhaven-school-of-mages-whiterbloom-witchcraft",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -685,9 +685,9 @@
   "lowLogged": 355.29,
   "name": "Commander: Strixhaven: \"Witherbloom Witchcraft\" Deck",
   "pid": 154977,
-  "price": 533.84,
+  "price": 532.7,
   "recent": [
-   533.84
+   532.7
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -696,8 +696,8 @@
  {
   "baseline": true,
   "box": "data/boxes/154978.webp",
-  "change": "price 224.93 → 225.30 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 225.30 → 224.82 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "strixhaven-school-of-mages-prismari-performance",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -708,9 +708,9 @@
   "lowLogged": 221.52,
   "name": "Commander: Strixhaven: \"Prismari Performance\" Deck",
   "pid": 154978,
-  "price": 225.3,
+  "price": 224.82,
   "recent": [
-   225.3
+   224.82
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -719,8 +719,8 @@
  {
   "baseline": true,
   "box": "data/boxes/154979.webp",
-  "change": "price 577.39 → 578.33 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 578.33 → 577.09 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "strixhaven-school-of-mages-silverquill-statement",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -731,9 +731,9 @@
   "lowLogged": 568.64,
   "name": "Commander: Strixhaven: \"Silverquill Statement\" Deck",
   "pid": 154979,
-  "price": 578.33,
+  "price": 577.09,
   "recent": [
-   578.33
+   577.09
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -742,8 +742,8 @@
  {
   "baseline": true,
   "box": "data/boxes/160506.webp",
-  "change": "price 444.14 → 444.86 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 444.86 → 443.91 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "adventures-in-the-forgotten-realms-aura-of-courage",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -754,9 +754,9 @@
   "lowLogged": 437.41,
   "name": "Commander: Adventures in the Forgotten Realms | \"Aura of Courage\" Deck",
   "pid": 160506,
-  "price": 444.86,
+  "price": 443.91,
   "recent": [
-   444.86
+   443.91
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -787,8 +787,8 @@
  {
   "baseline": true,
   "box": "data/boxes/160508.webp",
-  "change": "price 897.72 → 4451.85 zł",
-  "changedAt": "2026-12-05T19:17:35Z",
+  "change": "price 4451.85 → 4442.34 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "adventures-in-the-forgotten-realms-planar-portal",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -799,9 +799,9 @@
   "lowLogged": 549.61,
   "name": "Commander: Adventures in the Forgotten Realms | \"Planar Portal\" Deck",
   "pid": 160508,
-  "price": 4451.85,
+  "price": 4442.34,
   "recent": [
-   4451.85
+   4442.34
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -810,8 +810,8 @@
  {
   "baseline": true,
   "box": "data/boxes/160509.webp",
-  "change": "price 535.86 → 536.73 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 536.73 → 535.58 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "adventures-in-the-forgotten-realms-dungeons-of-death",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -822,9 +822,9 @@
   "lowLogged": 439.81,
   "name": "Commander: Adventures in the Forgotten Realms | \"Dungeons of Death\" Deck",
   "pid": 160509,
-  "price": 536.73,
+  "price": 535.58,
   "recent": [
-   536.73
+   535.58
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -833,8 +833,8 @@
  {
   "baseline": true,
   "box": "data/boxes/164137.webp",
-  "change": "price 716.28 → 717.45 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 717.45 → 715.91 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "innistrad-midnight-hunt-undead-unleashed",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -845,9 +845,9 @@
   "lowLogged": 705.43,
   "name": "Commander: Innistrad Midnight Hunt | \"Undead Unleashed\" Deck",
   "pid": 164137,
-  "price": 717.45,
+  "price": 715.91,
   "recent": [
-   717.45
+   715.91
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -856,8 +856,8 @@
  {
   "baseline": true,
   "box": "data/boxes/164138.webp",
-  "change": "price 339.98 → 340.53 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 340.53 → 339.80 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "innistrad-midnight-hunt-coven-counters",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -868,9 +868,9 @@
   "lowLogged": 335.97,
   "name": "Commander: Innistrad Midnight Hunt | \"Coven Counters\" Deck",
   "pid": 164138,
-  "price": 340.53,
+  "price": 339.8,
   "recent": [
-   340.53
+   339.8
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -879,8 +879,8 @@
  {
   "baseline": true,
   "box": "data/boxes/164140.webp",
-  "change": "price 469.14 → 469.90 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 469.90 → 468.90 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "innistrad-crimson-vow-vampiric-bloodline",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -891,9 +891,9 @@
   "lowLogged": 470.24,
   "name": "Commander: Innistrad Crimson Vow | \"Vampiric Bloodline\"",
   "pid": 164140,
-  "price": 469.9,
+  "price": 468.9,
   "recent": [
-   469.9
+   468.9
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -902,8 +902,8 @@
  {
   "baseline": true,
   "box": "data/boxes/164141.webp",
-  "change": "price 358.10 → 358.68 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 358.68 → 357.91 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "innistrad-crimson-vow-spirit-squadron",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -914,9 +914,9 @@
   "lowLogged": 358.94,
   "name": "Commander: Innistrad Crimson Vow | \"Spirit Squadron\"",
   "pid": 164141,
-  "price": 358.68,
+  "price": 357.91,
   "recent": [
-   358.68
+   357.91
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -925,8 +925,8 @@
  {
   "baseline": true,
   "box": "data/boxes/202622.webp",
-  "change": "price 269.31 → 269.74 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 269.74 → 269.17 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "kamigawa-neon-dynasty-buckle-up",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -937,9 +937,9 @@
   "lowLogged": 265.23,
   "name": "Commander: Kamigawa Neon Dynasty | \"Buckle Up\" Deck",
   "pid": 202622,
-  "price": 269.74,
+  "price": 269.17,
   "recent": [
-   269.74
+   269.17
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -948,8 +948,8 @@
  {
   "baseline": true,
   "box": "data/boxes/202623.webp",
-  "change": "price 224.89 → 225.25 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 225.25 → 224.77 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "kamigawa-neon-dynasty-upgrades-unleashed",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -960,9 +960,9 @@
   "lowLogged": 221.48,
   "name": "Commander: Kamigawa Neon Dynasty | \"Upgrades Unleashed\" Deck",
   "pid": 202623,
-  "price": 225.25,
+  "price": 224.77,
   "recent": [
-   225.25
+   224.77
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -971,8 +971,8 @@
  {
   "baseline": true,
   "box": "data/boxes/208725.webp",
-  "change": "price 447.02 → 447.75 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 447.75 → 446.79 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "streets-of-new-capenna-maestros-massacre",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -983,9 +983,9 @@
   "lowLogged": 441.7,
   "name": "Commander: Streets of New Capenna | \"Maestros Massacre\" Deck",
   "pid": 208725,
-  "price": 447.75,
+  "price": 446.79,
   "recent": [
-   447.75
+   446.79
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -994,8 +994,8 @@
  {
   "baseline": true,
   "box": "data/boxes/208726.webp",
-  "change": "price 411.53 → 396.81 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 396.81 → 395.96 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "streets-of-new-capenna-obscura-operation",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1005,9 +1005,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/208726/show_commander-streets-of-new-capenna-obscura-operation-deck-commander-streets-of-new-capenna.jpg",
   "name": "Commander: Streets of New Capenna | \"Obscura Operation\" Deck",
   "pid": 208726,
-  "price": 396.81,
+  "price": 395.96,
   "recent": [
-   396.81
+   395.96
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1016,8 +1016,8 @@
  {
   "baseline": true,
   "box": "data/boxes/208727.webp",
-  "change": "price 669.11 → 670.20 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 670.20 → 668.77 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "streets-of-new-capenna-riveteers-rampage",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1028,9 +1028,9 @@
   "lowLogged": 658.97,
   "name": "Commander: Streets of New Capenna | \"Riveteers Rampage\" Deck",
   "pid": 208727,
-  "price": 670.2,
+  "price": 668.77,
   "recent": [
-   670.2
+   668.77
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1039,8 +1039,8 @@
  {
   "baseline": true,
   "box": "data/boxes/208728.webp",
-  "change": "price 564.77 → 565.69 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 565.69 → 564.48 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "streets-of-new-capenna-cabaretti-cacophony",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1051,9 +1051,9 @@
   "lowLogged": 445.5,
   "name": "Commander: Streets of New Capenna | \"Cabaretti Cacophony\" Deck",
   "pid": 208728,
-  "price": 565.69,
+  "price": 564.48,
   "recent": [
-   565.69
+   564.48
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1062,8 +1062,8 @@
  {
   "baseline": true,
   "box": "data/boxes/208729.webp",
-  "change": "price 331.54 → 332.07 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 332.07 → 331.36 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "streets-of-new-capenna-bedecked-brokers",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1074,9 +1074,9 @@
   "lowLogged": 326.51,
   "name": "Commander: Streets of New Capenna | \"Bedecked Brokers\" Deck",
   "pid": 208729,
-  "price": 332.07,
+  "price": 331.36,
   "recent": [
-   332.07
+   331.36
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1173,8 +1173,8 @@
  {
   "baseline": true,
   "box": "data/boxes/211574.webp",
-  "change": "price 888.32 → 889.76 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 889.76 → 887.86 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "warhammer-40k-the-ruinous-powers",
   "firstSeen": "2026-10-08T16:28:38Z",
@@ -1185,9 +1185,9 @@
   "lowLogged": 893.42,
   "name": "Universes Beyond: Warhammer 40,000 | \"The Ruinous Powers\" Deck",
   "pid": 211574,
-  "price": 889.76,
+  "price": 887.86,
   "recent": [
-   889.76
+   887.86
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1196,8 +1196,8 @@
  {
   "baseline": true,
   "box": "data/boxes/211576.webp",
-  "change": "price 888.32 → 889.76 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 889.76 → 887.86 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "warhammer-40k-tyranid-swarm",
   "firstSeen": "2026-10-08T16:28:38Z",
@@ -1208,9 +1208,9 @@
   "lowLogged": 881.15,
   "name": "Universes Beyond: Warhammer 40,000 | \"Tyranid Swarm\" Deck",
   "pid": 211576,
-  "price": 889.76,
+  "price": 887.86,
   "recent": [
-   889.76
+   887.86
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1219,8 +1219,8 @@
  {
   "baseline": true,
   "box": "data/boxes/211578.webp",
-  "change": "price 977.15 → 978.74 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 978.74 → 976.65 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "warhammer-40k-forces-of-the-imperium",
   "firstSeen": "2026-10-08T16:28:38Z",
@@ -1231,9 +1231,9 @@
   "lowLogged": 982.76,
   "name": "Universes Beyond: Warhammer 40,000 | \"Forces of the Imperium\" Deck",
   "pid": 211578,
-  "price": 978.74,
+  "price": 976.65,
   "recent": [
-   978.74
+   976.65
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1242,8 +1242,8 @@
  {
   "baseline": true,
   "box": "data/boxes/211580.webp",
-  "change": "price 977.15 → 978.74 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 978.74 → 976.65 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "warhammer-40k-necron-dynasties",
   "firstSeen": "2026-10-08T16:28:38Z",
@@ -1254,9 +1254,9 @@
   "lowLogged": 977.15,
   "name": "Universes Beyond: Warhammer 40,000 | \"Necron Dynasties\" Deck",
   "pid": 211580,
-  "price": 978.74,
+  "price": 976.65,
   "recent": [
-   978.74
+   976.65
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1309,8 +1309,8 @@
  {
   "baseline": true,
   "box": "data/boxes/224262.webp",
-  "change": "price 134.54 → 134.76 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 134.76 → 134.47 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "evergreen-starter-commadner-first-flight",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1321,9 +1321,9 @@
   "lowLogged": 115.49,
   "name": "Starter Commander Decks | \"First Flight\" Commander Deck",
   "pid": 224262,
-  "price": 134.76,
+  "price": 134.47,
   "recent": [
-   134.76
+   134.47
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1332,8 +1332,8 @@
  {
   "baseline": true,
   "box": "data/boxes/224263.webp",
-  "change": "price 208.30 → 193.93 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 193.93 → 193.52 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "evergreen-starter-commadner-grave-danger",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1344,9 +1344,9 @@
   "lowLogged": 193.93,
   "name": "Starter Commander Decks | \"Grave Danger\" Commander Deck",
   "pid": 224263,
-  "price": 193.93,
+  "price": 193.52,
   "recent": [
-   193.93
+   193.52
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1355,8 +1355,8 @@
  {
   "baseline": true,
   "box": "data/boxes/224264.webp",
-  "change": "price 220.49 → 220.85 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 220.85 → 220.38 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "evergreen-starter-commadner-chaos-incarnate",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1366,9 +1366,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/224264/show_starter-commander-decks-chaos-incarnate-commander-deck-starter-commander-decks.jpg",
   "name": "Starter Commander Decks | \"Chaos Incarnate\" Commander Deck",
   "pid": 224264,
-  "price": 220.85,
+  "price": 220.38,
   "recent": [
-   220.85
+   220.38
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1377,8 +1377,8 @@
  {
   "baseline": true,
   "box": "data/boxes/224265.webp",
-  "change": "price 242.39 → 242.78 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 242.78 → 242.26 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "evergreen-starter-commadner-draconic-destruction",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1389,9 +1389,9 @@
   "lowLogged": 177.21,
   "name": "Starter Commander Decks | \"Draconic Destruction\" Commander Deck",
   "pid": 224265,
-  "price": 242.78,
+  "price": 242.26,
   "recent": [
-   242.78
+   242.26
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1400,8 +1400,8 @@
  {
   "baseline": true,
   "box": "data/boxes/224266.webp",
-  "change": "price 155.42 → 155.67 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 155.67 → 155.34 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "evergreen-starter-commadner-token-triumph",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1411,9 +1411,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/224266/show_starter-commander-decks-token-triumph-commander-deck-starter-commander-decks.jpg",
   "name": "Starter Commander Decks | \"Token Triumph\" Commander Deck",
   "pid": 224266,
-  "price": 155.67,
+  "price": 155.34,
   "recent": [
-   155.67
+   155.34
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1444,8 +1444,8 @@
  {
   "baseline": true,
   "box": "data/boxes/224492.webp",
-  "change": "price 357.74 → 358.32 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 358.32 → 357.56 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "the-brothers-war-mishra-s-burnished-banner",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1456,9 +1456,9 @@
   "lowLogged": 348.39,
   "name": "Commander: The Brothers' War | \"Mishra's Burnished Banner\" Commander Deck",
   "pid": 224492,
-  "price": 358.32,
+  "price": 357.56,
   "recent": [
-   358.32
+   357.56
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1489,8 +1489,8 @@
  {
   "baseline": true,
   "box": "data/boxes/231931.webp",
-  "change": "price 313.68 → 314.19 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 314.19 → 313.52 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "phyrexia-all-will-be-one-rebellion-rising",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1501,9 +1501,9 @@
   "lowLogged": 310.2,
   "name": "Commander: Phyrexia All Will Be One | \"Rebellion Rising\" Commander Deck",
   "pid": 231931,
-  "price": 314.19,
+  "price": 313.52,
   "recent": [
-   314.19
+   313.52
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1600,8 +1600,8 @@
  {
   "baseline": true,
   "box": "data/boxes/238106.webp",
-  "change": "price 193.84 → 194.15 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 194.15 → 193.74 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "march-of-the-machine-tinker-time",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1612,9 +1612,9 @@
   "lowLogged": 193.0,
   "name": "Commander: March of the Machine | \"Tinker Time\" Commander Deck",
   "pid": 238106,
-  "price": 194.15,
+  "price": 193.74,
   "recent": [
-   194.15
+   193.74
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1623,8 +1623,8 @@
  {
   "baseline": true,
   "box": "data/boxes/238387.webp",
-  "change": "price 1382.04 → 1333.10 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 1333.10 → 1330.25 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "masters-eldrazi-unbound",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1635,9 +1635,9 @@
   "lowLogged": 1316.05,
   "name": "Commander Masters | \"Eldrazi Unbound\" Commander Deck",
   "pid": 238387,
-  "price": 1333.1,
+  "price": 1330.25,
   "recent": [
-   1333.1
+   1330.25
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1646,8 +1646,8 @@
  {
   "baseline": true,
   "box": "data/boxes/238391.webp",
-  "change": "price 446.98 → 447.70 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 447.70 → 446.75 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "masters-enduring-enchantments",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1658,9 +1658,9 @@
   "lowLogged": 443.09,
   "name": "Commander Masters | \"Enduring Enchantments\" Commander Deck",
   "pid": 238391,
-  "price": 447.7,
+  "price": 446.75,
   "recent": [
-   447.7
+   446.75
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1669,8 +1669,8 @@
  {
   "baseline": true,
   "box": "data/boxes/238393.webp",
-  "change": "price 917.63 → 919.12 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 919.12 → 917.16 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "masters-planeswalker-party",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1681,9 +1681,9 @@
   "lowLogged": 835.76,
   "name": "Commander Masters | \"Planeswalker Party\" Commander Deck",
   "pid": 238393,
-  "price": 919.12,
+  "price": 917.16,
   "recent": [
-   919.12
+   917.16
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1692,8 +1692,8 @@
  {
   "baseline": true,
   "box": "data/boxes/238394.webp",
-  "change": "price 1113.07 → 1114.87 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 1114.87 → 1112.49 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "masters-sliver-swarm",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1704,9 +1704,9 @@
   "lowLogged": 921.44,
   "name": "Commander Masters | \"Sliver Swarm\" Commander Deck",
   "pid": 238394,
-  "price": 1114.87,
+  "price": 1112.49,
   "recent": [
-   1114.87
+   1112.49
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1715,8 +1715,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246478.webp",
-  "change": "price 420.28 → 420.96 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 420.96 → 420.07 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "the-lord-of-the-rings-tales-of-middle-earth-food-and-fel",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -1727,9 +1727,9 @@
   "lowLogged": 372.27,
   "name": "Commander: The Lord of the Rings | \"Food And Fellowship\" Commander Deck",
   "pid": 246478,
-  "price": 420.96,
+  "price": 420.07,
   "recent": [
-   420.96
+   420.07
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1738,8 +1738,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246480.webp",
-  "change": "price 282.72 → 283.18 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 283.18 → 282.57 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "the-lord-of-the-rings-tales-of-middle-earth-elven-counci",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -1750,9 +1750,9 @@
   "lowLogged": 255.56,
   "name": "Commander: The Lord of the Rings | \"Elven Council\" Commander Deck",
   "pid": 246480,
-  "price": 283.18,
+  "price": 282.57,
   "recent": [
-   283.18
+   282.57
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1761,8 +1761,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246482.webp",
-  "change": "price 491.09 → 491.88 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 491.88 → 490.83 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "the-lord-of-the-rings-tales-of-middle-earth-the-hosts-of",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -1773,9 +1773,9 @@
   "lowLogged": 416.19,
   "name": "Commander: The Lord of the Rings | \"The Hosts Of Mordor\" Commander Deck",
   "pid": 246482,
-  "price": 491.88,
+  "price": 490.83,
   "recent": [
-   491.88
+   490.83
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1784,8 +1784,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246483.webp",
-  "change": "price 349.21 → 349.78 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 349.78 → 348.99 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "the-lord-of-the-rings-tales-of-middle-earth-riders-of-ro",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -1796,9 +1796,9 @@
   "lowLogged": 338.13,
   "name": "Commander: The Lord of the Rings | \"Riders Of Rohan\" Commander Deck",
   "pid": 246483,
-  "price": 349.78,
+  "price": 348.99,
   "recent": [
-   349.78
+   348.99
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1807,8 +1807,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246950.webp",
-  "change": "price 402.38 → 403.03 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 403.03 → 402.17 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "doctor-who-masters-of-evil",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1818,9 +1818,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/246950/show_universes-beyond-doctor-who-masters-of-evil-commander-deck-universes-beyond-doctor-who.jpg",
   "name": "Universes Beyond: Doctor Who | \"Masters of Evil\" Commander Deck",
   "pid": 246950,
-  "price": 403.03,
+  "price": 402.17,
   "recent": [
-   403.03
+   402.17
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1829,8 +1829,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246951.webp",
-  "change": "price 157.55 → 157.81 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 157.81 → 157.47 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "doctor-who-blast-from-the-past",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1841,9 +1841,9 @@
   "lowLogged": 150.25,
   "name": "Universes Beyond: Doctor Who | \"Blast from the Past\" Commander Deck",
   "pid": 246951,
-  "price": 157.81,
+  "price": 157.47,
   "recent": [
-   157.81
+   157.47
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1852,8 +1852,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246952.webp",
-  "change": "price 491.22 → 492.01 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 492.01 → 490.96 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "doctor-who-timey-wimey",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1864,9 +1864,9 @@
   "lowLogged": 484.24,
   "name": "Universes Beyond: Doctor Who | \"Timey-Wimey\" Commander Deck",
   "pid": 246952,
-  "price": 492.01,
+  "price": 490.96,
   "recent": [
-   492.01
+   490.96
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1875,8 +1875,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246953.webp",
-  "change": "price 179.76 → 180.05 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 180.05 → 179.67 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "doctor-who-paradox-power",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1886,9 +1886,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/246953/show_universes-beyond-doctor-who-paradox-power-commander-deck-universes-beyond-doctor-who.jpg",
   "name": "Universes Beyond: Doctor Who | \"Paradox Power\" Commander Deck",
   "pid": 246953,
-  "price": 180.05,
+  "price": 179.67,
   "recent": [
-   180.05
+   179.67
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1897,8 +1897,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246960.webp",
-  "change": "price 355.30 → 355.88 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 355.88 → 355.12 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "wilds-of-eldraine-virtue-and-valor",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1909,9 +1909,9 @@
   "lowLogged": 265.18,
   "name": "Wilds of Eldraine \"Virtue and Valor\" Commander Deck",
   "pid": 246960,
-  "price": 355.88,
+  "price": 355.12,
   "recent": [
-   355.88
+   355.12
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1920,8 +1920,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246961.webp",
-  "change": "price 888.32 → 889.76 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 889.76 → 887.86 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "wilds-of-eldraine-fae-dominion",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1932,9 +1932,9 @@
   "lowLogged": 872.78,
   "name": "Wilds of Eldraine \"Fae Dominion\" Commander Deck",
   "pid": 246961,
-  "price": 889.76,
+  "price": 887.86,
   "recent": [
-   889.76
+   887.86
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1943,8 +1943,8 @@
  {
   "baseline": true,
   "box": "data/boxes/261730.webp",
-  "change": "price 335.89 → 336.43 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 336.43 → 335.71 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "the-lost-caverns-of-ixalan-ahoy-mateys",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -1955,9 +1955,9 @@
   "lowLogged": 337.51,
   "name": "Commander: The Lost Caverns of Ixalan | \"Ahoy Mateys\" Commander Deck",
   "pid": 261730,
-  "price": 336.43,
+  "price": 335.71,
   "recent": [
-   336.43
+   335.71
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1966,8 +1966,8 @@
  {
   "baseline": true,
   "box": "data/boxes/261731.webp",
-  "change": "price 882.19 → 883.62 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 883.62 → 881.73 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "the-lost-caverns-of-ixalan-veloci-ramp-tor",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -1978,9 +1978,9 @@
   "lowLogged": 864.58,
   "name": "Commander: The Lost Caverns of Ixalan | \"Veloci-Ramp-Tor\" Commander Deck",
   "pid": 261731,
-  "price": 883.62,
+  "price": 881.73,
   "recent": [
-   883.62
+   881.73
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1989,8 +1989,8 @@
  {
   "baseline": true,
   "box": "data/boxes/261732.webp",
-  "change": "price 666.18 → 667.26 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 667.26 → 665.84 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "the-lost-caverns-of-ixalan-blood-rites",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2001,9 +2001,9 @@
   "lowLogged": 656.13,
   "name": "Commander: The Lost Caverns of Ixalan | \"Blood Rites\" Commander Deck",
   "pid": 261732,
-  "price": 667.26,
+  "price": 665.84,
   "recent": [
-   667.26
+   665.84
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2012,8 +2012,8 @@
  {
   "baseline": true,
   "box": "data/boxes/261733.webp",
-  "change": "price 757.86 → 759.09 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 759.09 → 757.47 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "the-lost-caverns-of-ixalan-explorers-of-the-deep",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2024,9 +2024,9 @@
   "lowLogged": 746.42,
   "name": "Commander: The Lost Caverns of Ixalan | \"Explorers of the Deep\" Commander Deck",
   "pid": 261733,
-  "price": 759.09,
+  "price": 757.47,
   "recent": [
-   759.09
+   757.47
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2035,8 +2035,8 @@
  {
   "baseline": true,
   "box": "data/boxes/265026.webp",
-  "change": "price 202.24 → 202.56 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 202.56 → 202.13 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "fallout-scrappy-survivors",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -2047,9 +2047,9 @@
   "lowLogged": 196.59,
   "name": "Fallout | \"Scrappy Survivors\" Commander Deck",
   "pid": 265026,
-  "price": 202.56,
+  "price": 202.13,
   "recent": [
-   202.56
+   202.13
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2058,8 +2058,8 @@
  {
   "baseline": true,
   "box": "data/boxes/265027.webp",
-  "change": "price 188.28 → 189.66 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 189.66 → 189.26 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "fallout-hail-caesar",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -2070,9 +2070,9 @@
   "lowLogged": 180.51,
   "name": "Fallout | \"Hail Caesar\" Commander Deck",
   "pid": 265027,
-  "price": 189.66,
+  "price": 189.26,
   "recent": [
-   189.66
+   189.26
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2081,8 +2081,8 @@
  {
   "baseline": true,
   "box": "data/boxes/265028.webp",
-  "change": "price 140.19 → 152.69 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 152.69 → 152.36 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "fallout-science",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -2093,9 +2093,9 @@
   "lowLogged": 133.59,
   "name": "Fallout | \"Science!\" Commander Deck",
   "pid": 265028,
-  "price": 152.69,
+  "price": 152.36,
   "recent": [
-   152.69
+   152.36
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2104,8 +2104,8 @@
  {
   "baseline": true,
   "box": "data/boxes/265029.webp",
-  "change": "price 349.21 → 349.78 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 349.78 → 349.03 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "fallout-mutant-menace",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -2116,9 +2116,9 @@
   "lowLogged": 346.84,
   "name": "Fallout | \"Mutant Menace\" Commander Deck",
   "pid": 265029,
-  "price": 349.78,
+  "price": 349.03,
   "recent": [
-   349.78
+   349.03
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2127,8 +2127,8 @@
  {
   "baseline": true,
   "box": "data/boxes/270487.webp",
-  "change": "price 380.31 → 380.92 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 380.92 → 380.11 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "murders-at-karlov-manor-deadly-disguise",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2139,9 +2139,9 @@
   "lowLogged": 377.0,
   "name": "Commander: Murders at Karlov Manor | \"Deadly Disguise\" Commander Deck",
   "pid": 270487,
-  "price": 380.92,
+  "price": 380.11,
   "recent": [
-   380.92
+   380.11
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2150,8 +2150,8 @@
  {
   "baseline": true,
   "box": "data/boxes/270489.webp",
-  "change": "price 358.68 → 403.03 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 403.03 → 357.91 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "murders-at-karlov-manor-revenant-recon",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2162,9 +2162,9 @@
   "lowLogged": 352.67,
   "name": "Commander: Murders at Karlov Manor | \"Revenant Recon\" Commander Deck",
   "pid": 270489,
-  "price": 403.03,
+  "price": 357.91,
   "recent": [
-   403.03
+   357.91
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2173,8 +2173,8 @@
  {
   "baseline": true,
   "box": "data/boxes/270490.webp",
-  "change": "price 535.77 → 536.64 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 536.64 → 535.49 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "murders-at-karlov-manor-blame-game",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2184,9 +2184,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/270490/show_commander-murders-at-karlov-manor-blame-game-commander-deck-commander-murders-at-karlov-manor.jpg",
   "name": "Commander: Murders at Karlov Manor | \"Blame Game\" Commander Deck",
   "pid": 270490,
-  "price": 536.64,
+  "price": 535.49,
   "recent": [
-   536.64
+   535.49
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2195,8 +2195,8 @@
  {
   "baseline": true,
   "box": "data/boxes/270492.webp",
-  "change": "price 313.68 → 314.19 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 314.19 → 313.52 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "murders-at-karlov-manor-deep-clue-sea",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2207,9 +2207,9 @@
   "lowLogged": 201.84,
   "name": "Commander: Murders at Karlov Manor | \"Deep Clue Sea\" Commander Deck",
   "pid": 270492,
-  "price": 314.19,
+  "price": 313.52,
   "recent": [
-   314.19
+   313.52
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2218,8 +2218,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279375.webp",
-  "change": "price 1286.52 → 1288.61 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 1288.61 → 1285.86 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "modern-horizons-3-eldrazi-incursion-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2230,9 +2230,9 @@
   "lowLogged": 1235.16,
   "name": "Commander: Modern Horizons 3 |\"Eldrazi Incursion\" Collector's Edition Commander Deck Collector's Edition",
   "pid": 279375,
-  "price": 1288.61,
+  "price": 1285.86,
   "recent": [
-   1288.61
+   1285.86
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2241,8 +2241,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279376.webp",
-  "change": "price 331.09 → 331.63 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 331.63 → 330.92 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "modern-horizons-3-creative-energy-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2253,9 +2253,9 @@
   "lowLogged": 326.08,
   "name": "Commander: Modern Horizons 3 |\"Creative Energy\" Collector's Edition Commander Deck Collector's Edition",
   "pid": 279376,
-  "price": 331.63,
+  "price": 330.92,
   "recent": [
-   331.63
+   330.92
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2264,8 +2264,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279377.webp",
-  "change": "price 891.16 → 892.60 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 892.60 → 890.70 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "modern-horizons-3-tricky-terrain-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2276,9 +2276,9 @@
   "lowLogged": 896.27,
   "name": "Commander: Modern Horizons 3 |\"Tricky Terrain\" Collector's Edition Commander Deck Collector's Edition",
   "pid": 279377,
-  "price": 892.6,
+  "price": 890.7,
   "recent": [
-   892.6
+   890.7
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2287,8 +2287,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279378.webp",
-  "change": "price 580.23 → 581.17 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 581.17 → 579.93 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "modern-horizons-3-graveyard-overdrive-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2299,9 +2299,9 @@
   "lowLogged": 555.74,
   "name": "Commander: Modern Horizons 3 |\"Graveyard Overdrive\" Collector's Edition Commander Deck Collector's Edition",
   "pid": 279378,
-  "price": 581.17,
+  "price": 579.93,
   "recent": [
-   581.17
+   579.93
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2310,8 +2310,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279379.webp",
-  "change": "price 581.17 → 576.77 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 576.77 → 575.54 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "modern-horizons-3-eldrazi-incursion",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2322,9 +2322,9 @@
   "lowLogged": 525.01,
   "name": "Commander: Modern Horizons 3 |\"Eldrazi Incursion\" Commander Deck",
   "pid": 279379,
-  "price": 576.77,
+  "price": 575.54,
   "recent": [
-   576.77
+   575.54
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2333,8 +2333,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279380.webp",
-  "change": "price 193.62 → 193.93 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 193.93 → 193.52 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "modern-horizons-3-creative-energy",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2345,9 +2345,9 @@
   "lowLogged": 179.93,
   "name": "Commander: Modern Horizons 3 |\"Creative Energy\" Commander Deck",
   "pid": 279380,
-  "price": 193.93,
+  "price": 193.52,
   "recent": [
-   193.93
+   193.52
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2356,8 +2356,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279381.webp",
-  "change": "price 313.68 → 314.19 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 314.19 → 313.16 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "modern-horizons-3-tricky-terrain",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2367,9 +2367,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/279381/show_commander-modern-horizons-3-tricky-terrain-commander-deck-commander-modern-horizons-3.jpg",
   "name": "Commander: Modern Horizons 3 |\"Tricky Terrain\" Commander Deck",
   "pid": 279381,
-  "price": 314.19,
+  "price": 313.16,
   "recent": [
-   314.19
+   313.16
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2378,8 +2378,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279382.webp",
-  "change": "price 224.93 → 225.30 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 225.30 → 224.82 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "modern-horizons-3-graveyard-overdrive",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2389,9 +2389,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/279382/show_commander-modern-horizons-3-graveyard-overdrive-commander-deck-commander-modern-horizons-3.jpg",
   "name": "Commander: Modern Horizons 3 | \"Graveyard Overdrive\" Commander Deck",
   "pid": 279382,
-  "price": 225.3,
+  "price": 224.82,
   "recent": [
-   225.3
+   224.82
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2400,8 +2400,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279473.webp",
-  "change": "price 564.77 → 403.17 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 403.17 → 402.31 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "outlaws-of-thunder-junction-most-wanted",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2412,9 +2412,9 @@
   "lowLogged": 403.17,
   "name": "Commander: Outlaws of Thunder Junction | \"Most Wanted\" Commander Deck",
   "pid": 279473,
-  "price": 403.17,
+  "price": 402.31,
   "recent": [
-   403.17
+   402.31
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2423,8 +2423,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279476.webp",
-  "change": "price 447.52 → 443.30 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 443.30 → 442.35 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "outlaws-of-thunder-junction-desert-bloom",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2435,9 +2435,9 @@
   "lowLogged": 398.9,
   "name": "Commander: Outlaws of Thunder Junction | \"Desert Bloom\" Commander Deck",
   "pid": 279476,
-  "price": 443.3,
+  "price": 442.35,
   "recent": [
-   443.3
+   442.35
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2446,8 +2446,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279477.webp",
-  "change": "price 670.20 → 665.75 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 665.75 → 664.33 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "outlaws-of-thunder-junction-grand-larceny",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2458,9 +2458,9 @@
   "lowLogged": 658.71,
   "name": "Commander: Outlaws of Thunder Junction | \"Grand Larceny\" Commander Deck",
   "pid": 279477,
-  "price": 665.75,
+  "price": 664.33,
   "recent": [
-   665.75
+   664.33
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2469,8 +2469,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279478.webp",
-  "change": "price 603.37 → 576.77 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 576.77 → 575.54 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "outlaws-of-thunder-junction-quick-draw",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2481,9 +2481,9 @@
   "lowLogged": 576.77,
   "name": "Commander: Outlaws of Thunder Junction | \"Quick Draw\" Commander Deck",
   "pid": 279478,
-  "price": 576.77,
+  "price": 575.54,
   "recent": [
-   576.77
+   575.54
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2492,8 +2492,8 @@
  {
   "baseline": true,
   "box": "data/boxes/280701.webp",
-  "change": "price 438.05 → 438.76 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 438.76 → 446.52 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "bloomburrow-squirreled-away",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2504,9 +2504,9 @@
   "lowLogged": 376.89,
   "name": "Commander: Bloomburrow | \"Squirreled Away\" Commander Deck",
   "pid": 280701,
-  "price": 438.76,
+  "price": 446.52,
   "recent": [
-   438.76
+   446.52
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2515,8 +2515,8 @@
  {
   "baseline": true,
   "box": "data/boxes/280702.webp",
-  "change": "price 200.24 → 200.56 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 200.56 → 222.33 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "bloomburrow-family-matters",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2527,9 +2527,9 @@
   "lowLogged": 191.91,
   "name": "Commander: Bloomburrow | \"Family Matters\" Commander Deck",
   "pid": 280702,
-  "price": 200.56,
+  "price": 222.33,
   "recent": [
-   200.56
+   222.33
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2538,8 +2538,8 @@
  {
   "baseline": true,
   "box": "data/boxes/280703.webp",
-  "change": "price 398.12 → 398.76 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 398.76 → 397.73 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "bloomburrow-animated-army",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2550,9 +2550,9 @@
   "lowLogged": 378.11,
   "name": "Commander: Bloomburrow | \"Animated Army\" Commander Deck",
   "pid": 280703,
-  "price": 398.76,
+  "price": 397.73,
   "recent": [
-   398.76
+   397.73
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2561,8 +2561,8 @@
  {
   "baseline": true,
   "box": "data/boxes/280704.webp",
-  "change": "price 492.10 → 447.52 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 447.52 → 446.57 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "bloomburrow-peace-offering",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2573,9 +2573,9 @@
   "lowLogged": 437.46,
   "name": "Commander: Bloomburrow | \"Peace Offering\" Commander Deck",
   "pid": 280704,
-  "price": 447.52,
+  "price": 446.57,
   "recent": [
-   447.52
+   446.57
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2584,8 +2584,8 @@
  {
   "baseline": true,
   "box": "data/boxes/299806.webp",
-  "change": "price 1224.25 → 1226.23 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 1226.23 → 1223.61 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "duskmourn-house-of-horror-endless-punishment",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2596,9 +2596,9 @@
   "lowLogged": 1227.66,
   "name": "Commander: Duskmourn: House of Horror | \"Endless Punishment\" Commander Deck",
   "pid": 299806,
-  "price": 1226.23,
+  "price": 1223.61,
   "recent": [
-   1226.23
+   1223.61
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2607,8 +2607,8 @@
  {
   "baseline": true,
   "box": "data/boxes/299807.webp",
-  "change": "price 421.93 → 422.61 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 422.61 → 421.71 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "duskmourn-house-of-horror-miracle-worker",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2619,9 +2619,9 @@
   "lowLogged": 417.92,
   "name": "Commander: Duskmourn: House of Horror | \"Miracle Worker\" Commander Deck",
   "pid": 299807,
-  "price": 422.61,
+  "price": 421.71,
   "recent": [
-   422.61
+   421.71
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2630,8 +2630,8 @@
  {
   "baseline": true,
   "box": "data/boxes/299808.webp",
-  "change": "price 314.14 → 314.05 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 314.05 → 313.38 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "duskmourn-house-of-horror-death-toll",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2642,9 +2642,9 @@
   "lowLogged": 308.88,
   "name": "Commander: Duskmourn: House of Horror | \"Death Toll\" Commander Deck",
   "pid": 299808,
-  "price": 314.05,
+  "price": 313.38,
   "recent": [
-   314.05
+   313.38
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2653,8 +2653,8 @@
  {
   "baseline": true,
   "box": "data/boxes/299809.webp",
-  "change": "price 402.38 → 403.03 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 403.03 → 402.17 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "duskmourn-house-of-horror-jump-scare",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2665,9 +2665,9 @@
   "lowLogged": 396.06,
   "name": "Commander: Duskmourn: House of Horror | \"Jump Scare!\" Commander Deck",
   "pid": 299809,
-  "price": 403.03,
+  "price": 402.17,
   "recent": [
-   403.03
+   402.17
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2676,8 +2676,8 @@
  {
   "baseline": true,
   "box": "data/boxes/314238.webp",
-  "change": "price 126.15 → 126.35 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 126.35 → 126.08 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "aetherdrift-living-energy",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2688,9 +2688,9 @@
   "lowLogged": 126.55,
   "name": "Commander: Aetherdrift | \"Living Energy\" Commander Deck",
   "pid": 314238,
-  "price": 126.35,
+  "price": 126.08,
   "recent": [
-   126.35
+   126.08
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2699,8 +2699,8 @@
  {
   "baseline": true,
   "box": "data/boxes/314239.webp",
-  "change": "price 200.24 → 200.56 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 200.56 → 200.18 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "aetherdrift-eternal-might",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2711,9 +2711,9 @@
   "lowLogged": 171.35,
   "name": "Commander: Aetherdrift | \"Eternal Might\" Commander Deck",
   "pid": 314239,
-  "price": 200.56,
+  "price": 200.18,
   "recent": [
-   200.56
+   200.18
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2722,8 +2722,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322095.webp",
-  "change": "price 267.70 → 268.32 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 268.32 → 267.75 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "final-fantasy-limit-break",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2733,9 +2733,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322095/show_magic-the-gathering-final-fantasy-d20-limit-break-commander-deck-commander-magic-the-gathering-final-fantasy.jpg",
   "name": "FINAL FANTASY: \"Limit Break\" Commander Deck",
   "pid": 322095,
-  "price": 268.32,
+  "price": 267.75,
   "recent": [
-   268.32
+   267.75
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2744,8 +2744,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322098.webp",
-  "change": "price 224.71 → 225.07 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 225.07 → 224.59 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "final-fantasy-counter-blitz",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2756,9 +2756,9 @@
   "lowLogged": 224.21,
   "name": "FINAL FANTASY: \"Counter Blitz\" Commander Deck",
   "pid": 322098,
-  "price": 225.07,
+  "price": 224.59,
   "recent": [
-   225.07
+   224.59
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2767,8 +2767,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322100.webp",
-  "change": "price 267.70 → 268.32 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 268.32 → 267.75 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "final-fantasy-scions-spellcraft",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2778,9 +2778,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322100/show_magic-the-gathering-final-fantasy-d20-scions-spellcraft-commander-deck-commander-magic-the-gathering-final-fantasy.jpg",
   "name": "FINAL FANTASY: \"Scions & Spellcraft\" Commander Deck",
   "pid": 322100,
-  "price": 268.32,
+  "price": 267.75,
   "recent": [
-   268.32
+   267.75
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2789,8 +2789,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322101.webp",
-  "change": "price 179.76 → 180.05 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 180.05 → 168.79 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "final-fantasy-revival-trance",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2800,9 +2800,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322101/show_magic-the-gathering-final-fantasy-d20-revival-trance-commander-deck-commander-magic-the-gathering-final-fantasy.jpg",
   "name": "FINAL FANTASY: \"Revival Trance\" Commander Deck",
   "pid": 322101,
-  "price": 180.05,
+  "price": 168.79,
   "recent": [
-   180.05
+   168.79
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2811,8 +2811,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322103.webp",
-  "change": "price 669.07 → 670.15 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 670.15 → 668.50 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "final-fantasy-limit-break-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2823,9 +2823,9 @@
   "lowLogged": 634.3,
   "name": "FINAL FANTASY: \"Limit Break\" Commander Deck Collector's Edition",
   "pid": 322103,
-  "price": 670.15,
+  "price": 668.5,
   "recent": [
-   670.15
+   668.5
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2834,8 +2834,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322104.webp",
-  "change": "price 555.23 → 556.12 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 556.12 → 554.94 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "final-fantasy-counter-blitz-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2846,9 +2846,9 @@
   "lowLogged": 526.16,
   "name": "FINAL FANTASY: \"Counter Blitz\" Commander Deck Collector's Edition",
   "pid": 322104,
-  "price": 556.12,
+  "price": 554.94,
   "recent": [
-   556.12
+   554.94
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2857,8 +2857,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322106.webp",
-  "change": "price 624.43 → 625.44 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 625.44 → 668.50 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "final-fantasy-scions-spellcraft-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2869,9 +2869,9 @@
   "lowLogged": 613.39,
   "name": "FINAL FANTASY: \"Scions & Spellcraft\" Commander Deck Collector's Edition",
   "pid": 322106,
-  "price": 625.44,
+  "price": 668.5,
   "recent": [
-   625.44
+   668.5
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2880,8 +2880,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322107.webp",
-  "change": "price 380.35 → 380.97 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 380.97 → 380.15 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "final-fantasy-revival-trance-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2892,9 +2892,9 @@
   "lowLogged": 368.64,
   "name": "FINAL FANTASY: \"Revival Trance\" Commander Deck Collector's Edition",
   "pid": 322107,
-  "price": 380.97,
+  "price": 380.15,
   "recent": [
-   380.97
+   380.15
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2903,8 +2903,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322529.webp",
-  "change": "price 438.09 → 438.80 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 438.80 → 437.87 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "tarkir-dragonstorm-temur-roar",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2915,9 +2915,9 @@
   "lowLogged": 427.08,
   "name": "Commander: Tarkir Dragonstorm | \"Temur Roar\" Commander Deck",
   "pid": 322529,
-  "price": 438.8,
+  "price": 437.87,
   "recent": [
-   438.8
+   437.87
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2926,8 +2926,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322530.webp",
-  "change": "price 269.31 → 265.29 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 265.29 → 264.73 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "tarkir-dragonstorm-mardu-surge",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2938,9 +2938,9 @@
   "lowLogged": 222.09,
   "name": "Commander: Tarkir Dragonstorm | \"Mardu Surge\" Commander Deck",
   "pid": 322530,
-  "price": 265.29,
+  "price": 264.73,
   "recent": [
-   265.29
+   264.73
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2949,8 +2949,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322531.webp",
-  "change": "price 326.42 → 334.25 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 334.25 → 333.54 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "tarkir-dragonstorm-abzan-armor",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2961,9 +2961,9 @@
   "lowLogged": 282.77,
   "name": "Commander: Tarkir Dragonstorm | \"Abzan Armor\" Commander Deck",
   "pid": 322531,
-  "price": 334.25,
+  "price": 333.54,
   "recent": [
-   334.25
+   333.54
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2972,8 +2972,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322532.webp",
-  "change": "price 216.05 → 216.35 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 216.35 → 215.89 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "tarkir-dragonstorm-jeskai-striker",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2984,9 +2984,9 @@
   "lowLogged": 190.86,
   "name": "Commander: Tarkir Dragonstorm | \"Jeskai Striker\" Commander Deck",
   "pid": 322532,
-  "price": 216.35,
+  "price": 215.89,
   "recent": [
-   216.35
+   215.89
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2995,8 +2995,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322533.webp",
-  "change": "price 535.64 → 536.50 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 536.50 → 535.36 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "tarkir-dragonstorm-sultai-arisen",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3007,9 +3007,9 @@
   "lowLogged": 449.96,
   "name": "Commander: Tarkir Dragonstorm | \"Sultai Arisen\" Commander Deck",
   "pid": 322533,
-  "price": 536.5,
+  "price": 535.36,
   "recent": [
-   536.5
+   535.36
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3018,8 +3018,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322693.webp",
-  "change": "price 194.15 → 191.93 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 191.93 → 191.52 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "edge-of-eternities-counter-intelligence",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3029,9 +3029,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322693/show_edge-of-eternities-counter-intelligence-commander-deck-edge-of-eternities.jpg",
   "name": "Edge of Eternities: \"Counter Intelligence\" Commander Deck",
   "pid": 322693,
-  "price": 191.93,
+  "price": 191.52,
   "recent": [
-   191.93
+   191.52
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3040,8 +3040,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322694.webp",
-  "change": "price 269.56 → 314.14 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 314.14 → 313.47 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "edge-of-eternities-world-shaper",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3051,9 +3051,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322694/show_edge-of-eternities-world-shaper-commander-deck-commander-edge-of-eternities.jpg",
   "name": "Edge of Eternities: \"World Shaper\" Commander Deck",
   "pid": 322694,
-  "price": 314.14,
+  "price": 313.47,
   "recent": [
-   314.14
+   313.47
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3062,8 +3062,8 @@
  {
   "baseline": true,
   "box": "data/boxes/352407.webp",
-  "change": "price 224.84 → 225.21 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 225.21 → 224.59 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "lorwyn-eclipsed-dance-of-the-elements",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3073,9 +3073,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/352407/show_lorwyn-eclipsed-dance-of-the-elements-commander-deck-commander-lorwyn-eclipsed.jpg",
   "name": "Lorwyn Eclipsed: \"Dance of the Elements\" Commander Deck",
   "pid": 352407,
-  "price": 225.21,
+  "price": 224.59,
   "recent": [
-   225.21
+   224.59
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3084,8 +3084,8 @@
  {
   "baseline": true,
   "box": "data/boxes/352408.webp",
-  "change": "price 206.94 → 207.28 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 207.28 → 206.84 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "lorwyn-eclipsed-blight-curse",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3096,9 +3096,9 @@
   "lowLogged": 172.53,
   "name": "Lorwyn Eclipsed: \"Blight Curse\" Commander Deck",
   "pid": 352408,
-  "price": 207.28,
+  "price": 206.84,
   "recent": [
-   207.28
+   206.84
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3107,8 +3107,8 @@
  {
   "baseline": true,
   "box": "data/boxes/354096.webp",
-  "change": "price 175.45 → 175.74 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 175.74 → 175.36 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": false,
   "deck": "teenage-mutant-ninja-turtles-turtle-power",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3118,9 +3118,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/354096/show_teenage-mutant-ninja-turtles-turtle-power-commander-deck-commander-teenage-mutant-ninja-turtles.jpg",
   "name": "Teenage Mutant Ninja Turtles: \"Turtle Power!\" Commander Deck",
   "pid": 354096,
-  "price": 175.74,
+  "price": 175.36,
   "recent": [
-   175.74
+   175.36
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3129,8 +3129,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370595.webp",
-  "change": "price 246.65 → 247.05 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 247.05 → 259.89 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "secrets-of-strixhaven-silverquill-influence",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3141,9 +3141,9 @@
   "lowLogged": 218.38,
   "name": "Commander: Secrets of Strixhaven | \"Silverquill Influence\" Commander Deck",
   "pid": 370595,
-  "price": 247.05,
+  "price": 259.89,
   "recent": [
-   247.05
+   259.89
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3152,8 +3152,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370596.webp",
-  "change": "price 171.15 → 173.60 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 173.60 → 173.32 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "secrets-of-strixhaven-prismari-artistry",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3164,9 +3164,9 @@
   "lowLogged": 169.58,
   "name": "Commander: Secrets of Strixhaven | \"Prismari Artistry\" Commander Deck",
   "pid": 370596,
-  "price": 173.6,
+  "price": 173.32,
   "recent": [
-   173.6
+   173.32
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3175,8 +3175,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370597.webp",
-  "change": "price 269.35 → 264.89 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 264.89 → 264.33 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "secrets-of-strixhaven-witherbloom-pestilence",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3187,9 +3187,9 @@
   "lowLogged": 207.07,
   "name": "Commander: Secrets of Strixhaven | \"Witherbloom Pestilence\" Commander Deck",
   "pid": 370597,
-  "price": 264.89,
+  "price": 264.33,
   "recent": [
-   264.89
+   264.33
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3198,8 +3198,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370598.webp",
-  "change": "price 166.39 → 166.66 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 166.66 → 166.30 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "secrets-of-strixhaven-lorehold-spirit",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3210,9 +3210,9 @@
   "lowLogged": 166.78,
   "name": "Commander: Secrets of Strixhaven | \"Lorehold Spirit\" Commander Deck",
   "pid": 370598,
-  "price": 166.66,
+  "price": 166.3,
   "recent": [
-   166.66
+   166.3
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3221,8 +3221,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370599.webp",
-  "change": "price 175.82 → 179.70 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 179.70 → 179.31 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "secrets-of-strixhaven-quandrix-unlimited",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3233,9 +3233,9 @@
   "lowLogged": 175.54,
   "name": "Commander: Secrets of Strixhaven | \"Quandrix Unlimited\" Commander Deck",
   "pid": 370599,
-  "price": 179.7,
+  "price": 179.31,
   "recent": [
-   179.7
+   179.31
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3244,8 +3244,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370630.webp",
-  "change": "price 157.33 → 157.58 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 157.58 → 157.25 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-wakanda-forever",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3256,9 +3256,9 @@
   "lowLogged": 147.79,
   "name": "Marvel Super Heroes | \"Wakanda Forever\" Commander Deck",
   "pid": 370630,
-  "price": 157.58,
+  "price": 157.25,
   "recent": [
-   157.58
+   157.25
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3267,8 +3267,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370631.webp",
-  "change": "price 179.98 → 180.27 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 180.27 → 179.89 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-avengers-assemble",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3279,9 +3279,9 @@
   "lowLogged": 158.63,
   "name": "Marvel Super Heroes | \"Avengers Assemble\" Commander Deck",
   "pid": 370631,
-  "price": 180.27,
+  "price": 179.89,
   "recent": [
-   180.27
+   179.89
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3290,8 +3290,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370632.webp",
-  "change": "price 153.20 → 153.45 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 153.45 → 153.12 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-fantastic-four",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3302,9 +3302,9 @@
   "lowLogged": 152.9,
   "name": "Marvel Super Heroes | \"The Fantastic Four\" Commander Deck",
   "pid": 370632,
-  "price": 153.45,
+  "price": 153.12,
   "recent": [
-   153.45
+   153.12
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3313,8 +3313,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370633.webp",
-  "change": "price 245.37 → 245.76 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 245.76 → 245.24 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-doom-prevails",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3325,9 +3325,9 @@
   "lowLogged": 239.42,
   "name": "Marvel Super Heroes | \"Doom Prevails\" Commander Deck",
   "pid": 370633,
-  "price": 245.76,
+  "price": 245.24,
   "recent": [
-   245.76
+   245.24
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3336,8 +3336,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370634.webp",
-  "change": "price 287.12 → 287.58 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 287.58 → 286.97 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-wakanda-forever-collector-deck",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3348,9 +3348,9 @@
   "lowLogged": 286.74,
   "name": "Marvel Super Heroes | \"Wakanda Forever\" Commander Deck Collector's Edition",
   "pid": 370634,
-  "price": 287.58,
+  "price": 286.97,
   "recent": [
-   287.58
+   286.97
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3359,8 +3359,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370635.webp",
-  "change": "price 264.91 → 265.34 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 265.34 → 264.77 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-avengers-assemble-collector-deck",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3371,9 +3371,9 @@
   "lowLogged": 266.43,
   "name": "Marvel Super Heroes | \"Avengers Assemble\" Commander Deck Collector's Edition",
   "pid": 370635,
-  "price": 265.34,
+  "price": 264.77,
   "recent": [
-   265.34
+   264.77
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3382,8 +3382,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370636.webp",
-  "change": "price 398.16 → 398.81 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 398.81 → 402.40 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-doom-prevails-collector-deck",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3394,9 +3394,9 @@
   "lowLogged": 377.42,
   "name": "Marvel Super Heroes | \"Doom Prevails\" Commander Deck Collector's Edition",
   "pid": 370636,
-  "price": 398.81,
+  "price": 402.4,
   "recent": [
-   398.81
+   402.4
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3405,8 +3405,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370637.webp",
-  "change": "price 246.70 → 247.10 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 247.10 → 246.57 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-fantastic-four-collector-deck",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3417,9 +3417,9 @@
   "lowLogged": 248.44,
   "name": "Marvel Super Heroes | \"The Fantastic Four\" Commander Deck Collector's Edition",
   "pid": 370637,
-  "price": 247.1,
+  "price": 246.57,
   "recent": [
-   247.1
+   246.57
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3428,8 +3428,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389398.webp",
-  "change": "price 424.97 → 292.03 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 292.03 → 291.41 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "foundations-starter-calling-all-angels",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3440,9 +3440,9 @@
   "lowLogged": 172.21,
   "name": "Foundations: \"Calling All Angels\" Commander Deck",
   "pid": 389398,
-  "price": 292.03,
+  "price": 291.41,
   "recent": [
-   292.03
+   291.41
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3451,8 +3451,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389399.webp",
-  "change": "price 148.89 → 149.13 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 149.13 → 148.81 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "foundations-starter-keen-engineering",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3463,9 +3463,9 @@
   "lowLogged": 111.01,
   "name": "Foundations: \"Keen Engineering\" Commander Deck",
   "pid": 389399,
-  "price": 149.13,
+  "price": 148.81,
   "recent": [
-   149.13
+   148.81
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3474,8 +3474,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389400.webp",
-  "change": "price 230.81 → 231.35 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 231.35 → 230.85 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "foundations-starter-wretched-ranks",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3486,9 +3486,9 @@
   "lowLogged": 146.74,
   "name": "Foundations: \"Wretched Ranks\" Commander Deck",
   "pid": 389400,
-  "price": 231.35,
+  "price": 230.85,
   "recent": [
-   231.35
+   230.85
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3497,8 +3497,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389401.webp",
-  "change": "price 311.61 → 312.36 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 312.36 → 311.70 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "foundations-starter-reign-of-dragons",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3509,9 +3509,9 @@
   "lowLogged": 190.73,
   "name": "Foundations: \"Reign of Dragons\" Commander Deck",
   "pid": 389401,
-  "price": 312.36,
+  "price": 311.7,
   "recent": [
-   312.36
+   311.7
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3520,8 +3520,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389402.webp",
-  "change": "price 348.58 → 509.37 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 509.37 → 508.28 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "foundations-starter-tramplesaurus-rex",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3532,9 +3532,9 @@
   "lowLogged": 190.68,
   "name": "Foundations: \"Tramplesaurus Rex\" Commander Deck",
   "pid": 389402,
-  "price": 509.37,
+  "price": 508.28,
   "recent": [
-   509.37
+   508.28
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3543,21 +3543,20 @@
  {
   "baseline": true,
   "box": "data/boxes/389403.webp",
-  "change": "price 206.50 → 206.83 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
-  "cheapest": true,
+  "change": "price 206.83 → 206.39 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
+  "cheapest": false,
   "deck": "reality-fracture-multiverse-reforged",
   "firstSeen": "2026-10-01T09:47:49Z",
   "group": "cardstore-31606",
   "groupName": "Reality Fracture – Multiverse Reforged",
   "id": "cardtrader-389403",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/389403/show_reality-fracture-commander-deck-commander-reality-fracture.jpg",
-  "lowLogged": 200.47,
   "name": "Reality Fracture Commander Deck",
   "pid": 389403,
-  "price": 206.83,
+  "price": 206.39,
   "recent": [
-   206.83
+   206.39
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3566,8 +3565,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400888.webp",
-  "change": "price 175.82 → 166.88 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 166.88 → 175.45 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "star-trek-federation-fleet",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3578,9 +3577,9 @@
   "lowLogged": 158.68,
   "name": "Star Trek | \"Federation Fleet\" Commander Deck",
   "pid": 400888,
-  "price": 166.88,
+  "price": 175.45,
   "recent": [
-   166.88
+   175.45
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3589,8 +3588,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400889.webp",
-  "change": "price 234.06 → 229.75 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 229.75 → 229.26 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "star-trek-landing-party",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3601,9 +3600,9 @@
   "lowLogged": 233.73,
   "name": "Star Trek | \"Landing Party\" Commander Deck",
   "pid": 400889,
-  "price": 229.75,
+  "price": 229.26,
   "recent": [
-   229.75
+   229.26
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3612,8 +3611,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400890.webp",
-  "change": "price 143.30 → 140.19 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 140.19 → 139.89 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "star-trek-klingon-fury",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3624,9 +3623,9 @@
   "lowLogged": 135.81,
   "name": "Star Trek | \"Klingon Fury\" Commander Deck",
   "pid": 400890,
-  "price": 140.19,
+  "price": 139.89,
   "recent": [
-   140.19
+   139.89
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3635,8 +3634,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400891.webp",
-  "change": "price 332.03 → 314.19 zł",
-  "changedAt": "2026-12-06T19:17:37Z",
+  "change": "price 314.19 → 313.38 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "star-trek-we-are-the-borg",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3647,9 +3646,9 @@
   "lowLogged": 314.19,
   "name": "Star Trek | \"We Are the Borg\" Commander Deck",
   "pid": 400891,
-  "price": 314.19,
+  "price": 313.38,
   "recent": [
-   314.19
+   313.38
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3658,8 +3657,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400892.webp",
-  "change": "price 304.89 → 305.38 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 305.38 → 304.73 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "star-trek-federation-fleet-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -3670,9 +3669,9 @@
   "lowLogged": 304.89,
   "name": "Star Trek | \"Federation Fleet\" Collector's Edition Commander Deck Collector's Edition",
   "pid": 400892,
-  "price": 305.38,
+  "price": 304.73,
   "recent": [
-   305.38
+   304.73
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3681,8 +3680,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400893.webp",
-  "change": "price 381.01 → 402.81 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 402.81 → 401.95 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "star-trek-landing-party-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -3693,9 +3692,9 @@
   "lowLogged": 380.4,
   "name": "Star Trek | \"Landing Party\" Collector's Edition Commander Deck Collector's Edition",
   "pid": 400893,
-  "price": 402.81,
+  "price": 401.95,
   "recent": [
-   402.81
+   401.95
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3704,8 +3703,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400894.webp",
-  "change": "price 260.47 → 260.89 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 260.89 → 260.33 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "star-trek-klingon-fury-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -3716,9 +3715,9 @@
   "lowLogged": 260.47,
   "name": "Star Trek | \"Klingon Fury\" Collector's Edition Commander Deck Collector's Edition",
   "pid": 400894,
-  "price": 260.89,
+  "price": 260.33,
   "recent": [
-   260.89
+   260.33
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3727,8 +3726,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400895.webp",
-  "change": "price 536.73 → 536.68 zł",
-  "changedAt": "2026-12-05T14:17:49Z",
+  "change": "price 536.68 → 535.54 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "star-trek-we-are-the-borg-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -3739,9 +3738,9 @@
   "lowLogged": 535.86,
   "name": "Star Trek | \"We Are the Borg\" Collector's Edition Commander Deck Collector's Edition",
   "pid": 400895,
-  "price": 536.68,
+  "price": 535.54,
   "recent": [
-   536.68
+   535.54
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3750,8 +3749,8 @@
  {
   "baseline": true,
   "box": "data/boxes/48538.webp",
-  "change": "price 438.09 → 438.80 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 438.80 → 437.87 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "anthology-guided-by-nature",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -3762,9 +3761,9 @@
   "lowLogged": 431.46,
   "name": "Commander Anthology: \"Guided by Nature\" Deck",
   "pid": 48538,
-  "price": 438.8,
+  "price": 437.87,
   "recent": [
-   438.8
+   437.87
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3839,8 +3838,8 @@
  {
   "baseline": true,
   "box": "data/boxes/48685.webp",
-  "change": "price 891.20 → 892.65 zł",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 892.65 → 890.74 zł",
+  "changedAt": "2026-12-07T14:18:01Z",
   "cheapest": true,
   "deck": "anthology-2-breed-lethality",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -3851,9 +3850,9 @@
   "lowLogged": 881.91,
   "name": "Commander Anthology II: \"Breed Lethality\" Deck",
   "pid": 48685,
-  "price": 892.65,
+  "price": 890.74,
   "recent": [
-   892.65
+   890.74
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -7067,19 +7066,19 @@
  },
  {
   "baseline": true,
-  "change": "sold out",
-  "changedAt": "2026-10-03T16:17:26Z",
+  "change": "back in stock",
+  "changedAt": "2026-12-07T14:18:01Z",
   "deck": "reality-fracture-multiverse-reforged",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardstore-31606",
   "groupName": "Reality Fracture – Multiverse Reforged",
   "id": "mrpuggy-14242",
-  "name": "Magic: The Gathering - Reality Fracture - Commander Deck",
+  "name": "Magic: The Gathering - Reality Fracture - Multiverse Reforged Commander Deck",
   "pid": 14242,
   "price": 199.99,
   "shop": "mrpuggy",
-  "status": "out_of_stock",
-  "url": "https://mrpuggy.pl/pl/p/Magic-The-Gathering-Reality-Fracture-Commander-Deck/14242"
+  "status": "in_stock",
+  "url": "https://mrpuggy.pl/pl/p/Magic-The-Gathering-Reality-Fracture-Multiverse-Reforged-Commander-Deck/14242"
  },
  {
   "baseline": true,
