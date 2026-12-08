@@ -45,7 +45,7 @@
    "ctUrl": "https://www.cardtrader.com/en/cards/314239",
    "name": "Aetherdrift – Eternal Might",
    "shopName": "Frost Magic",
-   "shopPrice": 230,
+   "shopPrice": 190,
    "shopUrl": "https://frostmagic.pl/pl/products/aetherdrift-commander-deck-eternal-might"
   },
   "aetherdrift-living-energy": {
@@ -53,7 +53,7 @@
    "ctUrl": "https://www.cardtrader.com/en/cards/314238",
    "name": "Aetherdrift Living Energy",
    "shopName": "Frost Magic",
-   "shopPrice": 130,
+   "shopPrice": 110,
    "shopUrl": "https://frostmagic.pl/pl/products/aetherdrift-commander-deck-living-energy"
   },
   "aetherdrift-set": {
@@ -420,9 +420,9 @@
    "ctPrice": 224.53,
    "ctUrl": "https://www.cardtrader.com/en/cards/322098",
    "name": "Final Fantasy Counter Blitz",
-   "shopName": "XJoy",
-   "shopPrice": 229.99,
-   "shopUrl": "https://www.xjoy.pl/final-fantasy/23120-mtg-final-fantasy-commander-deck-counter-blitz.html"
+   "shopName": "Frost Magic",
+   "shopPrice": 209,
+   "shopUrl": "https://frostmagic.pl/pl/products/final-fantasy-counter-blitz-commander-deck"
   },
   "final-fantasy-counter-blitz-collector-deck": {
    "ctPrice": 554.77,
@@ -436,9 +436,9 @@
    "ctPrice": 267.67,
    "ctUrl": "https://www.cardtrader.com/en/cards/322095",
    "name": "Final Fantasy Limit Break",
-   "shopName": "XJoy",
-   "shopPrice": 219.99,
-   "shopUrl": "https://www.xjoy.pl/final-fantasy/23119-mtg-final-fantasy-commander-deck-limit-break.html"
+   "shopName": "Frost Magic",
+   "shopPrice": 210,
+   "shopUrl": "https://frostmagic.pl/pl/products/final-fantasy-limit-break-commander-deck"
   },
   "final-fantasy-limit-break-collector-deck": {
    "ctPrice": 668.3,
@@ -453,7 +453,7 @@
    "ctUrl": "https://www.cardtrader.com/en/cards/322101",
    "name": "Final Fantasy Revival Trance",
    "shopName": "Frost Magic",
-   "shopPrice": 168,
+   "shopPrice": 149,
    "shopUrl": "https://frostmagic.pl/pl/products/final-fantasy-revival-trance-commander-deck"
   },
   "final-fantasy-revival-trance-collector-deck": {
@@ -805,7 +805,7 @@
    "ctUrl": null,
    "name": "Marvel Super Heroes",
    "shopName": "Frost Magic",
-   "shopPrice": 1850,
+   "shopPrice": 1799,
    "shopUrl": "https://frostmagic.pl/pl/products/mtg-marvel-super-heroes-commander-deck-collector-s-edition-set"
   },
   "marvel-super-heroes-doom-prevails": {
@@ -852,9 +852,9 @@
    "ctPrice": 157.2,
    "ctUrl": "https://www.cardtrader.com/en/cards/370630",
    "name": "Marvel Super Heroes – Wakanda Forever",
-   "shopName": "Pan Mysza",
-   "shopPrice": 180.0,
-   "shopUrl": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Wakanda-Forever/11770"
+   "shopName": "Frost Magic",
+   "shopPrice": 149,
+   "shopUrl": "https://frostmagic.pl/pl/products/mtg-marvel-super-heroes-wakanda-forever-commander-deck"
   },
   "marvel-super-heroes-wakanda-forever-collector-deck": {
    "ctPrice": 282.45,
@@ -989,7 +989,7 @@
    "ctUrl": "https://www.cardtrader.com/en/cards/270490",
    "name": "Murders at Karlov Manor Blame Game",
    "shopName": "Frost Magic",
-   "shopPrice": 399.99,
+   "shopPrice": 359,
    "shopUrl": "https://frostmagic.pl/pl/products/murders-at-karlov-manor-commander-deck-blame-game"
   },
   "murders-at-karlov-manor-deadly-disguise": {
@@ -1133,7 +1133,7 @@
    "ctUrl": "https://www.cardtrader.com/en/cards/370599",
    "name": "Secrets of Strixhaven Quandrix Unlimited",
    "shopName": "Frost Magic",
-   "shopPrice": 180,
+   "shopPrice": 159,
    "shopUrl": "https://frostmagic.pl/pl/products/mtg-secrets-of-strixhaven-quandrix-unlimited-commander-deck"
   },
   "secrets-of-strixhaven-set": {

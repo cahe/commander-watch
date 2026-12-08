@@ -6674,5 +6674,284 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/370637"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 160.0,
+   "shop": "panmysza"
+  },
+  "cheapest": false,
+  "deck": "Marvel Super Heroes – Fantastic Four",
+  "group": "cardstore-31274",
+  "id": "frostmagic-mtg-marvel-super-heroes-the-fantastic-four-commander-deck",
+  "inStock": 8,
+  "kind": "price",
+  "old": 220,
+  "price": 199,
+  "shop": "frostmagic",
+  "status": "in_stock",
+  "url": "https://frostmagic.pl/pl/products/mtg-marvel-super-heroes-the-fantastic-four-commander-deck"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 180.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Wakanda Forever",
+  "group": "cardstore-31273",
+  "id": "frostmagic-mtg-marvel-super-heroes-wakanda-forever-commander-deck",
+  "inStock": 8,
+  "kind": "price",
+  "old": 230,
+  "price": 149,
+  "shop": "frostmagic",
+  "status": "in_stock",
+  "url": "https://frostmagic.pl/pl/products/mtg-marvel-super-heroes-wakanda-forever-commander-deck"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 199.9,
+   "shop": "dragoneye"
+  },
+  "cheapest": false,
+  "deck": "Marvel Super Heroes – Avengers Assemble",
+  "group": "cardstore-31272",
+  "id": "frostmagic-mtg-marvel-super-heroes-avengers-assemble-commander-deck",
+  "inStock": 8,
+  "kind": "price",
+  "old": 240,
+  "price": 209,
+  "shop": "frostmagic",
+  "status": "in_stock",
+  "url": "https://frostmagic.pl/pl/products/mtg-marvel-super-heroes-avengers-assemble-commander-deck"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 1850.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes",
+  "group": "frostmagic-mtg-marvel-super-heroes-commander-deck-collector-s-edition-set",
+  "id": "frostmagic-mtg-marvel-super-heroes-commander-deck-collector-s-edition-set",
+  "inStock": 3,
+  "kind": "price",
+  "old": 1850,
+  "price": 1799,
+  "shop": "frostmagic",
+  "status": "in_stock",
+  "url": "https://frostmagic.pl/pl/products/mtg-marvel-super-heroes-commander-deck-collector-s-edition-set"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 209.99,
+   "shop": "wilczek"
+  },
+  "cheapest": true,
+  "deck": "Secrets of Strixhaven Quandrix Unlimited",
+  "group": "cardtrader-370599",
+  "id": "frostmagic-mtg-secrets-of-strixhaven-quandrix-unlimited-commander-deck",
+  "inStock": 4,
+  "kind": "price",
+  "old": 180,
+  "price": 159,
+  "shop": "frostmagic",
+  "status": "in_stock",
+  "url": "https://frostmagic.pl/pl/products/mtg-secrets-of-strixhaven-quandrix-unlimited-commander-deck"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 139.0,
+   "shop": "wargamer"
+  },
+  "cheapest": true,
+  "deck": "Aetherdrift Living Energy",
+  "group": "cardtrader-314238",
+  "id": "frostmagic-aetherdrift-commander-deck-living-energy",
+  "inStock": 4,
+  "kind": "price",
+  "old": 130,
+  "price": 110,
+  "shop": "frostmagic",
+  "status": "in_stock",
+  "url": "https://frostmagic.pl/pl/products/aetherdrift-commander-deck-living-energy"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 249.99,
+   "shop": "xjoy"
+  },
+  "cheapest": true,
+  "deck": "Aetherdrift – Eternal Might",
+  "group": "cardtrader-314239",
+  "id": "frostmagic-aetherdrift-commander-deck-eternal-might",
+  "inStock": 3,
+  "kind": "price",
+  "old": 230,
+  "price": 190,
+  "shop": "frostmagic",
+  "status": "in_stock",
+  "url": "https://frostmagic.pl/pl/products/aetherdrift-commander-deck-eternal-might"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 229.99,
+   "shop": "xjoy"
+  },
+  "cheapest": true,
+  "deck": "Final Fantasy Counter Blitz",
+  "group": "cardstore-29974",
+  "id": "frostmagic-final-fantasy-counter-blitz-commander-deck",
+  "inStock": 6,
+  "kind": "price",
+  "old": 230,
+  "price": 209,
+  "shop": "frostmagic",
+  "status": "in_stock",
+  "url": "https://frostmagic.pl/pl/products/final-fantasy-counter-blitz-commander-deck"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 219.99,
+   "shop": "xjoy"
+  },
+  "cheapest": true,
+  "deck": "Final Fantasy Limit Break",
+  "group": "cardstore-29973",
+  "id": "frostmagic-final-fantasy-limit-break-commander-deck",
+  "inStock": 6,
+  "kind": "price",
+  "old": 234.99,
+  "price": 210,
+  "shop": "frostmagic",
+  "status": "in_stock",
+  "url": "https://frostmagic.pl/pl/products/final-fantasy-limit-break-commander-deck"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 168.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Final Fantasy Revival Trance",
+  "group": "cardstore-29972",
+  "id": "frostmagic-final-fantasy-revival-trance-commander-deck",
+  "inStock": 8,
+  "kind": "price",
+  "old": 168,
+  "price": 149,
+  "shop": "frostmagic",
+  "status": "in_stock",
+  "url": "https://frostmagic.pl/pl/products/final-fantasy-revival-trance-commander-deck"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "cheapest": true,
+  "deck": "Murders at Karlov Manor Blame Game",
+  "group": "cardtrader-270490",
+  "id": "frostmagic-murders-at-karlov-manor-commander-deck-blame-game",
+  "inStock": 1,
+  "kind": "price",
+  "old": 399.99,
+  "price": 359,
+  "shop": "frostmagic",
+  "status": "in_stock",
+  "url": "https://frostmagic.pl/pl/products/murders-at-karlov-manor-commander-deck-blame-game"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 209,
+   "shop": "frostmagic"
+  },
+  "cheapest": false,
+  "deck": "Final Fantasy Counter Blitz",
+  "group": "cardstore-29974",
+  "id": "cardtrader-322098",
+  "inStock": 6,
+  "kind": "notcheapest",
+  "price": 224.53,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322098"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 149,
+   "shop": "frostmagic"
+  },
+  "cheapest": false,
+  "deck": "Marvel Super Heroes – Wakanda Forever",
+  "group": "cardstore-31273",
+  "id": "cardtrader-370630",
+  "inStock": 8,
+  "kind": "notcheapest",
+  "price": 157.2,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370630"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 110,
+   "shop": "frostmagic"
+  },
+  "cheapest": false,
+  "deck": "Aetherdrift Living Energy",
+  "group": "cardtrader-314238",
+  "id": "cardtrader-314238",
+  "inStock": 4,
+  "kind": "notcheapest",
+  "price": 126.04,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/314238"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 190,
+   "shop": "frostmagic"
+  },
+  "cheapest": false,
+  "deck": "Aetherdrift – Eternal Might",
+  "group": "cardtrader-314239",
+  "id": "cardtrader-314239",
+  "inStock": 3,
+  "kind": "notcheapest",
+  "price": 200.12,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/314239"
+ },
+ {
+  "at": "2026-12-08T23:17:38Z",
+  "best": {
+   "price": 159,
+   "shop": "frostmagic"
+  },
+  "cheapest": false,
+  "deck": "Secrets of Strixhaven Quandrix Unlimited",
+  "group": "cardtrader-370599",
+  "id": "cardtrader-370599",
+  "inStock": 4,
+  "kind": "notcheapest",
+  "price": 179.26,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370599"
  }
 ]
