@@ -2469,8 +2469,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279478.webp",
-  "change": "price 575.54 → 602.08 zł",
-  "changedAt": "2026-12-07T20:18:02Z",
+  "change": "price 602.08 → 575.54 zł",
+  "changedAt": "2026-12-08T09:18:11Z",
   "cheapest": true,
   "deck": "outlaws-of-thunder-junction-quick-draw",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2481,9 +2481,9 @@
   "lowLogged": 576.77,
   "name": "Commander: Outlaws of Thunder Junction | \"Quick Draw\" Commander Deck",
   "pid": 279478,
-  "price": 602.08,
+  "price": 575.54,
   "recent": [
-   602.08
+   575.54
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3428,8 +3428,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389398.webp",
-  "change": "price 291.41 → 322.49 zł",
-  "changedAt": "2026-12-07T20:18:02Z",
+  "change": "price 322.49 → 291.41 zł",
+  "changedAt": "2026-12-08T09:18:11Z",
   "cheapest": true,
   "deck": "foundations-starter-calling-all-angels",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3440,9 +3440,9 @@
   "lowLogged": 172.21,
   "name": "Foundations: \"Calling All Angels\" Commander Deck",
   "pid": 389398,
-  "price": 322.49,
+  "price": 291.41,
   "recent": [
-   322.49
+   291.41
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3451,8 +3451,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389399.webp",
-  "change": "price 148.81 → 147.88 zł",
-  "changedAt": "2026-12-07T20:18:02Z",
+  "change": "price 147.88 → 148.81 zł",
+  "changedAt": "2026-12-08T09:18:11Z",
   "cheapest": true,
   "deck": "foundations-starter-keen-engineering",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3463,9 +3463,9 @@
   "lowLogged": 111.01,
   "name": "Foundations: \"Keen Engineering\" Commander Deck",
   "pid": 389399,
-  "price": 147.88,
+  "price": 148.81,
   "recent": [
-   147.88
+   148.81
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3497,8 +3497,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389401.webp",
-  "change": "price 311.70 → 309.17 zł",
-  "changedAt": "2026-12-07T20:18:02Z",
+  "change": "price 309.17 → 311.70 zł",
+  "changedAt": "2026-12-08T09:18:11Z",
   "cheapest": true,
   "deck": "foundations-starter-reign-of-dragons",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3509,9 +3509,9 @@
   "lowLogged": 190.73,
   "name": "Foundations: \"Reign of Dragons\" Commander Deck",
   "pid": 389401,
-  "price": 309.17,
+  "price": 311.7,
   "recent": [
-   309.17
+   311.7
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3520,8 +3520,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389402.webp",
-  "change": "price 508.28 → 504.50 zł",
-  "changedAt": "2026-12-07T20:18:02Z",
+  "change": "price 504.50 → 508.28 zł",
+  "changedAt": "2026-12-08T09:18:11Z",
   "cheapest": true,
   "deck": "foundations-starter-tramplesaurus-rex",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3532,9 +3532,9 @@
   "lowLogged": 190.68,
   "name": "Foundations: \"Tramplesaurus Rex\" Commander Deck",
   "pid": 389402,
-  "price": 504.5,
+  "price": 508.28,
   "recent": [
-   504.5
+   508.28
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3565,8 +3565,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400888.webp",
-  "change": "price 175.45 → 170.97 zł",
-  "changedAt": "2026-12-07T20:18:02Z",
+  "change": "price 170.97 → 175.45 zł",
+  "changedAt": "2026-12-08T09:18:11Z",
   "cheapest": true,
   "deck": "star-trek-federation-fleet",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3577,9 +3577,9 @@
   "lowLogged": 158.68,
   "name": "Star Trek | \"Federation Fleet\" Commander Deck",
   "pid": 400888,
-  "price": 170.97,
+  "price": 175.45,
   "recent": [
-   170.97
+   175.45
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3588,8 +3588,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400889.webp",
-  "change": "price 229.26 → 222.55 zł",
-  "changedAt": "2026-12-07T20:18:02Z",
+  "change": "price 222.55 → 229.26 zł",
+  "changedAt": "2026-12-08T09:18:11Z",
   "cheapest": true,
   "deck": "star-trek-landing-party",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3600,9 +3600,9 @@
   "lowLogged": 222.55,
   "name": "Star Trek | \"Landing Party\" Commander Deck",
   "pid": 400889,
-  "price": 222.55,
+  "price": 229.26,
   "recent": [
-   222.55
+   229.26
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3611,8 +3611,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400890.webp",
-  "change": "price 139.89 → 134.92 zł",
-  "changedAt": "2026-12-07T20:18:02Z",
+  "change": "price 134.92 → 139.89 zł",
+  "changedAt": "2026-12-08T09:18:11Z",
   "cheapest": true,
   "deck": "star-trek-klingon-fury",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3623,9 +3623,9 @@
   "lowLogged": 135.81,
   "name": "Star Trek | \"Klingon Fury\" Commander Deck",
   "pid": 400890,
-  "price": 134.92,
+  "price": 139.89,
   "recent": [
-   134.92
+   139.89
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3634,8 +3634,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400891.webp",
-  "change": "price 313.38 → 311.34 zł",
-  "changedAt": "2026-12-07T20:18:02Z",
+  "change": "price 311.34 → 313.38 zł",
+  "changedAt": "2026-12-08T09:18:11Z",
   "cheapest": true,
   "deck": "star-trek-we-are-the-borg",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3646,9 +3646,9 @@
   "lowLogged": 314.19,
   "name": "Star Trek | \"We Are the Borg\" Commander Deck",
   "pid": 400891,
-  "price": 311.34,
+  "price": 313.38,
   "recent": [
-   311.34
+   313.38
   ],
   "shop": "cardtrader",
   "status": "in_stock",
