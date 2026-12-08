@@ -4010,8 +4010,8 @@
  },
  {
   "baseline": true,
-  "change": "sold out",
-  "changedAt": "2026-12-02T08:17:26Z",
+  "change": "back in stock, price 279.90 → 199.90 zł",
+  "changedAt": "2026-12-08T18:17:49Z",
   "deck": "marvel-super-heroes-avengers-assemble",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardstore-31272",
@@ -4019,9 +4019,9 @@
   "id": "dragoneye-12544",
   "name": "Magic the Gathering: Marvel Super Heroes - Commander Deck - Avengers Assemble",
   "pid": 12544,
-  "price": 279.9,
+  "price": 199.9,
   "shop": "dragoneye",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-avengers-assemble-p-12544.html"
  },
  {
@@ -4042,8 +4042,8 @@
  },
  {
   "baseline": true,
-  "change": "sold out",
-  "changedAt": "2026-12-02T08:17:26Z",
+  "change": "back in stock, price 279.90 → 199.90 zł",
+  "changedAt": "2026-12-08T18:17:49Z",
   "deck": "marvel-super-heroes-fantastic-four",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardstore-31274",
@@ -4051,15 +4051,15 @@
   "id": "dragoneye-12546",
   "name": "Magic the Gathering: Marvel Super Heroes - Commander Deck - The Fantastic Four",
   "pid": 12546,
-  "price": 279.9,
+  "price": 199.9,
   "shop": "dragoneye",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-the-fantastic-four-p-12546.html"
  },
  {
   "baseline": true,
-  "change": "sold out",
-  "changedAt": "2026-12-02T08:17:26Z",
+  "change": "back in stock, price 279.90 → 199.90 zł",
+  "changedAt": "2026-12-08T18:17:49Z",
   "deck": "marvel-super-heroes-wakanda-forever",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardstore-31273",
@@ -4067,9 +4067,9 @@
   "id": "dragoneye-12547",
   "name": "Magic the Gathering: Marvel Super Heroes - Commander Deck - Wakanda Forever",
   "pid": 12547,
-  "price": 279.9,
+  "price": 199.9,
   "shop": "dragoneye",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-wakanda-forever-p-12547.html"
  },
  {

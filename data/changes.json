@@ -6548,5 +6548,110 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/400889"
+ },
+ {
+  "at": "2026-12-08T18:17:49Z",
+  "best": {
+   "price": 200.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Avengers Assemble",
+  "group": "cardstore-31272",
+  "id": "dragoneye-12544",
+  "inStock": 8,
+  "kind": "restock",
+  "price": 199.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-avengers-assemble-p-12544.html"
+ },
+ {
+  "at": "2026-12-08T18:17:49Z",
+  "best": {
+   "price": 200.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Avengers Assemble",
+  "group": "cardstore-31272",
+  "id": "dragoneye-12544",
+  "inStock": 8,
+  "kind": "price",
+  "old": 279.9,
+  "price": 199.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-avengers-assemble-p-12544.html"
+ },
+ {
+  "at": "2026-12-08T18:17:49Z",
+  "best": {
+   "price": 160.0,
+   "shop": "panmysza"
+  },
+  "cheapest": false,
+  "deck": "Marvel Super Heroes – Fantastic Four",
+  "group": "cardstore-31274",
+  "id": "dragoneye-12546",
+  "inStock": 8,
+  "kind": "restock",
+  "price": 199.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-the-fantastic-four-p-12546.html"
+ },
+ {
+  "at": "2026-12-08T18:17:49Z",
+  "best": {
+   "price": 160.0,
+   "shop": "panmysza"
+  },
+  "cheapest": false,
+  "deck": "Marvel Super Heroes – Fantastic Four",
+  "group": "cardstore-31274",
+  "id": "dragoneye-12546",
+  "inStock": 8,
+  "kind": "price",
+  "old": 279.9,
+  "price": 199.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-the-fantastic-four-p-12546.html"
+ },
+ {
+  "at": "2026-12-08T18:17:49Z",
+  "best": {
+   "price": 180.0,
+   "shop": "panmysza"
+  },
+  "cheapest": false,
+  "deck": "Marvel Super Heroes – Wakanda Forever",
+  "group": "cardstore-31273",
+  "id": "dragoneye-12547",
+  "inStock": 8,
+  "kind": "restock",
+  "price": 199.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-wakanda-forever-p-12547.html"
+ },
+ {
+  "at": "2026-12-08T18:17:49Z",
+  "best": {
+   "price": 180.0,
+   "shop": "panmysza"
+  },
+  "cheapest": false,
+  "deck": "Marvel Super Heroes – Wakanda Forever",
+  "group": "cardstore-31273",
+  "id": "dragoneye-12547",
+  "inStock": 8,
+  "kind": "price",
+  "old": 279.9,
+  "price": 199.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-wakanda-forever-p-12547.html"
  }
 ]
