@@ -1,21 +1,5 @@
 [
  {
-  "at": "2026-11-08T13:17:44Z",
-  "best": {
-   "price": 259.0,
-   "shop": "cardstore"
-  },
-  "deck": "Star Trek – Landing Party",
-  "group": "cardstore-31903",
-  "id": "time4magic-997",
-  "inStock": 3,
-  "kind": "soldout",
-  "price": 279.0,
-  "shop": "time4magic",
-  "status": "out_of_stock",
-  "url": "https://time4magic.pl/mtg-star-trek-landing-party-commander-deck"
- },
- {
   "at": "2026-11-08T14:17:46Z",
   "deck": "Modern Horizons 3 |\"Tricky Terrain",
   "group": "cardtrader-279377",
