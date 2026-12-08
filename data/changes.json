@@ -1,18 +1,5 @@
 [
  {
-  "at": "2026-11-08T19:05:27Z",
-  "cheapest": true,
-  "deck": "Modern Horizons 3 |\"Tricky Terrain",
-  "group": "cardtrader-279377",
-  "id": "cardtrader-279377",
-  "inStock": 0,
-  "kind": "cheapest",
-  "price": 749.05,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/279377"
- },
- {
   "at": "2026-11-08T20:18:02Z",
   "best": {
    "price": 1199.99,
@@ -6653,5 +6640,55 @@
   "shop": "dragoneye",
   "status": "in_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-wakanda-forever-p-12547.html"
+ },
+ {
+  "at": "2026-12-08T19:17:43Z",
+  "cheapest": true,
+  "deck": "Duskmourn House of Horror Miracle Worker",
+  "group": "cardtrader-299807",
+  "id": "cardtrader-299807",
+  "inStock": 0,
+  "kind": "price",
+  "old": 417.92,
+  "price": 402.06,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/299807"
+ },
+ {
+  "at": "2026-12-08T19:17:43Z",
+  "best": {
+   "price": 560.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Avengers Assemble",
+  "group": "cardstore-31276",
+  "id": "cardtrader-370635",
+  "inStock": 3,
+  "kind": "price",
+  "old": 266.43,
+  "price": 260.26,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370635"
+ },
+ {
+  "at": "2026-12-08T19:17:43Z",
+  "best": {
+   "price": 560.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Fantastic Four",
+  "group": "cardstore-31278",
+  "id": "cardtrader-370637",
+  "inStock": 3,
+  "kind": "price",
+  "old": 248.44,
+  "price": 242.5,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370637"
  }
 ]
