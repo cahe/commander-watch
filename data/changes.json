@@ -6860,5 +6860,21 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/314238"
+ },
+ {
+  "at": "2026-12-09T19:17:49Z",
+  "best": {
+   "price": 168.0,
+   "shop": "panmysza"
+  },
+  "deck": "Final Fantasy Revival Trance",
+  "group": "cardstore-29972",
+  "id": "frostmagic-final-fantasy-revival-trance-commander-deck",
+  "inStock": 7,
+  "kind": "soldout",
+  "price": 149,
+  "shop": "frostmagic",
+  "status": "out_of_stock",
+  "url": "https://frostmagic.pl/pl/products/final-fantasy-revival-trance-commander-deck"
  }
 ]
