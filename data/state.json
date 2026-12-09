@@ -14,7 +14,7 @@
    "maxId": 13580
   },
   "frostmagic": {
-   "failStreak": 0,
+   "failStreak": 1,
    "maxId": 0
   },
   "magiccafe": {
@@ -22,15 +22,15 @@
    "maxId": 29308
   },
   "mrpuggy": {
-   "failStreak": 0,
+   "failStreak": 1,
    "maxId": 15662
   },
   "panmysza": {
-   "failStreak": 0,
+   "failStreak": 1,
    "maxId": 13129
   },
   "time4magic": {
-   "failStreak": 0,
+   "failStreak": 1,
    "maxId": 1057
   },
   "wargamer": {
@@ -38,12 +38,12 @@
    "maxId": 18320
   },
   "wilczek": {
-   "failStreak": 359,
+   "failStreak": 360,
    "maxId": 15690,
    "pausedUntil": "2026-12-10T09:17:44Z"
   },
   "xjoy": {
-   "failStreak": 0,
+   "failStreak": 1,
    "maxId": 27109
   }
  }
