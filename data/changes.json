@@ -1,95 +1,5 @@
 [
  {
-  "at": "2026-11-09T19:17:53Z",
-  "cheapest": true,
-  "deck": "Star Trek",
-  "group": "frostmagic-magic-the-gathering-star-trek-commander-display-collector-s-edition",
-  "id": "mrpuggy-14255",
-  "inStock": 1,
-  "kind": "restock",
-  "price": 2499.99,
-  "shop": "mrpuggy",
-  "status": "in_stock",
-  "url": "https://mrpuggy.pl/pl/p/Magic-The-Gathering-Star-Trek-Commander-Decks-Set-Collectors-Editions/14255"
- },
- {
-  "at": "2026-11-09T19:17:53Z",
-  "cheapest": true,
-  "deck": "Star Trek",
-  "group": "frostmagic-magic-the-gathering-star-trek-commander-display-collector-s-edition",
-  "id": "mrpuggy-14255",
-  "inStock": 1,
-  "kind": "price",
-  "old": 1.0,
-  "price": 2499.99,
-  "shop": "mrpuggy",
-  "status": "in_stock",
-  "url": "https://mrpuggy.pl/pl/p/Magic-The-Gathering-Star-Trek-Commander-Decks-Set-Collectors-Editions/14255"
- },
- {
-  "at": "2026-11-09T19:17:53Z",
-  "best": {
-   "price": 600.0,
-   "shop": "panmysza"
-  },
-  "cheapest": true,
-  "deck": "Star Trek Federation Fleet",
-  "group": "cardtrader-400892",
-  "id": "cardtrader-400892",
-  "inStock": 2,
-  "kind": "cheapest",
-  "price": 593.65,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400892"
- },
- {
-  "at": "2026-11-09T19:17:53Z",
-  "best": {
-   "price": 600.0,
-   "shop": "panmysza"
-  },
-  "cheapest": true,
-  "deck": "Star Trek Landing Party",
-  "group": "cardtrader-400893",
-  "id": "cardtrader-400893",
-  "inStock": 2,
-  "kind": "cheapest",
-  "price": 593.56,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400893"
- },
- {
-  "at": "2026-11-09T19:17:53Z",
-  "best": {
-   "price": 600.0,
-   "shop": "panmysza"
-  },
-  "cheapest": true,
-  "deck": "Star Trek Klingon Fury",
-  "group": "cardtrader-400894",
-  "id": "cardtrader-400894",
-  "inStock": 2,
-  "kind": "cheapest",
-  "price": 593.78,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400894"
- },
- {
-  "at": "2026-11-09T19:17:53Z",
-  "deck": "Modern Horizons 3 |\"Tricky Terrain",
-  "group": "cardtrader-279377",
-  "id": "cardtrader-279377",
-  "inStock": 0,
-  "kind": "notcheapest",
-  "price": 748.17,
-  "shop": "cardtrader",
-  "status": "out_of_stock",
-  "url": "https://www.cardtrader.com/en/cards/279377"
- },
- {
   "at": "2026-11-10T02:17:47Z",
   "best": {
    "price": 349.99,
@@ -6876,5 +6786,161 @@
   "shop": "frostmagic",
   "status": "out_of_stock",
   "url": "https://frostmagic.pl/pl/products/final-fantasy-revival-trance-commander-deck"
+ },
+ {
+  "at": "2026-12-09T20:17:44Z",
+  "best": {
+   "price": 139.0,
+   "shop": "wargamer"
+  },
+  "cheapest": true,
+  "deck": "Aetherdrift Living Energy",
+  "group": "cardtrader-314238",
+  "id": "dragoneye-9549",
+  "inStock": 4,
+  "kind": "restock",
+  "price": 129.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-aetherdrift-commander-deck-living-energy-p-9549.html"
+ },
+ {
+  "at": "2026-12-09T20:17:44Z",
+  "best": {
+   "price": 139.0,
+   "shop": "wargamer"
+  },
+  "cheapest": true,
+  "deck": "Aetherdrift Living Energy",
+  "group": "cardtrader-314238",
+  "id": "dragoneye-9549",
+  "inStock": 4,
+  "kind": "price",
+  "old": 149.9,
+  "price": 129.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-aetherdrift-commander-deck-living-energy-p-9549.html"
+ },
+ {
+  "at": "2026-12-09T20:17:44Z",
+  "best": {
+   "price": 165.0,
+   "shop": "panmysza"
+  },
+  "cheapest": false,
+  "deck": "Teenage Mutant Ninja Turtles – Turtle Power!",
+  "group": "cardstore-30911",
+  "id": "dragoneye-12044",
+  "inStock": 7,
+  "kind": "restock",
+  "price": 179.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-teenage-mutant-ninja-turtles-commander-deck-turtle-power-p-12044.html"
+ },
+ {
+  "at": "2026-12-09T20:17:44Z",
+  "best": {
+   "price": 165.0,
+   "shop": "panmysza"
+  },
+  "cheapest": false,
+  "deck": "Teenage Mutant Ninja Turtles – Turtle Power!",
+  "group": "cardstore-30911",
+  "id": "dragoneye-12044",
+  "inStock": 7,
+  "kind": "price",
+  "old": 239.9,
+  "price": 179.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-teenage-mutant-ninja-turtles-commander-deck-turtle-power-p-12044.html"
+ },
+ {
+  "at": "2026-12-09T20:17:44Z",
+  "best": {
+   "price": 260.0,
+   "shop": "cardstore"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Doom Prevails",
+  "group": "cardstore-31275",
+  "id": "dragoneye-12545",
+  "inStock": 7,
+  "kind": "restock",
+  "price": 239.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-doom-prevails-p-12545.html"
+ },
+ {
+  "at": "2026-12-09T20:17:44Z",
+  "best": {
+   "price": 260.0,
+   "shop": "cardstore"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Doom Prevails",
+  "group": "cardstore-31275",
+  "id": "dragoneye-12545",
+  "inStock": 7,
+  "kind": "price",
+  "old": 279.9,
+  "price": 239.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-doom-prevails-p-12545.html"
+ },
+ {
+  "at": "2026-12-09T20:17:44Z",
+  "best": {
+   "price": 209.99,
+   "shop": "wilczek"
+  },
+  "cheapest": true,
+  "deck": "Secrets of Strixhaven Lorehold Spirit",
+  "group": "cardtrader-370598",
+  "id": "dragoneye-12368",
+  "inStock": 3,
+  "kind": "restock",
+  "price": 124.9,
+  "shop": "dragoneye",
+  "status": "in_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-secrets-of-strixhaven-lorehold-spirit-p-12368.html"
+ },
+ {
+  "at": "2026-12-09T20:17:44Z",
+  "best": {
+   "price": 239.9,
+   "shop": "dragoneye"
+  },
+  "cheapest": false,
+  "deck": "Marvel Super Heroes – Doom Prevails",
+  "group": "cardstore-31275",
+  "id": "cardtrader-370633",
+  "inStock": 7,
+  "kind": "notcheapest",
+  "price": 245.89,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370633"
+ },
+ {
+  "at": "2026-12-09T20:17:44Z",
+  "best": {
+   "price": 124.9,
+   "shop": "dragoneye"
+  },
+  "cheapest": false,
+  "deck": "Secrets of Strixhaven Lorehold Spirit",
+  "group": "cardtrader-370598",
+  "id": "cardtrader-370598",
+  "inStock": 3,
+  "kind": "notcheapest",
+  "price": 166.75,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370598"
  }
 ]
