@@ -9297,8 +9297,8 @@
  },
  {
   "baseline": true,
-  "change": "back in stock",
-  "changedAt": "2026-10-08T05:17:29Z",
+  "change": "sold out",
+  "changedAt": "2026-12-09T01:17:40Z",
   "deck": "lorwyn-eclipsed-dance-of-the-elements",
   "firstSeen": "2026-09-30T16:17:16Z",
   "group": "cardtrader-352407",
@@ -9308,7 +9308,7 @@
   "pid": 16370,
   "price": 199.0,
   "shop": "wargamer",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://sklep.wargamer.pl/pl/lorwyn-eclipsed/16370-mtg-le-cd-dote.html"
  },
  {

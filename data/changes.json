@@ -6953,5 +6953,21 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/370599"
+ },
+ {
+  "at": "2026-12-09T01:17:40Z",
+  "best": {
+   "price": 219.99,
+   "shop": "magiccafe"
+  },
+  "deck": "Lorwyn Eclipsed – Dance of the Elements",
+  "group": "cardtrader-352407",
+  "id": "wargamer-16370",
+  "inStock": 2,
+  "kind": "soldout",
+  "price": 199.0,
+  "shop": "wargamer",
+  "status": "out_of_stock",
+  "url": "https://sklep.wargamer.pl/pl/lorwyn-eclipsed/16370-mtg-le-cd-dote.html"
  }
 ]
