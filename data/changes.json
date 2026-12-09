@@ -7134,5 +7134,38 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/352407"
+ },
+ {
+  "at": "2026-12-09T11:17:45Z",
+  "best": {
+   "price": 139.0,
+   "shop": "wargamer"
+  },
+  "deck": "Aetherdrift Living Energy",
+  "group": "cardtrader-314238",
+  "id": "frostmagic-aetherdrift-commander-deck-living-energy",
+  "inStock": 3,
+  "kind": "soldout",
+  "price": 110,
+  "shop": "frostmagic",
+  "status": "out_of_stock",
+  "url": "https://frostmagic.pl/pl/products/aetherdrift-commander-deck-living-energy"
+ },
+ {
+  "at": "2026-12-09T11:17:45Z",
+  "best": {
+   "price": 139.0,
+   "shop": "wargamer"
+  },
+  "cheapest": true,
+  "deck": "Aetherdrift Living Energy",
+  "group": "cardtrader-314238",
+  "id": "cardtrader-314238",
+  "inStock": 3,
+  "kind": "cheapest",
+  "price": 126.04,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/314238"
  }
 ]
