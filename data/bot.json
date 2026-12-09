@@ -41,7 +41,7 @@
    "shopUrl": null
   },
   "aetherdrift-eternal-might": {
-   "ctPrice": 200.12,
+   "ctPrice": 200.07,
    "ctUrl": "https://www.cardtrader.com/en/cards/314239",
    "name": "Aetherdrift – Eternal Might",
    "shopName": "Frost Magic",
@@ -309,7 +309,7 @@
    "ctUrl": "https://www.cardtrader.com/en/cards/322694",
    "name": "Edge of Eternities “World Shaper”",
    "shopName": "Magic Cafe",
-   "shopPrice": 279.99,
+   "shopPrice": 319.99,
    "shopUrl": "https://magiccafe.eu/product/magic-the-gathering-edge-of-eternities-world-shaper-commander-deck/"
   },
   "evergreen-starter-commadner-chaos-incarnate": {
@@ -433,7 +433,7 @@
    "shopUrl": null
   },
   "final-fantasy-limit-break": {
-   "ctPrice": 267.67,
+   "ctPrice": 266.11,
    "ctUrl": "https://www.cardtrader.com/en/cards/322095",
    "name": "Final Fantasy Limit Break",
    "shopName": "Frost Magic",
@@ -465,7 +465,7 @@
    "shopUrl": null
   },
   "final-fantasy-scions-spellcraft": {
-   "ctPrice": 267.67,
+   "ctPrice": 266.11,
    "ctUrl": "https://www.cardtrader.com/en/cards/322100",
    "name": "Final Fantasy Scions & Spellcraft",
    "shopName": "Pan Mysza",
@@ -489,7 +489,7 @@
    "shopUrl": "https://www.xjoy.pl/final-fantasy/23122-mtg-final-fantasy-commander-deck-display-4-decks.html"
   },
   "foundations-starter-calling-all-angels": {
-   "ctPrice": 323.94,
+   "ctPrice": 289.06,
    "ctUrl": "https://www.cardtrader.com/en/cards/389398",
    "name": "Foundations Starter – Calling All Angels",
    "shopName": "Magic Cafe",
@@ -505,7 +505,7 @@
    "shopUrl": null
   },
   "foundations-starter-reign-of-dragons": {
-   "ctPrice": 309.08,
+   "ctPrice": 289.73,
    "ctUrl": "https://www.cardtrader.com/en/cards/389401",
    "name": "Foundations Starter – Reign of Dragons",
    "shopName": null,
@@ -513,7 +513,7 @@
    "shopUrl": null
   },
   "foundations-starter-tramplesaurus-rex": {
-   "ctPrice": 397.84,
+   "ctPrice": 363.44,
    "ctUrl": "https://www.cardtrader.com/en/cards/389402",
    "name": "Foundations Starter – Tramplesaurus Rex",
    "shopName": null,
@@ -521,7 +521,7 @@
    "shopUrl": null
   },
   "foundations-starter-wretched-ranks": {
-   "ctPrice": 230.79,
+   "ctPrice": 229.45,
    "ctUrl": "https://www.cardtrader.com/en/cards/389400",
    "name": "Foundations Starter – Wretched Ranks",
    "shopName": null,
@@ -617,7 +617,7 @@
    "shopUrl": null
   },
   "kaldheim-elven-empire": {
-   "ctPrice": 892.57,
+   "ctPrice": 889.64,
    "ctUrl": "https://www.cardtrader.com/en/cards/151469",
    "name": "Kaldheim Elven Empire",
    "shopName": null,
@@ -724,9 +724,9 @@
    "ctPrice": 224.53,
    "ctUrl": "https://www.cardtrader.com/en/cards/352407",
    "name": "Lorwyn Eclipsed – Dance of the Elements",
-   "shopName": "Magic Cafe",
-   "shopPrice": 219.99,
-   "shopUrl": "https://magiccafe.eu/product/lorwyn-eclipsed-commander-deck-dance-of-the-elements/"
+   "shopName": "Wilczek",
+   "shopPrice": 239.99,
+   "shopUrl": "https://wilczek.poznan.pl/magic-the-gathering-lorwyn-eclipsed-commander-deck-dance-of-the-elements.html"
   },
   "lorwyn-eclipsed-set": {
    "ctPrice": null,
@@ -873,7 +873,7 @@
    "shopUrl": null
   },
   "masters-enduring-enchantments": {
-   "ctPrice": 446.62,
+   "ctPrice": 491.0,
    "ctUrl": "https://www.cardtrader.com/en/cards/238391",
    "name": "Masters – Enduring Enchantments",
    "shopName": "Magic Cafe",
@@ -1105,7 +1105,7 @@
    "shopUrl": null
   },
   "reality-fracture-multiverse-reforged": {
-   "ctPrice": 202.52,
+   "ctPrice": 198.12,
    "ctUrl": "https://www.cardtrader.com/en/cards/389403",
    "name": "Reality Fracture – Multiverse Reforged",
    "shopName": "Mr. Puggy",
@@ -1156,9 +1156,9 @@
    "ctPrice": 264.25,
    "ctUrl": "https://www.cardtrader.com/en/cards/370597",
    "name": "Secrets of Strixhaven Witherbloom Pestilence",
-   "shopName": null,
-   "shopPrice": null,
-   "shopUrl": null
+   "shopName": "Magic Cafe",
+   "shopPrice": 319.99,
+   "shopUrl": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-deck-witherbloom-pestilence/"
   },
   "star-trek-collector-set": {
    "ctPrice": null,
@@ -1169,7 +1169,7 @@
    "shopUrl": "https://mrpuggy.pl/pl/p/Magic-The-Gathering-Star-Trek-Commander-Decks-Set-Collectors-Editions/14255"
   },
   "star-trek-federation-fleet": {
-   "ctPrice": 170.92,
+   "ctPrice": 166.52,
    "ctUrl": "https://www.cardtrader.com/en/cards/400888",
    "name": "Star Trek Federation Fleet",
    "shopName": "Frost Magic",
@@ -1201,7 +1201,7 @@
    "shopUrl": "https://panmysza.pl/pl/p/MtG-Star-Trek-Klingon-Fury-Collectors-Edition-Commander-Deck/13003"
   },
   "star-trek-landing-party": {
-   "ctPrice": 228.74,
+   "ctPrice": 228.7,
    "ctUrl": "https://www.cardtrader.com/en/cards/400889",
    "name": "Star Trek Landing Party",
    "shopName": "Wilczek",
@@ -1225,7 +1225,7 @@
    "shopUrl": "https://mrpuggy.pl/pl/p/Magic-The-Gathering-Star-Trek-Commander-Decks-Set/14254"
   },
   "star-trek-we-are-the-borg": {
-   "ctPrice": 311.25,
+   "ctPrice": 313.25,
    "ctUrl": "https://www.cardtrader.com/en/cards/400891",
    "name": "Star Trek We Are the Borg",
    "shopName": "Frost Magic",

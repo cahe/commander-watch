@@ -582,8 +582,8 @@
  {
   "baseline": true,
   "box": "data/boxes/151469.webp",
-  "change": "price 891.63 → 892.57 zł",
-  "changedAt": "2026-12-08T19:17:43Z",
+  "change": "price 892.57 → 889.64 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "cheapest": true,
   "deck": "kaldheim-elven-empire",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -594,9 +594,9 @@
   "lowLogged": 664.17,
   "name": "Commander: Kaldheim: \"Elven Empire\" Deck",
   "pid": 151469,
-  "price": 892.57,
+  "price": 889.64,
   "recent": [
-   892.57
+   889.64
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1646,8 +1646,8 @@
  {
   "baseline": true,
   "box": "data/boxes/238391.webp",
-  "change": "price 446.75 → 446.62 zł",
-  "changedAt": "2026-12-08T14:17:58Z",
+  "change": "price 446.62 → 491.00 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "cheapest": true,
   "deck": "masters-enduring-enchantments",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1658,9 +1658,9 @@
   "lowLogged": 443.09,
   "name": "Commander Masters | \"Enduring Enchantments\" Commander Deck",
   "pid": 238391,
-  "price": 446.62,
+  "price": 491.0,
   "recent": [
-   446.62
+   491.0
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2698,8 +2698,8 @@
  {
   "baseline": true,
   "box": "data/boxes/314239.webp",
-  "change": "price 200.18 → 200.12 zł",
-  "changedAt": "2026-12-08T14:17:58Z",
+  "change": "price 200.12 → 200.07 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "cheapest": false,
   "deck": "aetherdrift-eternal-might",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2709,9 +2709,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/314239/show_commander-aetherdrift-eternal-might-commander-deck-commander-aetherdrift.jpg",
   "name": "Commander: Aetherdrift | \"Eternal Might\" Commander Deck",
   "pid": 314239,
-  "price": 200.12,
+  "price": 200.07,
   "recent": [
-   200.12
+   200.07
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2720,8 +2720,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322095.webp",
-  "change": "price 267.75 → 267.67 zł",
-  "changedAt": "2026-12-08T14:17:58Z",
+  "change": "price 267.67 → 266.11 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "cheapest": false,
   "deck": "final-fantasy-limit-break",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2731,9 +2731,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322095/show_magic-the-gathering-final-fantasy-d20-limit-break-commander-deck-commander-magic-the-gathering-final-fantasy.jpg",
   "name": "FINAL FANTASY: \"Limit Break\" Commander Deck",
   "pid": 322095,
-  "price": 267.67,
+  "price": 266.11,
   "recent": [
-   267.67
+   266.11
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2764,8 +2764,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322100.webp",
-  "change": "price 267.75 → 267.67 zł",
-  "changedAt": "2026-12-08T14:17:58Z",
+  "change": "price 267.67 → 266.11 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "cheapest": false,
   "deck": "final-fantasy-scions-spellcraft",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2775,9 +2775,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322100/show_magic-the-gathering-final-fantasy-d20-scions-spellcraft-commander-deck-commander-magic-the-gathering-final-fantasy.jpg",
   "name": "FINAL FANTASY: \"Scions & Spellcraft\" Commander Deck",
   "pid": 322100,
-  "price": 267.67,
+  "price": 266.11,
   "recent": [
-   267.67
+   266.11
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3039,13 +3039,14 @@
   "box": "data/boxes/322694.webp",
   "change": "price 313.38 → 309.08 zł",
   "changedAt": "2026-12-08T19:17:43Z",
-  "cheapest": false,
+  "cheapest": true,
   "deck": "edge-of-eternities-world-shaper",
   "firstSeen": "2026-10-01T09:47:49Z",
   "group": "cardtrader-322694",
   "groupName": "Edge of Eternities “World Shaper”",
   "id": "cardtrader-322694",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322694/show_edge-of-eternities-world-shaper-commander-deck-commander-edge-of-eternities.jpg",
+  "lowLogged": 309.08,
   "name": "Edge of Eternities: \"World Shaper\" Commander Deck",
   "pid": 322694,
   "price": 309.08,
@@ -3061,13 +3062,14 @@
   "box": "data/boxes/352407.webp",
   "change": "price 224.59 → 224.53 zł",
   "changedAt": "2026-12-08T14:17:58Z",
-  "cheapest": false,
+  "cheapest": true,
   "deck": "lorwyn-eclipsed-dance-of-the-elements",
   "firstSeen": "2026-10-01T09:47:49Z",
   "group": "cardtrader-352407",
   "groupName": "Lorwyn Eclipsed – Dance of the Elements",
   "id": "cardtrader-352407",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/352407/show_lorwyn-eclipsed-dance-of-the-elements-commander-deck-commander-lorwyn-eclipsed.jpg",
+  "lowLogged": 224.53,
   "name": "Lorwyn Eclipsed: \"Dance of the Elements\" Commander Deck",
   "pid": 352407,
   "price": 224.53,
@@ -3423,8 +3425,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389398.webp",
-  "change": "price 291.32 → 323.94 zł",
-  "changedAt": "2026-12-08T19:17:43Z",
+  "change": "price 323.94 → 289.06 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "cheapest": true,
   "deck": "foundations-starter-calling-all-angels",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3435,9 +3437,9 @@
   "lowLogged": 172.21,
   "name": "Foundations: \"Calling All Angels\" Commander Deck",
   "pid": 389398,
-  "price": 323.94,
+  "price": 289.06,
   "recent": [
-   323.94
+   289.06
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3469,8 +3471,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389400.webp",
-  "change": "price 230.85 → 230.79 zł",
-  "changedAt": "2026-12-08T14:17:58Z",
+  "change": "price 230.79 → 229.45 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "cheapest": true,
   "deck": "foundations-starter-wretched-ranks",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3481,9 +3483,9 @@
   "lowLogged": 146.74,
   "name": "Foundations: \"Wretched Ranks\" Commander Deck",
   "pid": 389400,
-  "price": 230.79,
+  "price": 229.45,
   "recent": [
-   230.79
+   229.45
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3492,8 +3494,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389401.webp",
-  "change": "price 311.61 → 309.08 zł",
-  "changedAt": "2026-12-08T19:17:43Z",
+  "change": "price 309.08 → 289.73 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "cheapest": true,
   "deck": "foundations-starter-reign-of-dragons",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3504,9 +3506,9 @@
   "lowLogged": 190.73,
   "name": "Foundations: \"Reign of Dragons\" Commander Deck",
   "pid": 389401,
-  "price": 309.08,
+  "price": 289.73,
   "recent": [
-   309.08
+   289.73
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3515,8 +3517,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389402.webp",
-  "change": "price 508.13 → 397.84 zł",
-  "changedAt": "2026-12-08T19:17:43Z",
+  "change": "price 397.84 → 363.44 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "cheapest": true,
   "deck": "foundations-starter-tramplesaurus-rex",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3527,9 +3529,9 @@
   "lowLogged": 190.68,
   "name": "Foundations: \"Tramplesaurus Rex\" Commander Deck",
   "pid": 389402,
-  "price": 397.84,
+  "price": 363.44,
   "recent": [
-   397.84
+   363.44
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3538,20 +3540,21 @@
  {
   "baseline": true,
   "box": "data/boxes/389403.webp",
-  "change": "price 206.33 → 202.52 zł",
-  "changedAt": "2026-12-08T19:17:43Z",
-  "cheapest": false,
+  "change": "price 202.52 → 198.12 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
+  "cheapest": true,
   "deck": "reality-fracture-multiverse-reforged",
   "firstSeen": "2026-10-01T09:47:49Z",
   "group": "cardstore-31606",
   "groupName": "Reality Fracture – Multiverse Reforged",
   "id": "cardtrader-389403",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/389403/show_reality-fracture-commander-deck-commander-reality-fracture.jpg",
+  "lowLogged": 198.12,
   "name": "Reality Fracture Commander Deck",
   "pid": 389403,
-  "price": 202.52,
+  "price": 198.12,
   "recent": [
-   202.52
+   198.12
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3560,8 +3563,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400888.webp",
-  "change": "price 175.40 → 170.92 zł",
-  "changedAt": "2026-12-08T19:17:43Z",
+  "change": "price 170.92 → 166.52 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "cheapest": true,
   "deck": "star-trek-federation-fleet",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3572,9 +3575,9 @@
   "lowLogged": 158.68,
   "name": "Star Trek | \"Federation Fleet\" Commander Deck",
   "pid": 400888,
-  "price": 170.92,
+  "price": 166.52,
   "recent": [
-   170.92
+   166.52
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3583,8 +3586,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400889.webp",
-  "change": "price 229.19 → 228.74 zł",
-  "changedAt": "2026-12-08T19:17:43Z",
+  "change": "price 228.74 → 228.70 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "cheapest": true,
   "deck": "star-trek-landing-party",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3595,9 +3598,9 @@
   "lowLogged": 222.55,
   "name": "Star Trek | \"Landing Party\" Commander Deck",
   "pid": 400889,
-  "price": 228.74,
+  "price": 228.7,
   "recent": [
-   228.74
+   228.7
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3629,8 +3632,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400891.webp",
-  "change": "price 313.29 → 311.25 zł",
-  "changedAt": "2026-12-08T19:17:43Z",
+  "change": "price 311.25 → 313.25 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "cheapest": true,
   "deck": "star-trek-we-are-the-borg",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3641,9 +3644,9 @@
   "lowLogged": 314.19,
   "name": "Star Trek | \"We Are the Borg\" Commander Deck",
   "pid": 400891,
-  "price": 311.25,
+  "price": 313.25,
   "recent": [
-   311.25
+   313.25
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -6603,8 +6606,8 @@
  },
  {
   "baseline": true,
-  "change": "listed",
-  "changedAt": "2026-10-02T14:29:54Z",
+  "change": "price 179.99 → 219.99 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "deck": "edge-of-eternities-counter-intelligence",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardstore-30218",
@@ -6612,15 +6615,15 @@
   "id": "magiccafe-26671",
   "name": "Magic the Gathering: Edge of Eternities “Counter Intelligence” Commander Deck",
   "pid": 26671,
-  "price": 179.99,
+  "price": 219.99,
   "shop": "magiccafe",
   "status": "in_stock",
   "url": "https://magiccafe.eu/product/magic-the-gathering-edge-of-eternities-counter-intelligence-commander-deck/"
  },
  {
   "baseline": true,
-  "change": "listed",
-  "changedAt": "2026-10-02T14:29:54Z",
+  "change": "price 279.99 → 319.99 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "deck": "edge-of-eternities-world-shaper",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardtrader-322694",
@@ -6628,7 +6631,7 @@
   "id": "magiccafe-26673",
   "name": "Magic the Gathering: Edge of Eternities “World Shaper” Commander Deck",
   "pid": 26673,
-  "price": 279.99,
+  "price": 319.99,
   "shop": "magiccafe",
   "status": "in_stock",
   "url": "https://magiccafe.eu/product/magic-the-gathering-edge-of-eternities-world-shaper-commander-deck/"
@@ -6683,8 +6686,8 @@
  },
  {
   "baseline": true,
-  "change": "sold out",
-  "changedAt": "2026-12-06T23:17:59Z",
+  "change": "price 219.99 → 299.99 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "deck": "lorwyn-eclipsed-blight-curse",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardtrader-352408",
@@ -6692,15 +6695,15 @@
   "id": "magiccafe-27522",
   "name": "Lorwyn Eclipsed Commander Decks “Blight Curse”",
   "pid": 27522,
-  "price": 219.99,
+  "price": 299.99,
   "shop": "magiccafe",
   "status": "out_of_stock",
   "url": "https://magiccafe.eu/product/lorwyn-eclipsed-commander-decks-blight-curse/"
  },
  {
   "baseline": true,
-  "change": "listed",
-  "changedAt": "2026-10-02T14:29:54Z",
+  "change": "price 219.99 → 299.99 zł",
+  "changedAt": "2026-12-09T09:17:44Z",
   "deck": "lorwyn-eclipsed-dance-of-the-elements",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardtrader-352407",
@@ -6708,7 +6711,7 @@
   "id": "magiccafe-27524",
   "name": "Lorwyn Eclipsed Commander Deck “Dance of the Elements”",
   "pid": 27524,
-  "price": 219.99,
+  "price": 299.99,
   "shop": "magiccafe",
   "status": "in_stock",
   "url": "https://magiccafe.eu/product/lorwyn-eclipsed-commander-deck-dance-of-the-elements/"
@@ -6763,8 +6766,8 @@
  },
  {
   "baseline": true,
-  "change": "price 229.99 → 249.99 zł",
-  "changedAt": "2026-12-05T13:17:38Z",
+  "change": "back in stock",
+  "changedAt": "2026-12-09T09:17:44Z",
   "deck": "secrets-of-strixhaven-lorehold-spirit",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardtrader-370598",
@@ -6774,13 +6777,13 @@
   "pid": 28223,
   "price": 249.99,
   "shop": "magiccafe",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-deck-lorehold-spirit/"
  },
  {
   "baseline": true,
-  "change": "sold out",
-  "changedAt": "2026-12-07T17:18:01Z",
+  "change": "back in stock",
+  "changedAt": "2026-12-09T09:17:44Z",
   "deck": "secrets-of-strixhaven-silverquill-influence",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardtrader-370595",
@@ -6790,13 +6793,13 @@
   "pid": 28225,
   "price": 292.99,
   "shop": "magiccafe",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-deck-silverquill-influence/"
  },
  {
   "baseline": true,
-  "change": "price 254.50 → 319.99 zł",
-  "changedAt": "2026-11-12T20:17:15Z",
+  "change": "back in stock",
+  "changedAt": "2026-12-09T09:17:44Z",
   "deck": "secrets-of-strixhaven-witherbloom-pestilence",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardtrader-370597",
@@ -6806,7 +6809,7 @@
   "pid": 28227,
   "price": 319.99,
   "shop": "magiccafe",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://magiccafe.eu/product/secrets-of-strixhaven-commander-deck-witherbloom-pestilence/"
  },
  {
