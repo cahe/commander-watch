@@ -12729,6 +12729,8 @@
  },
  {
   "baseline": true,
+  "change": "sold out",
+  "changedAt": "2026-12-10T16:17:36Z",
   "deck": "edge-of-eternities-counter-intelligence",
   "firstSeen": "2026-09-30T16:17:16Z",
   "group": "cardstore-30218",
@@ -12738,7 +12740,7 @@
   "pid": 23520,
   "price": 159.99,
   "shop": "xjoy",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://www.xjoy.pl/mtg-commander/23520-mtg-edge-of-eternities-commander-deck-counter-intelligence.html"
  },
  {

@@ -6894,5 +6894,21 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/299806"
+ },
+ {
+  "at": "2026-12-10T16:17:36Z",
+  "best": {
+   "price": 159.0,
+   "shop": "cardstore"
+  },
+  "deck": "Edge of Eternities – Counter Intelligence",
+  "group": "cardstore-30218",
+  "id": "xjoy-23520",
+  "inStock": 2,
+  "kind": "soldout",
+  "price": 159.99,
+  "shop": "xjoy",
+  "status": "out_of_stock",
+  "url": "https://www.xjoy.pl/mtg-commander/23520-mtg-edge-of-eternities-commander-deck-counter-intelligence.html"
  }
 ]
