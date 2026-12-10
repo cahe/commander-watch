@@ -6909,5 +6909,51 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/370598"
+ },
+ {
+  "at": "2026-12-10T14:17:36Z",
+  "best": {
+   "price": 339,
+   "shop": "frostmagic"
+  },
+  "cheapest": false,
+  "deck": "Star Trek We Are the Borg",
+  "group": "cardstore-31905",
+  "id": "panmysza-13128",
+  "inStock": 3,
+  "kind": "price",
+  "old": 370.0,
+  "price": 340.0,
+  "shop": "panmysza",
+  "status": "in_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Star-Trek-We-Are-the-Borg-Commander-Deck-/13128"
+ },
+ {
+  "at": "2026-12-10T14:17:36Z",
+  "cheapest": true,
+  "deck": "Modern Horizons 3 |\"Eldrazi Incursion",
+  "group": "cardtrader-279375",
+  "id": "cardtrader-279375",
+  "inStock": 0,
+  "kind": "price",
+  "old": 1235.16,
+  "price": 1111.27,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/279375"
+ },
+ {
+  "at": "2026-12-10T14:17:36Z",
+  "cheapest": true,
+  "deck": "Duskmourn House of Horror Endless Punishment",
+  "group": "cardtrader-299806",
+  "id": "cardtrader-299806",
+  "inStock": 0,
+  "kind": "price",
+  "old": 1227.66,
+  "price": 848.41,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/299806"
  }
 ]
