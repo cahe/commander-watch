@@ -8578,6 +8578,8 @@
  },
  {
   "baseline": true,
+  "change": "sold out",
+  "changedAt": "2026-12-11T08:17:44Z",
   "deck": "evergreen-starter-commadner-grave-danger",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardtrader-224263",
@@ -8587,7 +8589,7 @@
   "pid": 381,
   "price": 199.0,
   "shop": "time4magic",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://time4magic.pl/pl/p/Starter-Commander-Deck-Grave-Danger/381"
  },
  {

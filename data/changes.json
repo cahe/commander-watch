@@ -6862,5 +6862,21 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/370598"
+ },
+ {
+  "at": "2026-12-11T08:17:44Z",
+  "best": {
+   "price": 349.99,
+   "shop": "magiccafe"
+  },
+  "deck": "Evergreen – Starter Commadner – Grave Danger",
+  "group": "cardtrader-224263",
+  "id": "time4magic-381",
+  "inStock": 1,
+  "kind": "soldout",
+  "price": 199.0,
+  "shop": "time4magic",
+  "status": "out_of_stock",
+  "url": "https://time4magic.pl/pl/p/Starter-Commander-Deck-Grave-Danger/381"
  }
 ]
