@@ -1,38 +1,5 @@
 [
  {
-  "at": "2026-11-11T00:17:49Z",
-  "best": {
-   "price": 389.99,
-   "shop": "wilczek"
-  },
-  "deck": "Star Trek – Federation Fleet",
-  "group": "cardstore-31902",
-  "id": "cardstore-31902",
-  "inStock": 2,
-  "kind": "soldout",
-  "price": 259.0,
-  "shop": "cardstore",
-  "status": "out_of_stock",
-  "url": "https://cardstore.pl/commander/31902-star-trek-commander-deck-federation-fleet-przedsprzedaz-.html"
- },
- {
-  "at": "2026-11-11T00:17:49Z",
-  "best": {
-   "price": 389.99,
-   "shop": "wilczek"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – Federation Fleet",
-  "group": "cardstore-31902",
-  "id": "cardtrader-400888",
-  "inStock": 2,
-  "kind": "cheapest",
-  "price": 277.55,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400888"
- },
- {
   "at": "2026-11-11T14:17:36Z",
   "best": {
    "price": 329.99,
@@ -6862,5 +6829,38 @@
   "shop": "xjoy",
   "status": "out_of_stock",
   "url": "https://www.xjoy.pl/mtg-commander/23520-mtg-edge-of-eternities-commander-deck-counter-intelligence.html"
+ },
+ {
+  "at": "2026-12-11T01:17:36Z",
+  "best": {
+   "price": 209.99,
+   "shop": "wilczek"
+  },
+  "deck": "Secrets of Strixhaven Lorehold Spirit",
+  "group": "cardtrader-370598",
+  "id": "dragoneye-12368",
+  "inStock": 2,
+  "kind": "soldout",
+  "price": 124.9,
+  "shop": "dragoneye",
+  "status": "out_of_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-secrets-of-strixhaven-lorehold-spirit-p-12368.html"
+ },
+ {
+  "at": "2026-12-11T01:17:36Z",
+  "best": {
+   "price": 209.99,
+   "shop": "wilczek"
+  },
+  "cheapest": true,
+  "deck": "Secrets of Strixhaven Lorehold Spirit",
+  "group": "cardtrader-370598",
+  "id": "cardtrader-370598",
+  "inStock": 2,
+  "kind": "cheapest",
+  "price": 166.75,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370598"
  }
 ]
