@@ -8097,8 +8097,8 @@
  },
  {
   "baseline": false,
-  "change": "listed",
-  "changedAt": "2026-11-27T13:18:05Z",
+  "change": "sold out",
+  "changedAt": "2026-12-12T23:17:43Z",
   "deck": "nauctis-the-sunken-realm-premium-set",
   "firstSeen": "2026-11-27T13:18:05Z",
   "group": "time4magic-1057",
@@ -8108,7 +8108,7 @@
   "pid": 1057,
   "price": 1399.0,
   "shop": "time4magic",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://time4magic.pl/pl/p/Nauctis-The-Sunken-Realm-Commander-Deck-Set-Premium-Edition-4/1057"
  },
  {
