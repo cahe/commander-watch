@@ -1,18 +1,5 @@
 [
  {
-  "at": "2026-11-12T03:17:37Z",
-  "cheapest": true,
-  "deck": "Foundations Starter – Keen Engineering",
-  "group": "cardstore-31681",
-  "id": "time4magic-990",
-  "inStock": 1,
-  "kind": "restock",
-  "price": 129.0,
-  "shop": "time4magic",
-  "status": "in_stock",
-  "url": "https://time4magic.pl/pl/p/Foundations-Commander-Deck-Keen-Engineering/990"
- },
- {
   "at": "2026-11-12T10:17:16Z",
   "best": {
    "price": 349.99,
