@@ -14,7 +14,7 @@
    "maxId": 13580
   },
   "frostmagic": {
-   "failStreak": 1,
+   "failStreak": 0,
    "maxId": 0
   },
   "magiccafe": {
@@ -38,7 +38,7 @@
    "maxId": 18320
   },
   "wilczek": {
-   "failStreak": 429,
+   "failStreak": 430,
    "maxId": 15690,
    "pausedUntil": "2026-12-13T09:17:54Z"
   },
