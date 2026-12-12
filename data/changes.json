@@ -1,21 +1,5 @@
 [
  {
-  "at": "2026-11-12T14:17:19Z",
-  "best": {
-   "price": 184.9,
-   "shop": "dragoneye"
-  },
-  "deck": "Secrets of Strixhaven Prismari Artistry",
-  "group": "cardtrader-370596",
-  "id": "frostmagic-mtg-secrets-of-strixhaven-prismari-artistry-commander-deck",
-  "inStock": 5,
-  "kind": "soldout",
-  "price": 180,
-  "shop": "frostmagic",
-  "status": "out_of_stock",
-  "url": "https://frostmagic.pl/pl/products/mtg-secrets-of-strixhaven-prismari-artistry-commander-deck"
- },
- {
   "at": "2026-11-12T16:17:16Z",
   "best": {
    "price": 560.0,
@@ -6691,5 +6675,21 @@
   "shop": "panmysza",
   "status": "out_of_stock",
   "url": "https://panmysza.pl/pl/p/MtG-Reality-Fracture-Commander-Deck-Multiverse-Reforged/12455"
+ },
+ {
+  "at": "2026-12-12T14:17:45Z",
+  "best": {
+   "price": 168.0,
+   "shop": "panmysza"
+  },
+  "deck": "Final Fantasy Revival Trance",
+  "group": "cardstore-29972",
+  "id": "dragoneye-9944",
+  "inStock": 6,
+  "kind": "soldout",
+  "price": 189.9,
+  "shop": "dragoneye",
+  "status": "out_of_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-final-fantasy-commander-deck-revival-trance-p-9944.html"
  }
 ]

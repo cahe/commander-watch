@@ -582,8 +582,8 @@
  {
   "baseline": true,
   "box": "data/boxes/151469.webp",
-  "change": "price 894.31 → 899.79 zł",
-  "changedAt": "2026-12-11T14:17:44Z",
+  "change": "price 899.79 → 900.19 zł",
+  "changedAt": "2026-12-12T14:17:45Z",
   "cheapest": true,
   "deck": "kaldheim-elven-empire",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -594,9 +594,9 @@
   "lowLogged": 664.17,
   "name": "Commander: Kaldheim: \"Elven Empire\" Deck",
   "pid": 151469,
-  "price": 899.79,
+  "price": 900.19,
   "recent": [
-   899.79
+   900.19
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3083,8 +3083,8 @@
  {
   "baseline": true,
   "box": "data/boxes/352408.webp",
-  "change": "price 208.67 → 213.15 zł",
-  "changedAt": "2026-12-11T19:17:48Z",
+  "change": "price 213.15 → 208.67 zł",
+  "changedAt": "2026-12-12T14:17:45Z",
   "cheapest": true,
   "deck": "lorwyn-eclipsed-blight-curse",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3095,9 +3095,9 @@
   "lowLogged": 172.53,
   "name": "Lorwyn Eclipsed: \"Blight Curse\" Commander Deck",
   "pid": 352408,
-  "price": 213.15,
+  "price": 208.67,
   "recent": [
-   213.15
+   208.67
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3220,8 +3220,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370599.webp",
-  "change": "price 180.90 → 181.03 zł",
-  "changedAt": "2026-12-11T19:17:48Z",
+  "change": "price 181.03 → 180.90 zł",
+  "changedAt": "2026-12-12T14:17:45Z",
   "cheapest": false,
   "deck": "secrets-of-strixhaven-quandrix-unlimited",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3231,9 +3231,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/370599/show_commander-secrets-of-strixhaven-quandrix-unlimited-commander-deck-commander-secrets-of-strixhaven.jpg",
   "name": "Commander: Secrets of Strixhaven | \"Quandrix Unlimited\" Commander Deck",
   "pid": 370599,
-  "price": 181.03,
+  "price": 180.9,
   "recent": [
-   181.03
+   180.9
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3447,8 +3447,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389399.webp",
-  "change": "price 150.13 → 158.59 zł",
-  "changedAt": "2026-12-11T19:17:48Z",
+  "change": "price 158.59 → 150.13 zł",
+  "changedAt": "2026-12-12T14:17:45Z",
   "cheapest": true,
   "deck": "foundations-starter-keen-engineering",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3459,9 +3459,9 @@
   "lowLogged": 111.01,
   "name": "Foundations: \"Keen Engineering\" Commander Deck",
   "pid": 389399,
-  "price": 158.59,
+  "price": 150.13,
   "recent": [
-   158.59
+   150.13
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3493,8 +3493,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389401.webp",
-  "change": "price 268.10 → 265.14 zł",
-  "changedAt": "2026-12-11T19:17:48Z",
+  "change": "price 265.14 → 268.10 zł",
+  "changedAt": "2026-12-12T14:17:45Z",
   "cheapest": true,
   "deck": "foundations-starter-reign-of-dragons",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3505,9 +3505,9 @@
   "lowLogged": 190.73,
   "name": "Foundations: \"Reign of Dragons\" Commander Deck",
   "pid": 389401,
-  "price": 265.14,
+  "price": 268.1,
   "recent": [
-   265.14
+   268.1
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3516,8 +3516,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389402.webp",
-  "change": "price 320.06 → 321.94 zł",
-  "changedAt": "2026-12-11T19:17:48Z",
+  "change": "price 321.94 → 320.06 zł",
+  "changedAt": "2026-12-12T14:17:45Z",
   "cheapest": true,
   "deck": "foundations-starter-tramplesaurus-rex",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3528,9 +3528,9 @@
   "lowLogged": 190.68,
   "name": "Foundations: \"Tramplesaurus Rex\" Commander Deck",
   "pid": 389402,
-  "price": 321.94,
+  "price": 320.06,
   "recent": [
-   321.94
+   320.06
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3539,8 +3539,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389403.webp",
-  "change": "price 195.19 → 195.41 zł",
-  "changedAt": "2026-12-11T19:17:48Z",
+  "change": "price 195.41 → 195.19 zł",
+  "changedAt": "2026-12-12T14:17:45Z",
   "cheapest": true,
   "deck": "reality-fracture-multiverse-reforged",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3551,9 +3551,9 @@
   "lowLogged": 194.0,
   "name": "Reality Fracture Commander Deck",
   "pid": 389403,
-  "price": 195.41,
+  "price": 195.19,
   "recent": [
-   195.41
+   195.19
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -4180,6 +4180,8 @@
  },
  {
   "baseline": true,
+  "change": "sold out",
+  "changedAt": "2026-12-12T14:17:45Z",
   "deck": "final-fantasy-revival-trance",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardstore-29972",
@@ -4189,7 +4191,7 @@
   "pid": 9944,
   "price": 189.9,
   "shop": "dragoneye",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-final-fantasy-commander-deck-revival-trance-p-9944.html"
  },
  {
