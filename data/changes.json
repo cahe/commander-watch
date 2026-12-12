@@ -6404,5 +6404,38 @@
   "shop": "panmysza",
   "status": "out_of_stock",
   "url": "https://panmysza.pl/pl/p/Universes-Beyond-Fallout-Commander-Deck-Mutant-Menace/4387"
+ },
+ {
+  "at": "2026-12-12T22:17:44Z",
+  "best": {
+   "price": 180.0,
+   "shop": "panmysza"
+  },
+  "deck": "Marvel Super Heroes – Wakanda Forever",
+  "group": "cardstore-31273",
+  "id": "frostmagic-mtg-marvel-super-heroes-wakanda-forever-commander-deck",
+  "inStock": 7,
+  "kind": "soldout",
+  "price": 149,
+  "shop": "frostmagic",
+  "status": "out_of_stock",
+  "url": "https://frostmagic.pl/pl/products/mtg-marvel-super-heroes-wakanda-forever-commander-deck"
+ },
+ {
+  "at": "2026-12-12T22:17:44Z",
+  "best": {
+   "price": 180.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Wakanda Forever",
+  "group": "cardstore-31273",
+  "id": "cardtrader-370630",
+  "inStock": 7,
+  "kind": "cheapest",
+  "price": 158.64,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370630"
  }
 ]
