@@ -6219,5 +6219,38 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/279380"
+ },
+ {
+  "at": "2026-12-13T20:17:52Z",
+  "best": {
+   "price": 219.99,
+   "shop": "magiccafe"
+  },
+  "deck": "Edge of Eternities – Counter Intelligence",
+  "group": "cardstore-30218",
+  "id": "cardstore-30218",
+  "inStock": 1,
+  "kind": "soldout",
+  "price": 159.0,
+  "shop": "cardstore",
+  "status": "out_of_stock",
+  "url": "https://cardstore.pl/commander/30218-commander-edge-of-eternitie-counter-intelligence-0019516628640.html"
+ },
+ {
+  "at": "2026-12-13T20:17:52Z",
+  "best": {
+   "price": 219.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "Edge of Eternities – Counter Intelligence",
+  "group": "cardstore-30218",
+  "id": "cardtrader-322693",
+  "inStock": 1,
+  "kind": "cheapest",
+  "price": 195.45,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322693"
  }
 ]
