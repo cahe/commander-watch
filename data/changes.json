@@ -6449,5 +6449,22 @@
   "shop": "time4magic",
   "status": "out_of_stock",
   "url": "https://time4magic.pl/pl/p/Nauctis-The-Sunken-Realm-Commander-Deck-Set-Premium-Edition-4/1057"
+ },
+ {
+  "at": "2026-12-13T09:17:52Z",
+  "best": {
+   "price": 199.99,
+   "shop": "xjoy"
+  },
+  "cheapest": false,
+  "deck": "Modern Horizons 3 – Creative Energy",
+  "group": "cardstore-28942",
+  "id": "cardtrader-279380",
+  "inStock": 3,
+  "kind": "notcheapest",
+  "price": 203.96,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/279380"
  }
 ]
