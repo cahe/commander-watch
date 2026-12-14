@@ -4167,8 +4167,8 @@
  },
  {
   "baseline": true,
-  "change": "back in stock, price 149.90 → 129.90 zł",
-  "changedAt": "2026-12-09T20:17:44Z",
+  "change": "sold out",
+  "changedAt": "2026-12-14T01:17:49Z",
   "deck": "aetherdrift-living-energy",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardtrader-314238",
@@ -4178,7 +4178,7 @@
   "pid": 9549,
   "price": 129.9,
   "shop": "dragoneye",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-aetherdrift-commander-deck-living-energy-p-9549.html"
  },
  {

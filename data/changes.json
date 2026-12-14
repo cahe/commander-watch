@@ -6252,5 +6252,21 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/322693"
+ },
+ {
+  "at": "2026-12-14T01:17:49Z",
+  "best": {
+   "price": 139.0,
+   "shop": "wargamer"
+  },
+  "deck": "Aetherdrift Living Energy",
+  "group": "cardtrader-314238",
+  "id": "dragoneye-9549",
+  "inStock": 3,
+  "kind": "soldout",
+  "price": 129.9,
+  "shop": "dragoneye",
+  "status": "out_of_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-aetherdrift-commander-deck-living-energy-p-9549.html"
  }
 ]
