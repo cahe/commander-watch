@@ -6284,5 +6284,21 @@
   "shop": "dragoneye",
   "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-teenage-mutant-ninja-turtles-commander-deck-turtle-power-p-12044.html"
+ },
+ {
+  "at": "2026-12-14T13:17:53Z",
+  "best": {
+   "price": 234.9,
+   "shop": "dragoneye"
+  },
+  "deck": "Reality Fracture – Multiverse Reforged",
+  "group": "cardstore-31606",
+  "id": "mrpuggy-14242",
+  "inStock": 3,
+  "kind": "soldout",
+  "price": 199.99,
+  "shop": "mrpuggy",
+  "status": "out_of_stock",
+  "url": "https://mrpuggy.pl/pl/p/Magic-The-Gathering-Reality-Fracture-Multiverse-Reforged-Commander-Deck/14242"
  }
 ]
