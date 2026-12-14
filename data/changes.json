@@ -6371,5 +6371,39 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/400891"
+ },
+ {
+  "at": "2026-12-14T17:17:53Z",
+  "best": {
+   "price": 239.99,
+   "shop": "wilczek"
+  },
+  "cheapest": true,
+  "deck": "Lorwyn Eclipsed – Dance of the Elements",
+  "group": "cardtrader-352407",
+  "id": "wargamer-16370",
+  "inStock": 3,
+  "kind": "restock",
+  "price": 199.0,
+  "shop": "wargamer",
+  "status": "in_stock",
+  "url": "https://sklep.wargamer.pl/pl/lorwyn-eclipsed/16370-mtg-le-cd-dote.html"
+ },
+ {
+  "at": "2026-12-14T17:17:53Z",
+  "best": {
+   "price": 199.0,
+   "shop": "wargamer"
+  },
+  "cheapest": false,
+  "deck": "Lorwyn Eclipsed – Dance of the Elements",
+  "group": "cardtrader-352407",
+  "id": "cardtrader-352407",
+  "inStock": 3,
+  "kind": "notcheapest",
+  "price": 225.87,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/352407"
  }
 ]
