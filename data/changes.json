@@ -6268,5 +6268,21 @@
   "shop": "dragoneye",
   "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-aetherdrift-commander-deck-living-energy-p-9549.html"
+ },
+ {
+  "at": "2026-12-14T02:17:51Z",
+  "best": {
+   "price": 165.0,
+   "shop": "panmysza"
+  },
+  "deck": "Teenage Mutant Ninja Turtles – Turtle Power!",
+  "group": "cardstore-30911",
+  "id": "dragoneye-12044",
+  "inStock": 6,
+  "kind": "soldout",
+  "price": 179.9,
+  "shop": "dragoneye",
+  "status": "out_of_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-teenage-mutant-ninja-turtles-commander-deck-turtle-power-p-12044.html"
  }
 ]

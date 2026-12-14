@@ -3931,8 +3931,8 @@
  },
  {
   "baseline": true,
-  "change": "back in stock, price 239.90 → 179.90 zł",
-  "changedAt": "2026-12-09T20:17:44Z",
+  "change": "sold out",
+  "changedAt": "2026-12-14T02:17:51Z",
   "deck": "teenage-mutant-ninja-turtles-turtle-power",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardstore-30911",
@@ -3942,7 +3942,7 @@
   "pid": 12044,
   "price": 179.9,
   "shop": "dragoneye",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-teenage-mutant-ninja-turtles-commander-deck-turtle-power-p-12044.html"
  },
  {
