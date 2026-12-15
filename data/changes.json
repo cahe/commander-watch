@@ -1,21 +1,5 @@
 [
  {
-  "at": "2026-11-15T21:17:52Z",
-  "best": {
-   "price": 174.99,
-   "shop": "magiccafe"
-  },
-  "deck": "Doctor Who Paradox Power",
-  "group": "cardtrader-246953",
-  "id": "time4magic-377",
-  "inStock": 4,
-  "kind": "soldout",
-  "price": 179.0,
-  "shop": "time4magic",
-  "status": "out_of_stock",
-  "url": "https://time4magic.pl/pl/p/Doctor-Who-Commander-Deck-Paradox-Power/377"
- },
- {
   "at": "2026-11-16T10:36:24Z",
   "best": {
    "price": 168,
