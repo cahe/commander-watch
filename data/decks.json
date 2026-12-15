@@ -698,8 +698,8 @@
  {
   "baseline": true,
   "box": "data/boxes/154978.webp",
-  "change": "price 225.96 → 225.83 zł",
-  "changedAt": "2026-12-15T14:18:01Z",
+  "change": "price 225.83 → 432.53 zł",
+  "changedAt": "2026-12-15T19:18:02Z",
   "cheapest": true,
   "deck": "strixhaven-school-of-mages-prismari-performance",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -710,9 +710,9 @@
   "lowLogged": 221.52,
   "name": "Commander: Strixhaven: \"Prismari Performance\" Deck",
   "pid": 154978,
-  "price": 225.83,
+  "price": 432.53,
   "recent": [
-   225.83
+   432.53
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1402,8 +1402,8 @@
  {
   "baseline": true,
   "box": "data/boxes/224266.webp",
-  "change": "price 171.84 → 171.74 zł",
-  "changedAt": "2026-12-15T14:18:01Z",
+  "change": "price 171.74 → 167.32 zł",
+  "changedAt": "2026-12-15T19:18:02Z",
   "cheapest": false,
   "deck": "evergreen-starter-commadner-token-triumph",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1413,9 +1413,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/224266/show_starter-commander-decks-token-triumph-commander-deck-starter-commander-decks.jpg",
   "name": "Starter Commander Decks | \"Token Triumph\" Commander Deck",
   "pid": 224266,
-  "price": 171.74,
+  "price": 167.32,
   "recent": [
-   171.74
+   167.32
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2152,8 +2152,8 @@
  {
   "baseline": true,
   "box": "data/boxes/270489.webp",
-  "change": "price 404.22 → 403.99 zł",
-  "changedAt": "2026-12-15T14:18:01Z",
+  "change": "price 403.99 → 448.67 zł",
+  "changedAt": "2026-12-15T19:18:02Z",
   "cheapest": true,
   "deck": "murders-at-karlov-manor-revenant-recon",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2164,9 +2164,9 @@
   "lowLogged": 352.67,
   "name": "Commander: Murders at Karlov Manor | \"Revenant Recon\" Commander Deck",
   "pid": 270489,
-  "price": 403.99,
+  "price": 448.67,
   "recent": [
-   403.99
+   448.67
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3017,8 +3017,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322693.webp",
-  "change": "price 192.49 → 192.38 zł",
-  "changedAt": "2026-12-15T14:18:01Z",
+  "change": "price 192.38 → 185.69 zł",
+  "changedAt": "2026-12-15T19:18:02Z",
   "cheapest": true,
   "deck": "edge-of-eternities-counter-intelligence",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3026,12 +3026,12 @@
   "groupName": "Edge of Eternities – Counter Intelligence",
   "id": "cardtrader-322693",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322693/show_edge-of-eternities-counter-intelligence-commander-deck-edge-of-eternities.jpg",
-  "lowLogged": 195.45,
+  "lowLogged": 185.69,
   "name": "Edge of Eternities: \"Counter Intelligence\" Commander Deck",
   "pid": 322693,
-  "price": 192.38,
+  "price": 185.69,
   "recent": [
-   192.38
+   185.69
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3040,8 +3040,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322694.webp",
-  "change": "price 315.07 → 314.89 zł",
-  "changedAt": "2026-12-15T14:18:01Z",
+  "change": "price 314.89 → 310.56 zł",
+  "changedAt": "2026-12-15T19:18:02Z",
   "cheapest": true,
   "deck": "edge-of-eternities-world-shaper",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3052,9 +3052,9 @@
   "lowLogged": 309.08,
   "name": "Edge of Eternities: \"World Shaper\" Commander Deck",
   "pid": 322694,
-  "price": 314.89,
+  "price": 310.56,
   "recent": [
-   314.89
+   310.56
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3108,8 +3108,8 @@
  {
   "baseline": true,
   "box": "data/boxes/354096.webp",
-  "change": "price 180.54 → 180.43 zł",
-  "changedAt": "2026-12-15T14:18:01Z",
+  "change": "price 180.43 → 178.25 zł",
+  "changedAt": "2026-12-15T19:18:02Z",
   "cheapest": false,
   "deck": "teenage-mutant-ninja-turtles-turtle-power",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3119,9 +3119,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/354096/show_teenage-mutant-ninja-turtles-turtle-power-commander-deck-commander-teenage-mutant-ninja-turtles.jpg",
   "name": "Teenage Mutant Ninja Turtles: \"Turtle Power!\" Commander Deck",
   "pid": 354096,
-  "price": 180.43,
+  "price": 178.25,
   "recent": [
-   180.43
+   178.25
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3267,8 +3267,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370631.webp",
-  "change": "price 180.76 → 180.65 zł",
-  "changedAt": "2026-12-15T14:18:01Z",
+  "change": "price 180.65 → 190.15 zł",
+  "changedAt": "2026-12-15T19:18:02Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-avengers-assemble",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3279,9 +3279,9 @@
   "lowLogged": 158.63,
   "name": "Marvel Super Heroes | \"Avengers Assemble\" Commander Deck",
   "pid": 370631,
-  "price": 180.65,
+  "price": 190.15,
   "recent": [
-   180.65
+   190.15
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3381,8 +3381,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370636.webp",
-  "change": "price 423.85 → 423.61 zł",
-  "changedAt": "2026-12-15T14:18:01Z",
+  "change": "price 423.61 → 426.42 zł",
+  "changedAt": "2026-12-15T19:18:02Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-doom-prevails-collector-deck",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3393,9 +3393,9 @@
   "lowLogged": 377.42,
   "name": "Marvel Super Heroes | \"Doom Prevails\" Commander Deck Collector's Edition",
   "pid": 370636,
-  "price": 423.61,
+  "price": 426.42,
   "recent": [
-   423.61
+   426.42
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3588,8 +3588,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400889.webp",
-  "change": "price 199.19 → 199.07 zł",
-  "changedAt": "2026-12-15T14:18:01Z",
+  "change": "price 199.07 → 229.80 zł",
+  "changedAt": "2026-12-15T19:18:02Z",
   "cheapest": true,
   "deck": "star-trek-landing-party",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3600,9 +3600,9 @@
   "lowLogged": 199.19,
   "name": "Star Trek | \"Landing Party\" Commander Deck",
   "pid": 400889,
-  "price": 199.07,
+  "price": 229.8,
   "recent": [
-   199.07
+   229.8
   ],
   "shop": "cardtrader",
   "status": "in_stock",

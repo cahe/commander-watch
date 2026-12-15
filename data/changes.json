@@ -1,22 +1,5 @@
 [
  {
-  "at": "2026-11-15T19:17:49Z",
-  "best": {
-   "price": 585.99,
-   "shop": "magiccafe"
-  },
-  "cheapest": false,
-  "deck": "Masters – Enduring Enchantments",
-  "group": "cardtrader-238391",
-  "id": "cardtrader-238391",
-  "inStock": 1,
-  "kind": "notcheapest",
-  "price": 671.85,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/238391"
- },
- {
   "at": "2026-11-15T21:17:52Z",
   "best": {
    "price": 174.99,
@@ -6388,5 +6371,23 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/352407"
+ },
+ {
+  "at": "2026-12-15T19:18:02Z",
+  "best": {
+   "price": 219.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "Edge of Eternities – Counter Intelligence",
+  "group": "cardstore-30218",
+  "id": "cardtrader-322693",
+  "inStock": 1,
+  "kind": "price",
+  "old": 195.45,
+  "price": 185.69,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322693"
  }
 ]
