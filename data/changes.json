@@ -6373,5 +6373,37 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/322693"
+ },
+ {
+  "at": "2026-12-16T08:09:13Z",
+  "best": {
+   "price": 249.99,
+   "shop": "xjoy"
+  },
+  "deck": "Final Fantasy Scions & Spellcraft",
+  "group": "cardstore-29975",
+  "id": "panmysza-8238",
+  "inStock": 2,
+  "kind": "soldout",
+  "price": 235.0,
+  "shop": "panmysza",
+  "status": "out_of_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Final-Fantasy-Commander-Deck-Scions-and-Spellcraft/8238"
+ },
+ {
+  "at": "2026-12-16T08:09:13Z",
+  "best": {
+   "price": 199.9,
+   "shop": "dragoneye"
+  },
+  "deck": "Marvel Super Heroes – Wakanda Forever",
+  "group": "cardstore-31273",
+  "id": "panmysza-11770",
+  "inStock": 6,
+  "kind": "soldout",
+  "price": 180.0,
+  "shop": "panmysza",
+  "status": "out_of_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Wakanda-Forever/11770"
  }
 ]

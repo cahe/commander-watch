@@ -7603,8 +7603,8 @@
  },
  {
   "baseline": true,
-  "change": "price 171.00 → 180.00 zł",
-  "changedAt": "2026-12-02T23:17:30Z",
+  "change": "sold out",
+  "changedAt": "2026-12-16T08:09:13Z",
   "deck": "marvel-super-heroes-wakanda-forever",
   "firstSeen": "2026-10-01T00:39:10Z",
   "group": "cardstore-31273",
@@ -7614,7 +7614,7 @@
   "pid": 11770,
   "price": 180.0,
   "shop": "panmysza",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Wakanda-Forever/11770"
  },
  {
@@ -8051,8 +8051,8 @@
  },
  {
   "baseline": true,
-  "change": "price 223.25 → 235.00 zł",
-  "changedAt": "2026-12-02T23:17:30Z",
+  "change": "sold out",
+  "changedAt": "2026-12-16T08:09:13Z",
   "deck": "final-fantasy-scions-spellcraft",
   "firstSeen": "2026-10-01T00:39:10Z",
   "group": "cardstore-29975",
@@ -8062,7 +8062,7 @@
   "pid": 8238,
   "price": 235.0,
   "shop": "panmysza",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://panmysza.pl/pl/p/MtG-Final-Fantasy-Commander-Deck-Scions-and-Spellcraft/8238"
  },
  {
