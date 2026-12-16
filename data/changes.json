@@ -6727,5 +6727,22 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/322694"
+ },
+ {
+  "at": "2026-12-16T14:18:06Z",
+  "best": {
+   "price": 359.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Innistrad Crimson Vow Spirit Squadron",
+  "group": "cardtrader-164141",
+  "id": "cardtrader-164141",
+  "inStock": 1,
+  "kind": "notcheapest",
+  "price": 360.19,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/164141"
  }
 ]
