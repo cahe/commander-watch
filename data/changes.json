@@ -6638,5 +6638,38 @@
   "shop": "panmysza",
   "status": "out_of_stock",
   "url": "https://panmysza.pl/pl/p/MtG-Final-Fantasy-Commander-Deck-Scions-and-Spellcraft/8238"
+ },
+ {
+  "at": "2026-12-16T17:18:01Z",
+  "best": {
+   "price": 399.99,
+   "shop": "magiccafe"
+  },
+  "deck": "The Lord of the Rings Tales of Middle-earth Riders of Rohan",
+  "group": "cardtrader-246483",
+  "id": "time4magic-294",
+  "inStock": 1,
+  "kind": "soldout",
+  "price": 289.0,
+  "shop": "time4magic",
+  "status": "out_of_stock",
+  "url": "https://time4magic.pl/pl/p/Commander-Deck-Lord-of-the-Rings-Tales-of-Middle-earth-Riders-of-Rohan/294"
+ },
+ {
+  "at": "2026-12-16T17:18:01Z",
+  "best": {
+   "price": 399.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "The Lord of the Rings Tales of Middle-earth Riders of Rohan",
+  "group": "cardtrader-246483",
+  "id": "cardtrader-246483",
+  "inStock": 1,
+  "kind": "cheapest",
+  "price": 351.21,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/246483"
  }
 ]
