@@ -1,75 +1,5 @@
 [
  {
-  "at": "2026-11-16T15:17:40Z",
-  "best": {
-   "price": 249.99,
-   "shop": "xjoy"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – Federation Fleet",
-  "group": "cardstore-31902",
-  "id": "time4magic-998",
-  "inStock": 4,
-  "kind": "restock",
-  "price": 239.0,
-  "shop": "time4magic",
-  "status": "in_stock",
-  "url": "https://time4magic.pl/mtg-star-trek-federation-fleet-commander-deck"
- },
- {
-  "at": "2026-11-16T15:17:40Z",
-  "best": {
-   "price": 249.99,
-   "shop": "xjoy"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – Federation Fleet",
-  "group": "cardstore-31902",
-  "id": "time4magic-998",
-  "inStock": 4,
-  "kind": "price",
-  "old": 289.0,
-  "price": 239.0,
-  "shop": "time4magic",
-  "status": "in_stock",
-  "url": "https://time4magic.pl/mtg-star-trek-federation-fleet-commander-deck"
- },
- {
-  "at": "2026-11-16T15:17:40Z",
-  "best": {
-   "price": 200.0,
-   "shop": "wargamer"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – Klingon Fury",
-  "group": "cardstore-31904",
-  "id": "time4magic-995",
-  "inStock": 5,
-  "kind": "restock",
-  "price": 199.0,
-  "shop": "time4magic",
-  "status": "in_stock",
-  "url": "https://time4magic.pl/mtg-star-trek-klingon-fury-commander-deck"
- },
- {
-  "at": "2026-11-16T15:17:40Z",
-  "best": {
-   "price": 200.0,
-   "shop": "wargamer"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – Klingon Fury",
-  "group": "cardstore-31904",
-  "id": "time4magic-995",
-  "inStock": 5,
-  "kind": "price",
-  "old": 279.0,
-  "price": 199.0,
-  "shop": "time4magic",
-  "status": "in_stock",
-  "url": "https://time4magic.pl/mtg-star-trek-klingon-fury-commander-deck"
- },
- {
   "at": "2026-11-16T16:17:37Z",
   "best": {
    "price": 200.0,
@@ -6744,5 +6674,21 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/164141"
+ },
+ {
+  "at": "2026-12-16T15:18:01Z",
+  "best": {
+   "price": 249.99,
+   "shop": "xjoy"
+  },
+  "deck": "Final Fantasy Scions & Spellcraft",
+  "group": "cardstore-29975",
+  "id": "panmysza-8238",
+  "inStock": 3,
+  "kind": "soldout",
+  "price": 235.0,
+  "shop": "panmysza",
+  "status": "out_of_stock",
+  "url": "https://panmysza.pl/pl/p/MtG-Final-Fantasy-Commander-Deck-Scions-and-Spellcraft/8238"
  }
 ]
