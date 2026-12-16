@@ -6545,8 +6545,8 @@
  },
  {
   "baseline": true,
-  "change": "listed",
-  "changedAt": "2026-10-02T14:29:54Z",
+  "change": "price 431.99 → 549.99 zł",
+  "changedAt": "2026-12-16T11:18:02Z",
   "deck": "edge-of-eternities-set",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "magiccafe-26529",
@@ -6554,7 +6554,7 @@
   "id": "magiccafe-26529",
   "name": "Magic the Gathering: Edge of Eternities Commander Decks Set (2)",
   "pid": 26529,
-  "price": 431.99,
+  "price": 549.99,
   "shop": "magiccafe",
   "status": "in_stock",
   "url": "https://magiccafe.eu/product/magic-the-gathering-edge-of-eternities-commander-decks-set-2/"
@@ -6609,8 +6609,8 @@
  },
  {
   "baseline": true,
-  "change": "price 179.99 → 219.99 zł",
-  "changedAt": "2026-12-09T09:17:44Z",
+  "change": "price 219.99 → 239.99 zł",
+  "changedAt": "2026-12-16T11:18:02Z",
   "deck": "edge-of-eternities-counter-intelligence",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardstore-30218",
@@ -6618,15 +6618,15 @@
   "id": "magiccafe-26671",
   "name": "Magic the Gathering: Edge of Eternities “Counter Intelligence” Commander Deck",
   "pid": 26671,
-  "price": 219.99,
+  "price": 239.99,
   "shop": "magiccafe",
   "status": "in_stock",
   "url": "https://magiccafe.eu/product/magic-the-gathering-edge-of-eternities-counter-intelligence-commander-deck/"
  },
  {
   "baseline": true,
-  "change": "price 279.99 → 319.99 zł",
-  "changedAt": "2026-12-09T09:17:44Z",
+  "change": "price 319.99 → 339.99 zł",
+  "changedAt": "2026-12-16T11:18:02Z",
   "deck": "edge-of-eternities-world-shaper",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardtrader-322694",
@@ -6634,7 +6634,7 @@
   "id": "magiccafe-26673",
   "name": "Magic the Gathering: Edge of Eternities “World Shaper” Commander Deck",
   "pid": 26673,
-  "price": 319.99,
+  "price": 339.99,
   "shop": "magiccafe",
   "status": "in_stock",
   "url": "https://magiccafe.eu/product/magic-the-gathering-edge-of-eternities-world-shaper-commander-deck/"
