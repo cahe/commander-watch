@@ -6452,5 +6452,22 @@
   "shop": "magiccafe",
   "status": "in_stock",
   "url": "https://magiccafe.eu/product/magic-the-gathering-edge-of-eternities-commander-decks-set-2/"
+ },
+ {
+  "at": "2026-12-16T12:18:02Z",
+  "best": {
+   "price": 168.0,
+   "shop": "panmysza"
+  },
+  "cheapest": false,
+  "deck": "Final Fantasy Revival Trance",
+  "group": "cardstore-29972",
+  "id": "time4magic-466",
+  "inStock": 7,
+  "kind": "restock",
+  "price": 199.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/pl/p/Magic-The-Gathering-Final-Fantasy-Commander-Deck-Revival-Trance/466"
  }
 ]
