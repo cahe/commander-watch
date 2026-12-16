@@ -1788,14 +1788,13 @@
   "box": "data/boxes/246483.webp",
   "change": "price 350.77 → 350.56 zł",
   "changedAt": "2026-12-15T14:18:01Z",
-  "cheapest": true,
+  "cheapest": false,
   "deck": "the-lord-of-the-rings-tales-of-middle-earth-riders-of-ro",
   "firstSeen": "2026-10-01T09:47:49Z",
   "group": "cardtrader-246483",
   "groupName": "The Lord of the Rings Tales of Middle-earth Riders of Rohan",
   "id": "cardtrader-246483",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/246483/show_commander-the-lord-of-the-rings-riders-of-rohan-commander-deck-commander-the-lord-of-the-rings-tales-of-middle-earth.jpg",
-  "lowLogged": 338.13,
   "name": "Commander: The Lord of the Rings | \"Riders Of Rohan\" Commander Deck",
   "pid": 246483,
   "price": 350.56,
@@ -3019,14 +3018,13 @@
   "box": "data/boxes/322693.webp",
   "change": "price 185.69 → 192.38 zł",
   "changedAt": "2026-12-16T09:18:03Z",
-  "cheapest": true,
+  "cheapest": false,
   "deck": "edge-of-eternities-counter-intelligence",
   "firstSeen": "2026-10-01T09:47:49Z",
   "group": "cardstore-30218",
   "groupName": "Edge of Eternities – Counter Intelligence",
   "id": "cardtrader-322693",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322693/show_edge-of-eternities-counter-intelligence-commander-deck-edge-of-eternities.jpg",
-  "lowLogged": 185.69,
   "name": "Edge of Eternities: \"Counter Intelligence\" Commander Deck",
   "pid": 322693,
   "price": 192.38,
@@ -3042,14 +3040,13 @@
   "box": "data/boxes/322694.webp",
   "change": "price 310.56 → 314.89 zł",
   "changedAt": "2026-12-16T09:18:03Z",
-  "cheapest": true,
+  "cheapest": false,
   "deck": "edge-of-eternities-world-shaper",
   "firstSeen": "2026-10-01T09:47:49Z",
   "group": "cardtrader-322694",
   "groupName": "Edge of Eternities “World Shaper”",
   "id": "cardtrader-322694",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322694/show_edge-of-eternities-world-shaper-commander-deck-commander-edge-of-eternities.jpg",
-  "lowLogged": 309.08,
   "name": "Edge of Eternities: \"World Shaper\" Commander Deck",
   "pid": 322694,
   "price": 314.89,
@@ -8227,6 +8224,8 @@
  },
  {
   "baseline": true,
+  "change": "back in stock",
+  "changedAt": "2026-12-16T13:18:11Z",
   "deck": "the-lord-of-the-rings-tales-of-middle-earth-riders-of-ro",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardtrader-246483",
@@ -8236,7 +8235,7 @@
   "pid": 294,
   "price": 289.0,
   "shop": "time4magic",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://time4magic.pl/pl/p/Commander-Deck-Lord-of-the-Rings-Tales-of-Middle-earth-Riders-of-Rohan/294"
  },
  {
@@ -8269,6 +8268,8 @@
  },
  {
   "baseline": true,
+  "change": "back in stock",
+  "changedAt": "2026-12-16T13:18:11Z",
   "deck": "the-lord-of-the-rings-tales-of-middle-earth-elven-counci",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardtrader-246480",
@@ -8278,7 +8279,7 @@
   "pid": 297,
   "price": 289.0,
   "shop": "time4magic",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://time4magic.pl/pl/p/Commander-Deck-Lord-of-the-Rings-Tales-of-Middle-earth-Elven-Council/297"
  },
  {
@@ -8423,6 +8424,8 @@
  },
  {
   "baseline": true,
+  "change": "back in stock, price 139.00 → 149.00 zł",
+  "changedAt": "2026-12-16T13:18:11Z",
   "deck": "aetherdrift-living-energy",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardtrader-314238",
@@ -8430,13 +8433,15 @@
   "id": "time4magic-342",
   "name": "Commander: Aetherdrift - Living Energy Commander Deck",
   "pid": 342,
-  "price": 139.0,
+  "price": 149.0,
   "shop": "time4magic",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://time4magic.pl/pl/p/Commander-Aetherdrift-Living-Energy-Commander-Deck/342"
  },
  {
   "baseline": true,
+  "change": "back in stock",
+  "changedAt": "2026-12-16T13:18:11Z",
   "deck": "aetherdrift-eternal-might",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardtrader-314239",
@@ -8446,7 +8451,7 @@
   "pid": 343,
   "price": 249.0,
   "shop": "time4magic",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://time4magic.pl/pl/p/Commander-Aetherdrift-Eternal-Might-Commander-Deck/343"
  },
  {
@@ -8739,8 +8744,8 @@
  },
  {
   "baseline": true,
-  "change": "sold out",
-  "changedAt": "2026-10-16T19:17:45Z",
+  "change": "back in stock",
+  "changedAt": "2026-12-16T13:18:11Z",
   "deck": "final-fantasy-scions-spellcraft",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardstore-29975",
@@ -8750,7 +8755,7 @@
   "pid": 464,
   "price": 299.0,
   "shop": "time4magic",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://time4magic.pl/pl/p/Magic-The-Gathering-Final-Fantasy-Commander-Deck-Scions-Spellcraft/464"
  },
  {
@@ -8801,6 +8806,8 @@
  },
  {
   "baseline": true,
+  "change": "back in stock",
+  "changedAt": "2026-12-16T13:18:11Z",
   "deck": "edge-of-eternities-world-shaper",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardtrader-322694",
@@ -8810,11 +8817,13 @@
   "pid": 493,
   "price": 199.0,
   "shop": "time4magic",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://time4magic.pl/pl/p/Edge-of-Eternities-Commander-Deck-World-Shaper/493"
  },
  {
   "baseline": true,
+  "change": "back in stock",
+  "changedAt": "2026-12-16T13:18:11Z",
   "deck": "edge-of-eternities-counter-intelligence",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardstore-30218",
@@ -8824,7 +8833,7 @@
   "pid": 494,
   "price": 159.0,
   "shop": "time4magic",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://time4magic.pl/pl/p/Edge-of-Eternities-Commander-Deck-Counter-Intelligence/494"
  },
  {
@@ -8941,6 +8950,8 @@
  },
  {
   "baseline": true,
+  "change": "back in stock",
+  "changedAt": "2026-12-16T13:18:11Z",
   "deck": "teenage-mutant-ninja-turtles-turtle-power",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardstore-30911",
@@ -8950,7 +8961,7 @@
   "pid": 667,
   "price": 199.0,
   "shop": "time4magic",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://time4magic.pl/tmnt-commander-deck-turtle-power-magic-the-gathering"
  },
  {
@@ -9123,8 +9134,8 @@
  },
  {
   "baseline": true,
-  "change": "sold out",
-  "changedAt": "2026-10-19T18:18:07Z",
+  "change": "back in stock",
+  "changedAt": "2026-12-16T13:18:11Z",
   "deck": "reality-fracture-multiverse-reforged",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardstore-31606",
@@ -9134,7 +9145,7 @@
   "pid": 978,
   "price": 239.0,
   "shop": "time4magic",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://time4magic.pl/mtg-reality-fracture-multiverse-reforged-commander-deck"
  },
  {
@@ -9259,8 +9270,8 @@
  },
  {
   "baseline": true,
-  "change": "back in stock",
-  "changedAt": "2026-11-16T16:17:37Z",
+  "change": "price 279.00 → 269.00 zł",
+  "changedAt": "2026-12-16T13:18:11Z",
   "deck": "star-trek-landing-party",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardstore-31903",
@@ -9268,15 +9279,15 @@
   "id": "time4magic-997",
   "name": "Magic: the Gathering - Star Trek - Landing Party Commander Deck",
   "pid": 997,
-  "price": 279.0,
+  "price": 269.0,
   "shop": "time4magic",
   "status": "in_stock",
   "url": "https://time4magic.pl/mtg-star-trek-landing-party-commander-deck"
  },
  {
   "baseline": true,
-  "change": "back in stock, price 289.00 → 239.00 zł",
-  "changedAt": "2026-11-16T15:17:40Z",
+  "change": "price 239.00 → 229.00 zł",
+  "changedAt": "2026-12-16T13:18:11Z",
   "deck": "star-trek-federation-fleet",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardstore-31902",
@@ -9284,7 +9295,7 @@
   "id": "time4magic-998",
   "name": "Magic: the Gathering - Star Trek - Federation Fleet Commander Deck",
   "pid": 998,
-  "price": 239.0,
+  "price": 229.0,
   "shop": "time4magic",
   "status": "in_stock",
   "url": "https://time4magic.pl/mtg-star-trek-federation-fleet-commander-deck"

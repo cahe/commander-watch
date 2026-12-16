@@ -6469,5 +6469,263 @@
   "shop": "time4magic",
   "status": "in_stock",
   "url": "https://time4magic.pl/pl/p/Magic-The-Gathering-Final-Fantasy-Commander-Deck-Revival-Trance/466"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 239,
+   "shop": "frostmagic"
+  },
+  "cheapest": true,
+  "deck": "Star Trek Federation Fleet",
+  "group": "cardstore-31902",
+  "id": "time4magic-998",
+  "inStock": 7,
+  "kind": "price",
+  "old": 239.0,
+  "price": 229.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/mtg-star-trek-federation-fleet-commander-deck"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 239.99,
+   "shop": "wilczek"
+  },
+  "cheapest": false,
+  "deck": "Star Trek Landing Party",
+  "group": "cardstore-31903",
+  "id": "time4magic-997",
+  "inStock": 7,
+  "kind": "price",
+  "old": 279.0,
+  "price": 269.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/mtg-star-trek-landing-party-commander-deck"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 361.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "The Lord of the Rings Tales of Middle-earth Elven Council",
+  "group": "cardtrader-246480",
+  "id": "time4magic-297",
+  "inStock": 2,
+  "kind": "restock",
+  "price": 289.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/pl/p/Commander-Deck-Lord-of-the-Rings-Tales-of-Middle-earth-Elven-Council/297"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 399.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "The Lord of the Rings Tales of Middle-earth Riders of Rohan",
+  "group": "cardtrader-246483",
+  "id": "time4magic-294",
+  "inStock": 2,
+  "kind": "restock",
+  "price": 289.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/pl/p/Commander-Deck-Lord-of-the-Rings-Tales-of-Middle-earth-Riders-of-Rohan/294"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 190,
+   "shop": "frostmagic"
+  },
+  "cheapest": false,
+  "deck": "Aetherdrift – Eternal Might",
+  "group": "cardtrader-314239",
+  "id": "time4magic-343",
+  "inStock": 4,
+  "kind": "restock",
+  "price": 249.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/pl/p/Commander-Aetherdrift-Eternal-Might-Commander-Deck/343"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 139.0,
+   "shop": "wargamer"
+  },
+  "cheapest": false,
+  "deck": "Aetherdrift Living Energy",
+  "group": "cardtrader-314238",
+  "id": "time4magic-342",
+  "inStock": 4,
+  "kind": "restock",
+  "price": 149.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/pl/p/Commander-Aetherdrift-Living-Energy-Commander-Deck/342"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 139.0,
+   "shop": "wargamer"
+  },
+  "cheapest": false,
+  "deck": "Aetherdrift Living Energy",
+  "group": "cardtrader-314238",
+  "id": "time4magic-342",
+  "inStock": 4,
+  "kind": "price",
+  "old": 139.0,
+  "price": 149.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/pl/p/Commander-Aetherdrift-Living-Energy-Commander-Deck/342"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 239.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "Edge of Eternities – Counter Intelligence",
+  "group": "cardstore-30218",
+  "id": "time4magic-494",
+  "inStock": 2,
+  "kind": "restock",
+  "price": 159.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/pl/p/Edge-of-Eternities-Commander-Deck-Counter-Intelligence/494"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 339.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "Edge of Eternities “World Shaper”",
+  "group": "cardtrader-322694",
+  "id": "time4magic-493",
+  "inStock": 2,
+  "kind": "restock",
+  "price": 199.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/pl/p/Edge-of-Eternities-Commander-Deck-World-Shaper/493"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 235.0,
+   "shop": "panmysza"
+  },
+  "cheapest": false,
+  "deck": "Final Fantasy Scions & Spellcraft",
+  "group": "cardstore-29975",
+  "id": "time4magic-464",
+  "inStock": 4,
+  "kind": "restock",
+  "price": 299.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/pl/p/Magic-The-Gathering-Final-Fantasy-Commander-Deck-Scions-Spellcraft/464"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 165.0,
+   "shop": "panmysza"
+  },
+  "cheapest": false,
+  "deck": "Teenage Mutant Ninja Turtles – Turtle Power!",
+  "group": "cardstore-30911",
+  "id": "time4magic-667",
+  "inStock": 7,
+  "kind": "restock",
+  "price": 199.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/tmnt-commander-deck-turtle-power-magic-the-gathering"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 234.9,
+   "shop": "dragoneye"
+  },
+  "cheapest": false,
+  "deck": "Reality Fracture – Multiverse Reforged",
+  "group": "cardstore-31606",
+  "id": "time4magic-978",
+  "inStock": 4,
+  "kind": "restock",
+  "price": 239.0,
+  "shop": "time4magic",
+  "status": "in_stock",
+  "url": "https://time4magic.pl/mtg-reality-fracture-multiverse-reforged-commander-deck"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 159.0,
+   "shop": "time4magic"
+  },
+  "cheapest": false,
+  "deck": "Edge of Eternities – Counter Intelligence",
+  "group": "cardstore-30218",
+  "id": "cardtrader-322693",
+  "inStock": 2,
+  "kind": "notcheapest",
+  "price": 192.38,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322693"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 289.0,
+   "shop": "time4magic"
+  },
+  "cheapest": false,
+  "deck": "The Lord of the Rings Tales of Middle-earth Riders of Rohan",
+  "group": "cardtrader-246483",
+  "id": "cardtrader-246483",
+  "inStock": 2,
+  "kind": "notcheapest",
+  "price": 350.56,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/246483"
+ },
+ {
+  "at": "2026-12-16T13:18:11Z",
+  "best": {
+   "price": 199.0,
+   "shop": "time4magic"
+  },
+  "cheapest": false,
+  "deck": "Edge of Eternities “World Shaper”",
+  "group": "cardtrader-322694",
+  "id": "cardtrader-322694",
+  "inStock": 2,
+  "kind": "notcheapest",
+  "price": 314.89,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322694"
  }
 ]
