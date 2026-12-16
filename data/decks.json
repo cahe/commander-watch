@@ -8051,8 +8051,8 @@
  },
  {
   "baseline": true,
-  "change": "sold out",
-  "changedAt": "2026-12-16T08:09:13Z",
+  "change": "back in stock",
+  "changedAt": "2026-12-16T08:18:02Z",
   "deck": "final-fantasy-scions-spellcraft",
   "firstSeen": "2026-10-01T00:39:10Z",
   "group": "cardstore-29975",
@@ -8062,7 +8062,7 @@
   "pid": 8238,
   "price": 235.0,
   "shop": "panmysza",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://panmysza.pl/pl/p/MtG-Final-Fantasy-Commander-Deck-Scions-and-Spellcraft/8238"
  },
  {
