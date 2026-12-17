@@ -64,7 +64,7 @@ OTHER_MTG = re.compile(
 # --------------------------------------------------------------------------- HTTP
 
 class Refused(RuntimeError):
-    """HTTP 403 from a shop we don't ask again (see PAUSE_ON_403)."""
+    """HTTP 403 from a shop where asking again only keeps the block going (fetch's stop_on_403)."""
 
 
 def fetch(url: str, session: requests.Session, stop_on_403: bool = False) -> str:
@@ -711,10 +711,11 @@ def rolling_low(p: dict, known: dict | None) -> dict:
 # Shops whose listings leave out sold-out decks instead of marking them: after a complete scan,
 # a known deck that isn't listed any more has sold out.
 VANISHING_SHOPS = {"frostmagic", "dragoneye", "panmysza"}
-# Shops we leave alone for PAUSE_HOURS after an HTTP 403 (state.json: pausedUntil). Paused checks still count as failed.
-PAUSE_ON_403 = {"wilczek"}
-PAUSE_HOURS = 24
+# A shop that gives us no data is left alone for its next check; if it fails again, for the next 2, then 4, 8, 16,
+# then it's asked once a day (state.json: skip, pausedUntil). Skipped checks still count as failed; any data resets it.
+MAX_SKIP = 23  # checks: with the one that asks, a day
 PAUSE_SLACK = timedelta(minutes=15)
+NO_BACKOFF = {"cardtrader"}  # scans on its own timetable (CARDTRADER_HOURS)
 
 
 # ---------------------------------------------------------------------- grouping
@@ -1221,13 +1222,15 @@ def main() -> int:
     new_decks, restocked, alerts = [], [], []
     pending: list[tuple[str, dict, float | None]] = []  # changelog events, finished after grouping
 
+    # Shops left alone this run after failing. The slack lets the hourly slot that's due ask: its start time varies.
+    paused = {shop: st["pausedUntil"] for shop, st in state["shops"].items()
+              if st.get("pausedUntil") and now < datetime.fromisoformat(st["pausedUntil"]) - PAUSE_SLACK}
+
     def run(item):
         shop, (_, scan) = item
+        if shop in paused:
+            return ([], [f"failed earlier, left alone until {paused[shop]}"]), 0.0
         started = time.monotonic()
-        until = state["shops"].get(shop, {}).get("pausedUntil")
-        # The slack lets the same hourly slot ask again: its start time varies by a minute or so.
-        if until and now < datetime.fromisoformat(until) - PAUSE_SLACK:
-            return ([], [f"refused earlier, paused until {until}"]), 0.0  # no "HTTP 403" here: it would extend the pause
         try:
             result = scan(requests.Session())
         except Exception as e:  # one broken scanner shouldn't stop the other shops
@@ -1256,12 +1259,14 @@ def main() -> int:
             st["failStreak"] = st.get("failStreak", 0) + 1
             if st["failStreak"] == FAIL_ALERT_AFTER:
                 alerts.append(f"{label}: no data for {FAIL_ALERT_AFTER} checks in a row ({errors[0]})")
+            if shop not in paused and shop not in NO_BACKOFF:
+                # A pause without a skip count is from the old once-a-day rule for Wilczek's 403s: keep it daily.
+                skip = min(MAX_SKIP, 2 * st.get("skip", MAX_SKIP if "pausedUntil" in st else 0) or 1)
+                st["skip"] = skip
+                st["pausedUntil"] = (now + timedelta(hours=skip + 1)).isoformat().replace("+00:00", "Z")
         else:
             st["failStreak"] = 0
-
-        if shop in PAUSE_ON_403 and any("HTTP 403" in e for e in errors):
-            st["pausedUntil"] = (now + timedelta(hours=PAUSE_HOURS)).isoformat().replace("+00:00", "Z")
-        elif found:
+            st.pop("skip", None)
             st.pop("pausedUntil", None)
 
         max_seen = st.get("maxId", 0)

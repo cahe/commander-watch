@@ -533,6 +533,9 @@ def test_vanished_listing_is_sold_out():
         check.SHOPS = {"frostmagic": ("Frost Magic", lambda s, scan=scan: scan)}
         check.main()
         statuses.append({d["url"][-1]: d["status"] for d in json.loads(check.DECKS_FILE.read_text())})
+        state = json.loads(check.STATE_FILE.read_text())
+        state["shops"]["frostmagic"].pop("pausedUntil", None)  # each scan here asks: the pause after a failure is over
+        check.STATE_FILE.write_text(json.dumps(state))
     assert statuses == [{"a": "in_stock", "b": "in_stock"}, {"a": "in_stock", "b": "out_of_stock"},
                         {"a": "in_stock", "b": "out_of_stock"}, {"a": "in_stock", "b": "in_stock"}]
     kinds = [e["kind"] for e in json.loads(check.changes_file().read_text(encoding="utf-8"))]
@@ -564,7 +567,7 @@ def test_dragoneye_reads_every_preorder_page(monkeypatch):
     assert sum("c-75" in u for u in asked) == 7
 
 
-def test_wilczek_403_pauses_for_a_day(monkeypatch, tmp_path):
+def test_failing_shop_backs_off(monkeypatch, tmp_path):
     (tmp_path / "data").mkdir()
     monkeypatch.setattr(check, "DECKS_FILE", tmp_path / "data" / "decks.json")
     monkeypatch.setattr(check, "STATE_FILE", tmp_path / "data" / "state.json")
@@ -582,32 +585,53 @@ def test_wilczek_403_pauses_for_a_day(monkeypatch, tmp_path):
 
     monkeypatch.setattr(check.requests.Session, "get", lambda self, url, **kw: asked.append(url) or Reply())
     wilczek = lambda: json.loads(check.STATE_FILE.read_text())["shops"]["wilczek"]
-    check.main()
-    until = wilczek()["pausedUntil"]
-    assert len(asked) == 1  # no retries
-    left = check.datetime.fromisoformat(until) - check.datetime.now(check.timezone.utc)
-    assert check.timedelta(hours=23, minutes=59) < left <= check.timedelta(hours=24)
-    check.main()  # paused: not asked, still counted as failing, and the pause isn't extended
-    assert len(asked) == 1
-    assert wilczek()["failStreak"] == 2 and wilczek()["pausedUntil"] == until
+    hours_left = lambda: (check.datetime.fromisoformat(wilczek()["pausedUntil"])
+                          - check.datetime.now(check.timezone.utc)) / check.timedelta(hours=1)
 
     def pause_over(until="2026-01-01T00:00:00Z"):
         state = json.loads(check.STATE_FILE.read_text())
         state["shops"]["wilczek"]["pausedUntil"] = until
         check.STATE_FILE.write_text(json.dumps(state))
 
-    pause_over()
-    check.main()  # still refused: one more request, another day
-    assert len(asked) == 2 and wilczek()["pausedUntil"] >= until
+    check.main()
+    assert len(asked) == 1  # a 403: no retries
+    assert wilczek()["skip"] == 1 and 1.99 < hours_left() <= 2  # the next hourly check skips it, the one after asks
+    until = wilczek()["pausedUntil"]
+    check.main()  # left alone: not asked, still counted as failing, and the pause isn't extended
+    assert len(asked) == 1
+    assert wilczek()["failStreak"] == 2 and wilczek()["pausedUntil"] == until
+    skips = []
+    for _ in range(7):  # failing again each time it's asked: twice as many checks skipped, up to a day
+        pause_over()
+        check.main()
+        skips.append((wilczek()["skip"], round(hours_left())))
+    assert len(asked) == 8
+    assert skips == [(2, 3), (4, 5), (8, 9), (16, 17), (23, 24), (23, 24), (23, 24)]
     # A run a little before the pause ends (the next day's run started a minute earlier) asks too.
     soon = check.datetime.now(check.timezone.utc) + check.timedelta(minutes=5)
     pause_over(soon.isoformat().replace("+00:00", "Z"))
     check.main()
-    assert len(asked) == 3
+    assert len(asked) == 9
     pause_over()
     code[0] = 200
     check.main()
-    assert wilczek()["failStreak"] == 0 and "pausedUntil" not in wilczek()
+    assert wilczek()["failStreak"] == 0 and "pausedUntil" not in wilczek() and "skip" not in wilczek()
+
+
+def test_backoff_keeps_old_daily_pause_and_spares_cardtrader(monkeypatch, tmp_path):
+    (tmp_path / "data").mkdir()
+    monkeypatch.setattr(check, "DECKS_FILE", tmp_path / "data" / "decks.json")
+    monkeypatch.setattr(check, "STATE_FILE", tmp_path / "data" / "state.json")
+    monkeypatch.setattr(check, "notify", lambda title, lines, tags="": None)
+    monkeypatch.setattr(check, "SHOPS", {"wilczek": ("Wilczek", lambda s: ([], ["HTTP 403 for ..."])),
+                                         "cardtrader": ("CardTrader", lambda s: ([], ["HTTP 500 for ..."]))})
+    check.STATE_FILE.write_text(json.dumps({"shops": {  # Wilczek under the old 403 rule: a day, no skip count
+        "wilczek": {"maxId": 0, "failStreak": 500, "pausedUntil": "2026-01-01T00:00:00Z"},
+        "cardtrader": {"maxId": 0, "failStreak": 0}}}))
+    check.main()
+    shops = json.loads(check.STATE_FILE.read_text())["shops"]
+    assert shops["wilczek"]["skip"] == check.MAX_SKIP
+    assert shops["cardtrader"]["failStreak"] == 1 and "pausedUntil" not in shops["cardtrader"]
 
 
 def test_cardtrader_rolling_low():
