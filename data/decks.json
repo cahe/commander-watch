@@ -4152,6 +4152,8 @@
  },
  {
   "baseline": true,
+  "change": "sold out",
+  "changedAt": "2026-12-17T22:18:28Z",
   "deck": "modern-horizons-3-creative-energy",
   "firstSeen": "2026-10-01T00:06:59Z",
   "group": "cardstore-28942",
@@ -4161,7 +4163,7 @@
   "pid": 7791,
   "price": 219.9,
   "shop": "dragoneye",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-modern-horizons-3-commander-deck-creative-energy-p-7791.html"
  },
  {

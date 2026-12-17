@@ -6541,5 +6541,21 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/164141"
+ },
+ {
+  "at": "2026-12-17T22:18:28Z",
+  "best": {
+   "price": 199.99,
+   "shop": "xjoy"
+  },
+  "deck": "Modern Horizons 3 – Creative Energy",
+  "group": "cardstore-28942",
+  "id": "dragoneye-7791",
+  "inStock": 2,
+  "kind": "soldout",
+  "price": 219.9,
+  "shop": "dragoneye",
+  "status": "out_of_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-modern-horizons-3-commander-deck-creative-energy-p-7791.html"
  }
 ]
