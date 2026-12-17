@@ -65,8 +65,8 @@
    "shopUrl": "https://www.xjoy.pl/aetherdrift/22833-mtg-aetherdrift-commander-deck-set.html"
   },
   "anthology-2-breed-lethality": {
-   "ctPrice": null,
-   "ctUrl": null,
+   "ctPrice": 896.4,
+   "ctUrl": "https://www.cardtrader.com/en/cards/48685",
    "name": "Anthology 2 – Breed Lethality",
    "shopName": null,
    "shopPrice": null,
@@ -121,7 +121,7 @@
    "shopUrl": null
   },
   "bloomburrow-animated-army": {
-   "ctPrice": 382.39,
+   "ctPrice": 400.44,
    "ctUrl": "https://www.cardtrader.com/en/cards/280703",
    "name": "Bloomburrow Animated Army",
    "shopName": "Magic Cafe",
@@ -129,7 +129,7 @@
    "shopUrl": "https://magiccafe.eu/product/commander-deck-bloomburrow-animated-army/"
   },
   "bloomburrow-family-matters": {
-   "ctPrice": 203.86,
+   "ctPrice": 223.74,
    "ctUrl": "https://www.cardtrader.com/en/cards/280702",
    "name": "Bloomburrow Family Matters",
    "shopName": "Magic Cafe",
@@ -185,7 +185,7 @@
    "shopUrl": "https://magiccafe.eu/product/commander-collection-green/"
   },
   "doctor-who-blast-from-the-past": {
-   "ctPrice": 158.47,
+   "ctPrice": 159.68,
    "ctUrl": "https://www.cardtrader.com/en/cards/246951",
    "name": "Doctor Who Blast From The Past",
    "shopName": "Magic Cafe",
@@ -193,7 +193,7 @@
    "shopUrl": "https://magiccafe.eu/product/universes-beyond-doctor-who-blast-from-the-past-commander-deck/"
   },
   "doctor-who-masters-of-evil": {
-   "ctPrice": 404.73,
+   "ctPrice": 449.58,
    "ctUrl": "https://www.cardtrader.com/en/cards/246950",
    "name": "Doctor Who – Masters of Evil",
    "shopName": "Magic Cafe",
@@ -201,7 +201,7 @@
    "shopUrl": "https://magiccafe.eu/product/universes-beyond-doctor-who-masters-of-evil-commander-deck/"
   },
   "doctor-who-paradox-power": {
-   "ctPrice": 180.81,
+   "ctPrice": 203.86,
    "ctUrl": "https://www.cardtrader.com/en/cards/246953",
    "name": "Doctor Who Paradox Power",
    "shopName": "Magic Cafe",
@@ -273,7 +273,7 @@
    "shopUrl": null
   },
   "duskmourn-house-of-horror-miracle-worker": {
-   "ctPrice": 404.73,
+   "ctPrice": 424.39,
    "ctUrl": "https://www.cardtrader.com/en/cards/299807",
    "name": "Duskmourn House of Horror Miracle Worker",
    "shopName": null,
@@ -305,7 +305,7 @@
    "shopUrl": "https://wilczek.poznan.pl/magic-the-gathering-edge-of-eternieties-commander-deck-set.html"
   },
   "edge-of-eternities-world-shaper": {
-   "ctPrice": 311.13,
+   "ctPrice": 315.46,
    "ctUrl": "https://www.cardtrader.com/en/cards/322694",
    "name": "Edge of Eternities “World Shaper”",
    "shopName": "Time4Magic",
@@ -425,7 +425,7 @@
    "shopUrl": "https://frostmagic.pl/pl/products/final-fantasy-counter-blitz-commander-deck"
   },
   "final-fantasy-counter-blitz-collector-deck": {
-   "ctPrice": 603.14,
+   "ctPrice": 583.62,
    "ctUrl": "https://www.cardtrader.com/en/cards/322104",
    "name": "FINAL FANTASY – \"Counter Blitz",
    "shopName": null,
@@ -433,7 +433,7 @@
    "shopUrl": null
   },
   "final-fantasy-limit-break": {
-   "ctPrice": 248.36,
+   "ctPrice": 248.54,
    "ctUrl": "https://www.cardtrader.com/en/cards/322095",
    "name": "Final Fantasy Limit Break",
    "shopName": "Frost Magic",
@@ -449,7 +449,7 @@
    "shopUrl": null
   },
   "final-fantasy-revival-trance": {
-   "ctPrice": 180.81,
+   "ctPrice": 158.47,
    "ctUrl": "https://www.cardtrader.com/en/cards/322101",
    "name": "Final Fantasy Revival Trance",
    "shopName": "Pan Mysza",
@@ -465,7 +465,7 @@
    "shopUrl": null
   },
   "final-fantasy-scions-spellcraft": {
-   "ctPrice": 270.65,
+   "ctPrice": 270.7,
    "ctUrl": "https://www.cardtrader.com/en/cards/322100",
    "name": "Final Fantasy Scions & Spellcraft",
    "shopName": "XJoy",
@@ -489,7 +489,7 @@
    "shopUrl": "https://www.xjoy.pl/final-fantasy/23122-mtg-final-fantasy-commander-deck-display-4-decks.html"
   },
   "foundations-starter-calling-all-angels": {
-   "ctPrice": 220.93,
+   "ctPrice": 221.37,
    "ctUrl": "https://www.cardtrader.com/en/cards/389398",
    "name": "Foundations Starter – Calling All Angels",
    "shopName": "Magic Cafe",
@@ -497,7 +497,7 @@
    "shopUrl": "https://magiccafe.eu/product/foundations-calling-all-angels-commander-deck/"
   },
   "foundations-starter-keen-engineering": {
-   "ctPrice": 157.93,
+   "ctPrice": 158.2,
    "ctUrl": "https://www.cardtrader.com/en/cards/389399",
    "name": "Foundations Starter – Keen Engineering",
    "shopName": null,
@@ -505,7 +505,7 @@
    "shopUrl": null
   },
   "foundations-starter-reign-of-dragons": {
-   "ctPrice": 252.11,
+   "ctPrice": 252.56,
    "ctUrl": "https://www.cardtrader.com/en/cards/389401",
    "name": "Foundations Starter – Reign of Dragons",
    "shopName": null,
@@ -513,7 +513,7 @@
    "shopUrl": null
   },
   "foundations-starter-tramplesaurus-rex": {
-   "ctPrice": 321.27,
+   "ctPrice": 360.41,
    "ctUrl": "https://www.cardtrader.com/en/cards/389402",
    "name": "Foundations Starter – Tramplesaurus Rex",
    "shopName": null,
@@ -521,7 +521,7 @@
    "shopUrl": null
   },
   "foundations-starter-wretched-ranks": {
-   "ctPrice": 176.65,
+   "ctPrice": 177.01,
    "ctUrl": "https://www.cardtrader.com/en/cards/389400",
    "name": "Foundations Starter – Wretched Ranks",
    "shopName": null,
@@ -617,7 +617,7 @@
    "shopUrl": null
   },
   "kaldheim-elven-empire": {
-   "ctPrice": 896.0,
+   "ctPrice": 894.08,
    "ctUrl": "https://www.cardtrader.com/en/cards/151469",
    "name": "Kaldheim Elven Empire",
    "shopName": null,
@@ -641,7 +641,7 @@
    "shopUrl": "https://magiccafe.eu/product/kaldheim-commander-deck-phantom-premonition/"
   },
   "kamigawa-neon-dynasty-buckle-up": {
-   "ctPrice": 270.88,
+   "ctPrice": 300.68,
    "ctUrl": "https://www.cardtrader.com/en/cards/202622",
    "name": "Kamigawa Neon Dynasty | \"Buckle Up",
    "shopName": null,
@@ -873,7 +873,7 @@
    "shopUrl": null
   },
   "masters-enduring-enchantments": {
-   "ctPrice": 494.26,
+   "ctPrice": 737.62,
    "ctUrl": "https://www.cardtrader.com/en/cards/238391",
    "name": "Masters – Enduring Enchantments",
    "shopName": "Magic Cafe",
@@ -953,7 +953,7 @@
    "shopUrl": "https://magiccafe.eu/product/modern-horizons-3-commander-deck-graveyard-overdrive/"
   },
   "modern-horizons-3-graveyard-overdrive-collector-deck": {
-   "ctPrice": 583.62,
+   "ctPrice": 538.76,
    "ctUrl": "https://www.cardtrader.com/en/cards/279378",
    "name": "Modern Horizons 3 |\"Graveyard Overdrive",
    "shopName": null,
@@ -969,7 +969,7 @@
    "shopUrl": "https://magiccafe.eu/product/modern-horizons-3-commander-deck-set-4/"
   },
   "modern-horizons-3-tricky-terrain": {
-   "ctPrice": 315.51,
+   "ctPrice": 318.37,
    "ctUrl": "https://www.cardtrader.com/en/cards/279381",
    "name": "Modern Horizons 3 |\"Tricky Terrain",
    "shopName": "Magic Cafe",
@@ -1009,7 +1009,7 @@
    "shopUrl": null
   },
   "murders-at-karlov-manor-revenant-recon": {
-   "ctPrice": 449.5,
+   "ctPrice": 360.19,
    "ctUrl": "https://www.cardtrader.com/en/cards/270489",
    "name": "Murders at Karlov Manor Revenant Recon",
    "shopName": null,
@@ -1201,7 +1201,7 @@
    "shopUrl": "https://panmysza.pl/pl/p/MtG-Star-Trek-Klingon-Fury-Collectors-Edition-Commander-Deck/13003"
   },
   "star-trek-landing-party": {
-   "ctPrice": 230.22,
+   "ctPrice": 228.84,
    "ctUrl": "https://www.cardtrader.com/en/cards/400889",
    "name": "Star Trek Landing Party",
    "shopName": "Wilczek",
@@ -1225,7 +1225,7 @@
    "shopUrl": "https://mrpuggy.pl/pl/p/Magic-The-Gathering-Star-Trek-Commander-Decks-Set/14254"
   },
   "star-trek-we-are-the-borg": {
-   "ctPrice": 293.26,
+   "ctPrice": 293.22,
    "ctUrl": "https://www.cardtrader.com/en/cards/400891",
    "name": "Star Trek We Are the Borg",
    "shopName": "Frost Magic",
@@ -1257,7 +1257,7 @@
    "shopUrl": null
   },
   "streets-of-new-capenna-maestros-massacre": {
-   "ctPrice": 449.63,
+   "ctPrice": 454.99,
    "ctUrl": "https://www.cardtrader.com/en/cards/208725",
    "name": "Streets of New Capenna Maestros Massacre",
    "shopName": null,
@@ -1265,7 +1265,7 @@
    "shopUrl": null
   },
   "streets-of-new-capenna-obscura-operation": {
-   "ctPrice": 398.47,
+   "ctPrice": 411.43,
    "ctUrl": "https://www.cardtrader.com/en/cards/208726",
    "name": "Streets of New Capenna Obscura Operation",
    "shopName": "Magic Cafe",
@@ -1385,7 +1385,7 @@
    "shopUrl": "https://magiccafe.eu/product/tarkir-dragonstorm-commander-deck-temur-roar/"
   },
   "teenage-mutant-ninja-turtles-turtle-power": {
-   "ctPrice": 178.57,
+   "ctPrice": 180.76,
    "ctUrl": "https://www.cardtrader.com/en/cards/354096",
    "name": "Teenage Mutant Ninja Turtles – Turtle Power!",
    "shopName": "Pan Mysza",
@@ -1433,7 +1433,7 @@
    "shopUrl": "https://magiccafe.eu/product/the-lord-of-the-rings-tales-of-middle-earth-commander-deck-food-and-fellowship/"
   },
   "the-lord-of-the-rings-tales-of-middle-earth-riders-of-ro": {
-   "ctPrice": 351.21,
+   "ctPrice": 346.87,
    "ctUrl": "https://www.cardtrader.com/en/cards/246483",
    "name": "The Lord of the Rings Tales of Middle-earth Riders of Rohan",
    "shopName": "Magic Cafe",
@@ -1489,7 +1489,7 @@
    "shopUrl": null
   },
   "the-lost-caverns-of-ixalan-veloci-ramp-tor": {
-   "ctPrice": 887.33,
+   "ctPrice": 1189.75,
    "ctUrl": "https://www.cardtrader.com/en/cards/261731",
    "name": "The Lost Caverns of Ixalan Veloci-ramp-tor",
    "shopName": null,

@@ -1,90 +1,5 @@
 [
  {
-  "at": "2026-11-17T09:17:54Z",
-  "cheapest": true,
-  "deck": "Phyrexia – All Will Be One Corrupting Influence",
-  "group": "cardtrader-231930",
-  "id": "cardtrader-231930",
-  "inStock": 0,
-  "kind": "cheapest",
-  "price": 663.45,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/231930"
- },
- {
-  "at": "2026-11-17T09:17:54Z",
-  "best": {
-   "price": 236.99,
-   "shop": "magiccafe"
-  },
-  "cheapest": true,
-  "deck": "Fallout Scrappy Survivors",
-  "group": "cardstore-28767",
-  "id": "cardtrader-265026",
-  "inStock": 4,
-  "kind": "price",
-  "old": 200.88,
-  "price": 196.59,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/265026"
- },
- {
-  "at": "2026-11-17T09:17:54Z",
-  "best": {
-   "price": 600.0,
-   "shop": "panmysza"
-  },
-  "cheapest": true,
-  "deck": "Star Trek Federation Fleet",
-  "group": "cardtrader-400892",
-  "id": "cardtrader-400892",
-  "inStock": 2,
-  "kind": "price",
-  "old": 569.05,
-  "price": 526.99,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400892"
- },
- {
-  "at": "2026-11-17T09:17:54Z",
-  "best": {
-   "price": 600.0,
-   "shop": "panmysza"
-  },
-  "cheapest": true,
-  "deck": "Star Trek Landing Party",
-  "group": "cardtrader-400893",
-  "id": "cardtrader-400893",
-  "inStock": 2,
-  "kind": "price",
-  "old": 593.56,
-  "price": 577.65,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400893"
- },
- {
-  "at": "2026-11-17T09:17:54Z",
-  "best": {
-   "price": 600.0,
-   "shop": "panmysza"
-  },
-  "cheapest": true,
-  "deck": "Star Trek Klingon Fury",
-  "group": "cardtrader-400894",
-  "id": "cardtrader-400894",
-  "inStock": 2,
-  "kind": "price",
-  "old": 569.05,
-  "price": 438.89,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400894"
- },
- {
   "at": "2026-11-17T14:17:27Z",
   "best": {
    "price": 585.99,
@@ -6599,5 +6514,66 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/246483"
+ },
+ {
+  "at": "2026-12-17T09:18:20Z",
+  "best": {
+   "price": 168.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Final Fantasy Revival Trance",
+  "group": "cardstore-29972",
+  "id": "cardtrader-322101",
+  "inStock": 7,
+  "kind": "cheapest",
+  "price": 158.47,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322101"
+ },
+ {
+  "at": "2026-12-17T09:18:20Z",
+  "cheapest": true,
+  "deck": "Anthology 2 – Breed Lethality",
+  "group": "cardtrader-48685",
+  "id": "cardtrader-48685",
+  "inStock": 0,
+  "kind": "cheapest",
+  "price": 896.4,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/48685"
+ },
+ {
+  "at": "2026-12-17T09:18:20Z",
+  "best": {
+   "price": 585.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Masters – Enduring Enchantments",
+  "group": "cardtrader-238391",
+  "id": "cardtrader-238391",
+  "inStock": 1,
+  "kind": "notcheapest",
+  "price": 737.62,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/238391"
+ },
+ {
+  "at": "2026-12-17T09:18:20Z",
+  "cheapest": true,
+  "deck": "Modern Horizons 3 |\"Graveyard Overdrive",
+  "group": "cardtrader-279378",
+  "id": "cardtrader-279378",
+  "inStock": 0,
+  "kind": "price",
+  "old": 555.74,
+  "price": 538.76,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/279378"
  }
 ]
