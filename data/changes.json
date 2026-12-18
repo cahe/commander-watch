@@ -1,108 +1,5 @@
 [
  {
-  "at": "2026-11-18T09:17:28Z",
-  "best": {
-   "price": 329.99,
-   "shop": "magiccafe"
-  },
-  "cheapest": false,
-  "deck": "The Lord of the Rings Tales of Middle-earth Riders of Rohan",
-  "group": "cardtrader-246483",
-  "id": "cardtrader-246483",
-  "inStock": 1,
-  "kind": "notcheapest",
-  "price": 346.18,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/246483"
- },
- {
-  "at": "2026-11-18T09:17:28Z",
-  "cheapest": true,
-  "deck": "Murders at Karlov Manor Deadly Disguise",
-  "group": "cardtrader-270487",
-  "id": "cardtrader-270487",
-  "inStock": 0,
-  "kind": "price",
-  "old": 393.66,
-  "price": 377.0,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/270487"
- },
- {
-  "at": "2026-11-18T09:17:28Z",
-  "best": {
-   "price": 600.0,
-   "shop": "panmysza"
-  },
-  "cheapest": true,
-  "deck": "Star Trek Federation Fleet",
-  "group": "cardtrader-400892",
-  "id": "cardtrader-400892",
-  "inStock": 2,
-  "kind": "price",
-  "old": 526.99,
-  "price": 443.09,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400892"
- },
- {
-  "at": "2026-11-18T09:17:28Z",
-  "best": {
-   "price": 600.0,
-   "shop": "panmysza"
-  },
-  "cheapest": true,
-  "deck": "Star Trek Landing Party",
-  "group": "cardtrader-400893",
-  "id": "cardtrader-400893",
-  "inStock": 2,
-  "kind": "price",
-  "old": 577.65,
-  "price": 509.14,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400893"
- },
- {
-  "at": "2026-11-18T09:17:28Z",
-  "best": {
-   "price": 600.0,
-   "shop": "panmysza"
-  },
-  "cheapest": true,
-  "deck": "Star Trek Klingon Fury",
-  "group": "cardtrader-400894",
-  "id": "cardtrader-400894",
-  "inStock": 2,
-  "kind": "price",
-  "old": 438.89,
-  "price": 421.08,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400894"
- },
- {
-  "at": "2026-11-18T09:17:28Z",
-  "best": {
-   "price": 600.0,
-   "shop": "panmysza"
-  },
-  "cheapest": true,
-  "deck": "Star Trek We Are The Borg",
-  "group": "cardtrader-400895",
-  "id": "cardtrader-400895",
-  "inStock": 2,
-  "kind": "price",
-  "old": 596.93,
-  "price": 575.19,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400895"
- },
- {
   "at": "2026-11-18T11:17:26Z",
   "best": {
    "price": 600.0,
@@ -6557,5 +6454,71 @@
   "shop": "dragoneye",
   "status": "out_of_stock",
   "url": "https://dragoneye.pl/magic-the-gathering-modern-horizons-3-commander-deck-creative-energy-p-7791.html"
+ },
+ {
+  "at": "2026-12-18T09:18:09Z",
+  "best": {
+   "price": 585.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "Masters – Enduring Enchantments",
+  "group": "cardtrader-238391",
+  "id": "cardtrader-238391",
+  "inStock": 1,
+  "kind": "cheapest",
+  "price": 492.35,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/238391"
+ },
+ {
+  "at": "2026-12-18T09:18:09Z",
+  "best": {
+   "price": 174.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Doctor Who Blast From The Past",
+  "group": "cardtrader-246951",
+  "id": "cardtrader-246951",
+  "inStock": 2,
+  "kind": "notcheapest",
+  "price": 180.29,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/246951"
+ },
+ {
+  "at": "2026-12-18T09:18:09Z",
+  "cheapest": true,
+  "deck": "Modern Horizons 3 |\"Graveyard Overdrive",
+  "group": "cardtrader-279378",
+  "id": "cardtrader-279378",
+  "inStock": 0,
+  "kind": "price",
+  "old": 538.76,
+  "price": 514.6,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/279378"
+ },
+ {
+  "at": "2026-12-18T09:18:09Z",
+  "best": {
+   "price": 199.9,
+   "shop": "dragoneye"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Wakanda Forever",
+  "group": "cardstore-31273",
+  "id": "cardtrader-370630",
+  "inStock": 6,
+  "kind": "price",
+  "old": 158.64,
+  "price": 153.89,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370630"
  }
 ]
