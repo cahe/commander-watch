@@ -38,15 +38,15 @@
    "maxId": 18320
   },
   "wilczek": {
-   "failStreak": 574,
+   "failStreak": 575,
    "maxId": 15690,
    "pausedUntil": "2026-12-18T09:18:20Z"
   },
   "xjoy": {
-   "failStreak": 2,
+   "failStreak": 3,
    "maxId": 27109,
-   "pausedUntil": "2026-12-18T07:18:14Z",
-   "skip": 1
+   "pausedUntil": "2026-12-18T10:18:47Z",
+   "skip": 2
   }
  }
 }
