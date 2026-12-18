@@ -6335,5 +6335,21 @@
   "shop": "time4magic",
   "status": "out_of_stock",
   "url": "https://time4magic.pl/pl/p/Starter-Commander-Deck-First-Flight/455"
+ },
+ {
+  "at": "2026-12-18T23:18:09Z",
+  "best": {
+   "price": 239.99,
+   "shop": "wilczek"
+  },
+  "deck": "Star Trek Landing Party",
+  "group": "cardstore-31903",
+  "id": "frostmagic-commander-star-trek-landing-party-commander-deck",
+  "inStock": 6,
+  "kind": "soldout",
+  "price": 289,
+  "shop": "frostmagic",
+  "status": "out_of_stock",
+  "url": "https://frostmagic.pl/pl/products/commander-star-trek-landing-party-commander-deck"
  }
 ]

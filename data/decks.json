@@ -4323,8 +4323,8 @@
  },
  {
   "baseline": false,
-  "change": "listed",
-  "changedAt": "2026-11-25T19:17:34Z",
+  "change": "sold out",
+  "changedAt": "2026-12-18T23:18:09Z",
   "deck": "star-trek-landing-party",
   "firstSeen": "2026-11-25T19:17:34Z",
   "group": "cardstore-31903",
@@ -4334,7 +4334,7 @@
   "pid": null,
   "price": 289,
   "shop": "frostmagic",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://frostmagic.pl/pl/products/commander-star-trek-landing-party-commander-deck"
  },
  {
