@@ -584,8 +584,8 @@
  {
   "baseline": true,
   "box": "data/boxes/151469.webp",
-  "change": "price 890.97 → 888.69 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 888.69 → 890.29 zł",
+  "changedAt": "2026-12-18T19:18:27Z",
   "cheapest": true,
   "deck": "kaldheim-elven-empire",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -596,9 +596,9 @@
   "lowLogged": 664.17,
   "name": "Commander: Kaldheim: \"Elven Empire\" Deck",
   "pid": 151469,
-  "price": 888.69,
+  "price": 890.29,
   "recent": [
-   888.69
+   890.29
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -927,8 +927,8 @@
  {
   "baseline": true,
   "box": "data/boxes/202622.webp",
-  "change": "price 299.51 → 269.62 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 269.62 → 299.28 zł",
+  "changedAt": "2026-12-18T19:18:27Z",
   "cheapest": true,
   "deck": "kamigawa-neon-dynasty-buckle-up",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -939,9 +939,9 @@
   "lowLogged": 265.23,
   "name": "Commander: Kamigawa Neon Dynasty | \"Buckle Up\" Deck",
   "pid": 202622,
-  "price": 269.62,
+  "price": 299.28,
   "recent": [
-   269.62
+   299.28
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2174,8 +2174,8 @@
  {
   "baseline": true,
   "box": "data/boxes/270490.webp",
-  "change": "price 622.12 → 536.40 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 536.40 → 621.65 zł",
+  "changedAt": "2026-12-18T19:18:27Z",
   "cheapest": false,
   "deck": "murders-at-karlov-manor-blame-game",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2185,9 +2185,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/270490/show_commander-murders-at-karlov-manor-blame-game-commander-deck-commander-murders-at-karlov-manor.jpg",
   "name": "Commander: Murders at Karlov Manor | \"Blame Game\" Commander Deck",
   "pid": 270490,
-  "price": 536.4,
+  "price": 621.65,
   "recent": [
-   536.4
+   621.65
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3107,8 +3107,8 @@
  {
   "baseline": true,
   "box": "data/boxes/354096.webp",
-  "change": "price 180.29 → 179.93 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 179.93 → 180.15 zł",
+  "changedAt": "2026-12-18T19:18:27Z",
   "cheapest": false,
   "deck": "teenage-mutant-ninja-turtles-turtle-power",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3118,9 +3118,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/354096/show_teenage-mutant-ninja-turtles-turtle-power-commander-deck-commander-teenage-mutant-ninja-turtles.jpg",
   "name": "Teenage Mutant Ninja Turtles: \"Turtle Power!\" Commander Deck",
   "pid": 354096,
-  "price": 179.93,
+  "price": 180.15,
   "recent": [
-   179.93
+   180.15
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3426,8 +3426,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389398.webp",
-  "change": "price 270.76 → 270.33 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 270.33 → 270.56 zł",
+  "changedAt": "2026-12-18T19:18:27Z",
   "cheapest": true,
   "deck": "foundations-starter-calling-all-angels",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3438,9 +3438,9 @@
   "lowLogged": 172.21,
   "name": "Foundations: \"Calling All Angels\" Commander Deck",
   "pid": 389398,
-  "price": 270.33,
+  "price": 270.56,
   "recent": [
-   270.33
+   270.56
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3472,8 +3472,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389400.webp",
-  "change": "price 210.73 → 210.39 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 210.39 → 210.57 zł",
+  "changedAt": "2026-12-18T19:18:27Z",
   "cheapest": true,
   "deck": "foundations-starter-wretched-ranks",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3484,9 +3484,9 @@
   "lowLogged": 146.74,
   "name": "Foundations: \"Wretched Ranks\" Commander Deck",
   "pid": 389400,
-  "price": 210.39,
+  "price": 210.57,
   "recent": [
-   210.39
+   210.57
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3495,8 +3495,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389401.webp",
-  "change": "price 270.76 → 270.33 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 270.33 → 270.56 zł",
+  "changedAt": "2026-12-18T19:18:27Z",
   "cheapest": true,
   "deck": "foundations-starter-reign-of-dragons",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3507,9 +3507,9 @@
   "lowLogged": 190.73,
   "name": "Foundations: \"Reign of Dragons\" Commander Deck",
   "pid": 389401,
-  "price": 270.33,
+  "price": 270.56,
   "recent": [
-   270.33
+   270.56
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3518,8 +3518,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389402.webp",
-  "change": "price 389.63 → 389.11 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 389.11 → 389.33 zł",
+  "changedAt": "2026-12-18T19:18:27Z",
   "cheapest": true,
   "deck": "foundations-starter-tramplesaurus-rex",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3530,9 +3530,9 @@
   "lowLogged": 190.68,
   "name": "Foundations: \"Tramplesaurus Rex\" Commander Deck",
   "pid": 389402,
-  "price": 389.11,
+  "price": 389.33,
   "recent": [
-   389.11
+   389.33
   ],
   "shop": "cardtrader",
   "status": "in_stock",
