@@ -1,5 +1,5 @@
 {
- "heartbeat": "2026-12-10",
+ "heartbeat": "2026-12-18",
  "shops": {
   "cardstore": {
    "failStreak": 0,
@@ -14,10 +14,8 @@
    "maxId": 13580
   },
   "frostmagic": {
-   "failStreak": 3,
-   "maxId": 0,
-   "pausedUntil": "2026-12-18T00:18:28Z",
-   "skip": 1
+   "failStreak": 0,
+   "maxId": 0
   },
   "magiccafe": {
    "failStreak": 0,
@@ -40,15 +38,13 @@
    "maxId": 18320
   },
   "wilczek": {
-   "failStreak": 567,
+   "failStreak": 568,
    "maxId": 15690,
    "pausedUntil": "2026-12-18T09:18:20Z"
   },
   "xjoy": {
-   "failStreak": 3,
-   "maxId": 27109,
-   "pausedUntil": "2026-12-18T00:18:28Z",
-   "skip": 1
+   "failStreak": 0,
+   "maxId": 27109
   }
  }
 }
