@@ -18,8 +18,10 @@
    "maxId": 0
   },
   "magiccafe": {
-   "failStreak": 0,
-   "maxId": 29308
+   "failStreak": 1,
+   "maxId": 29308,
+   "pausedUntil": "2026-12-18T14:18:05Z",
+   "skip": 1
   },
   "mrpuggy": {
    "failStreak": 0,
@@ -38,7 +40,7 @@
    "maxId": 18320
   },
   "wilczek": {
-   "failStreak": 579,
+   "failStreak": 580,
    "maxId": 15690,
    "pausedUntil": "2026-12-19T09:18:09Z",
    "skip": 23
