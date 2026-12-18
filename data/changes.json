@@ -1,23 +1,5 @@
 [
  {
-  "at": "2026-11-18T16:17:27Z",
-  "best": {
-   "price": 200.0,
-   "shop": "wargamer"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – Klingon Fury",
-  "group": "cardstore-31904",
-  "id": "time4magic-995",
-  "inStock": 5,
-  "kind": "price",
-  "old": 219.0,
-  "price": 199.0,
-  "shop": "time4magic",
-  "status": "in_stock",
-  "url": "https://time4magic.pl/mtg-star-trek-klingon-fury-commander-deck"
- },
- {
   "at": "2026-11-19T09:18:13Z",
   "best": {
    "price": 239.0,
@@ -6337,5 +6319,21 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/322693"
+ },
+ {
+  "at": "2026-12-18T16:18:19Z",
+  "best": {
+   "price": 219.99,
+   "shop": "magiccafe"
+  },
+  "deck": "Evergreen – Starter Commadner – First Flight",
+  "group": "cardtrader-224262",
+  "id": "time4magic-455",
+  "inStock": 1,
+  "kind": "soldout",
+  "price": 169.0,
+  "shop": "time4magic",
+  "status": "out_of_stock",
+  "url": "https://time4magic.pl/pl/p/Starter-Commander-Deck-First-Flight/455"
  }
 ]

@@ -8705,6 +8705,8 @@
  },
  {
   "baseline": true,
+  "change": "sold out",
+  "changedAt": "2026-12-18T16:18:19Z",
   "deck": "evergreen-starter-commadner-first-flight",
   "firstSeen": "2026-09-29T21:30:00Z",
   "group": "cardtrader-224262",
@@ -8714,7 +8716,7 @@
   "pid": 455,
   "price": 169.0,
   "shop": "time4magic",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://time4magic.pl/pl/p/Starter-Commander-Deck-First-Flight/455"
  },
  {
