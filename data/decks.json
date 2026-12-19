@@ -1357,8 +1357,8 @@
  {
   "baseline": true,
   "box": "data/boxes/224264.webp",
-  "change": "price 220.92 → 220.75 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 220.75 → 202.96 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": false,
   "deck": "evergreen-starter-commadner-chaos-incarnate",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1368,9 +1368,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/224264/show_starter-commander-decks-chaos-incarnate-commander-deck-starter-commander-decks.jpg",
   "name": "Starter Commander Decks | \"Chaos Incarnate\" Commander Deck",
   "pid": 224264,
-  "price": 220.75,
+  "price": 202.96,
   "recent": [
-   220.75
+   202.96
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1786,8 +1786,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246483.webp",
-  "change": "price 349.85 → 349.58 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 349.58 → 349.27 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "the-lord-of-the-rings-tales-of-middle-earth-riders-of-ro",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -1798,9 +1798,9 @@
   "lowLogged": 351.21,
   "name": "Commander: The Lord of the Rings | \"Riders Of Rohan\" Commander Deck",
   "pid": 246483,
-  "price": 349.58,
+  "price": 349.27,
   "recent": [
-   349.58
+   349.27
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1831,20 +1831,21 @@
  {
   "baseline": true,
   "box": "data/boxes/246951.webp",
-  "change": "price 180.29 → 180.15 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
-  "cheapest": false,
+  "change": "price 180.15 → 157.74 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
+  "cheapest": true,
   "deck": "doctor-who-blast-from-the-past",
   "firstSeen": "2026-10-01T10:09:12Z",
   "group": "cardtrader-246951",
   "groupName": "Doctor Who Blast From The Past",
   "id": "cardtrader-246951",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/246951/show_universes-beyond-doctor-who-blast-from-the-past-commander-deck-universes-beyond-doctor-who.jpg",
+  "lowLogged": 157.74,
   "name": "Universes Beyond: Doctor Who | \"Blast from the Past\" Commander Deck",
   "pid": 246951,
-  "price": 180.15,
+  "price": 157.74,
   "recent": [
-   180.15
+   157.74
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1876,8 +1877,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246953.webp",
-  "change": "price 203.07 → 202.92 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 202.92 → 179.97 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": false,
   "deck": "doctor-who-paradox-power",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1887,9 +1888,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/246953/show_universes-beyond-doctor-who-paradox-power-commander-deck-universes-beyond-doctor-who.jpg",
   "name": "Universes Beyond: Doctor Who | \"Paradox Power\" Commander Deck",
   "pid": 246953,
-  "price": 202.92,
+  "price": 179.97,
   "recent": [
-   202.92
+   179.97
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2036,8 +2037,8 @@
  {
   "baseline": true,
   "box": "data/boxes/265026.webp",
-  "change": "price 200.45 → 200.29 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 200.29 → 200.69 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "fallout-scrappy-survivors",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -2048,9 +2049,9 @@
   "lowLogged": 196.59,
   "name": "Fallout | \"Scrappy Survivors\" Commander Deck",
   "pid": 265026,
-  "price": 200.29,
+  "price": 200.69,
   "recent": [
-   200.29
+   200.69
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2630,8 +2631,8 @@
  {
   "baseline": true,
   "box": "data/boxes/299808.webp",
-  "change": "price 314.24 → 314.00 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 314.00 → 300.80 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "duskmourn-house-of-horror-death-toll",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2639,12 +2640,12 @@
   "groupName": "Duskmourn House of Horror Death Toll",
   "id": "cardtrader-299808",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/299808/show_commander-duskmourn-house-of-horror-death-toll-commander-deck-commander-duskmourn-house-of-horror.jpg",
-  "lowLogged": 308.88,
+  "lowLogged": 300.8,
   "name": "Commander: Duskmourn: House of Horror | \"Death Toll\" Commander Deck",
   "pid": 299808,
-  "price": 314.0,
+  "price": 300.8,
   "recent": [
-   314.0
+   300.8
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2676,8 +2677,8 @@
  {
   "baseline": true,
   "box": "data/boxes/314238.webp",
-  "change": "price 133.47 → 133.37 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 133.37 → 133.41 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "aetherdrift-living-energy",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2688,9 +2689,9 @@
   "lowLogged": 126.04,
   "name": "Commander: Aetherdrift | \"Living Energy\" Commander Deck",
   "pid": 314238,
-  "price": 133.37,
+  "price": 133.41,
   "recent": [
-   133.37
+   133.41
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2902,8 +2903,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322529.webp",
-  "change": "price 438.94 → 438.61 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 438.61 → 438.65 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "tarkir-dragonstorm-temur-roar",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2914,9 +2915,9 @@
   "lowLogged": 427.08,
   "name": "Commander: Tarkir Dragonstorm | \"Temur Roar\" Commander Deck",
   "pid": 322529,
-  "price": 438.61,
+  "price": 438.65,
   "recent": [
-   438.61
+   438.65
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3017,8 +3018,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322693.webp",
-  "change": "price 202.89 → 202.74 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 202.74 → 202.92 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "edge-of-eternities-counter-intelligence",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3029,9 +3030,9 @@
   "lowLogged": 202.89,
   "name": "Edge of Eternities: \"Counter Intelligence\" Commander Deck",
   "pid": 322693,
-  "price": 202.74,
+  "price": 202.92,
   "recent": [
-   202.74
+   202.92
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3107,8 +3108,8 @@
  {
   "baseline": true,
   "box": "data/boxes/354096.webp",
-  "change": "price 180.15 → 179.93 zł",
-  "changedAt": "2026-12-19T14:17:35Z",
+  "change": "price 179.93 → 180.15 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": false,
   "deck": "teenage-mutant-ninja-turtles-turtle-power",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3118,9 +3119,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/354096/show_teenage-mutant-ninja-turtles-turtle-power-commander-deck-commander-teenage-mutant-ninja-turtles.jpg",
   "name": "Teenage Mutant Ninja Turtles: \"Turtle Power!\" Commander Deck",
   "pid": 354096,
-  "price": 179.93,
+  "price": 180.15,
   "recent": [
-   179.93
+   180.15
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3175,8 +3176,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370597.webp",
-  "change": "price 292.04 → 291.81 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 291.81 → 305.20 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "secrets-of-strixhaven-witherbloom-pestilence",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3187,9 +3188,9 @@
   "lowLogged": 207.07,
   "name": "Commander: Secrets of Strixhaven | \"Witherbloom Pestilence\" Commander Deck",
   "pid": 370597,
-  "price": 291.81,
+  "price": 305.2,
   "recent": [
-   291.81
+   305.2
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3426,8 +3427,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389398.webp",
-  "change": "price 270.56 → 270.33 zł",
-  "changedAt": "2026-12-19T14:17:35Z",
+  "change": "price 270.33 → 220.79 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "foundations-starter-calling-all-angels",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3438,9 +3439,9 @@
   "lowLogged": 172.21,
   "name": "Foundations: \"Calling All Angels\" Commander Deck",
   "pid": 389398,
-  "price": 270.33,
+  "price": 220.79,
   "recent": [
-   270.33
+   220.79
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3472,8 +3473,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389400.webp",
-  "change": "price 210.57 → 210.39 zł",
-  "changedAt": "2026-12-19T14:17:35Z",
+  "change": "price 210.39 → 176.55 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "foundations-starter-wretched-ranks",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3484,9 +3485,9 @@
   "lowLogged": 146.74,
   "name": "Foundations: \"Wretched Ranks\" Commander Deck",
   "pid": 389400,
-  "price": 210.39,
+  "price": 176.55,
   "recent": [
-   210.39
+   176.55
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3495,8 +3496,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389401.webp",
-  "change": "price 270.56 → 270.33 zł",
-  "changedAt": "2026-12-19T14:17:35Z",
+  "change": "price 270.33 → 251.92 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "foundations-starter-reign-of-dragons",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3507,9 +3508,9 @@
   "lowLogged": 190.73,
   "name": "Foundations: \"Reign of Dragons\" Commander Deck",
   "pid": 389401,
-  "price": 270.33,
+  "price": 251.92,
   "recent": [
-   270.33
+   251.92
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3541,8 +3542,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389403.webp",
-  "change": "price 194.17 → 194.02 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 194.02 → 194.07 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "reality-fracture-multiverse-reforged",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3553,9 +3554,9 @@
   "lowLogged": 194.0,
   "name": "Reality Fracture Commander Deck",
   "pid": 389403,
-  "price": 194.02,
+  "price": 194.07,
   "recent": [
-   194.02
+   194.07
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3587,8 +3588,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400889.webp",
-  "change": "price 227.95 → 227.78 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 227.78 → 227.73 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "star-trek-landing-party",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3599,9 +3600,9 @@
   "lowLogged": 199.19,
   "name": "Star Trek | \"Landing Party\" Commander Deck",
   "pid": 400889,
-  "price": 227.78,
+  "price": 227.73,
   "recent": [
-   227.78
+   227.73
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3610,8 +3611,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400890.webp",
-  "change": "price 126.39 → 126.29 zł",
-  "changedAt": "2026-12-18T14:18:09Z",
+  "change": "price 126.29 → 138.48 zł",
+  "changedAt": "2026-12-19T19:17:43Z",
   "cheapest": true,
   "deck": "star-trek-klingon-fury",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3622,9 +3623,9 @@
   "lowLogged": 126.72,
   "name": "Star Trek | \"Klingon Fury\" Commander Deck",
   "pid": 400890,
-  "price": 126.29,
+  "price": 138.48,
   "recent": [
-   126.29
+   138.48
   ],
   "shop": "cardtrader",
   "status": "in_stock",

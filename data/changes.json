@@ -6003,5 +6003,36 @@
   "shop": "frostmagic",
   "status": "out_of_stock",
   "url": "https://frostmagic.pl/pl/products/commander-star-trek-landing-party-commander-deck"
+ },
+ {
+  "at": "2026-12-19T19:17:43Z",
+  "best": {
+   "price": 174.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "Doctor Who Blast From The Past",
+  "group": "cardtrader-246951",
+  "id": "cardtrader-246951",
+  "inStock": 2,
+  "kind": "cheapest",
+  "price": 157.74,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/246951"
+ },
+ {
+  "at": "2026-12-19T19:17:43Z",
+  "cheapest": true,
+  "deck": "Duskmourn House of Horror Death Toll",
+  "group": "cardtrader-299808",
+  "id": "cardtrader-299808",
+  "inStock": 0,
+  "kind": "price",
+  "old": 308.88,
+  "price": 300.8,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/299808"
  }
 ]
