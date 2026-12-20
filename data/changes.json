@@ -1,22 +1,5 @@
 [
  {
-  "at": "2026-11-20T09:17:29Z",
-  "best": {
-   "price": 234.99,
-   "shop": "frostmagic"
-  },
-  "cheapest": true,
-  "deck": "Final Fantasy Limit Break",
-  "group": "cardstore-29973",
-  "id": "cardtrader-322095",
-  "inStock": 6,
-  "kind": "cheapest",
-  "price": 227.58,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/322095"
- },
- {
   "at": "2026-11-20T14:17:28Z",
   "best": {
    "price": 234.99,
