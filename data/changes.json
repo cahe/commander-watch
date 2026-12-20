@@ -1,39 +1,5 @@
 [
  {
-  "at": "2026-11-20T14:17:28Z",
-  "best": {
-   "price": 234.99,
-   "shop": "frostmagic"
-  },
-  "cheapest": false,
-  "deck": "Final Fantasy Limit Break",
-  "group": "cardstore-29973",
-  "id": "cardtrader-322095",
-  "inStock": 6,
-  "kind": "notcheapest",
-  "price": 239.82,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/322095"
- },
- {
-  "at": "2026-11-20T14:17:28Z",
-  "best": {
-   "price": 420.0,
-   "shop": "panmysza"
-  },
-  "cheapest": false,
-  "deck": "Star Trek Klingon Fury",
-  "group": "cardtrader-400894",
-  "id": "cardtrader-400894",
-  "inStock": 1,
-  "kind": "notcheapest",
-  "price": 421.71,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400894"
- },
- {
   "at": "2026-11-20T19:17:33Z",
   "best": {
    "price": 234.99,
@@ -5990,5 +5956,38 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/299808"
+ },
+ {
+  "at": "2026-12-20T14:17:29Z",
+  "best": {
+   "price": 339.99,
+   "shop": "magiccafe"
+  },
+  "deck": "Edge of Eternities “World Shaper”",
+  "group": "cardtrader-322694",
+  "id": "time4magic-493",
+  "inStock": 1,
+  "kind": "soldout",
+  "price": 199.0,
+  "shop": "time4magic",
+  "status": "out_of_stock",
+  "url": "https://time4magic.pl/pl/p/Edge-of-Eternities-Commander-Deck-World-Shaper/493"
+ },
+ {
+  "at": "2026-12-20T14:17:29Z",
+  "best": {
+   "price": 339.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": true,
+  "deck": "Edge of Eternities “World Shaper”",
+  "group": "cardtrader-322694",
+  "id": "cardtrader-322694",
+  "inStock": 1,
+  "kind": "cheapest",
+  "price": 336.1,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/322694"
  }
 ]
