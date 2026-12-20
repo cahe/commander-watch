@@ -14,48 +14,42 @@
    "maxId": 13580
   },
   "frostmagic": {
-   "failStreak": 2,
+   "failStreak": 3,
    "maxId": 0,
-   "pausedUntil": "2026-12-20T07:17:44Z",
-   "skip": 1
+   "pausedUntil": "2026-12-20T10:17:45Z",
+   "skip": 2
   },
   "magiccafe": {
    "failStreak": 0,
    "maxId": 29308
   },
   "mrpuggy": {
-   "failStreak": 2,
-   "maxId": 15662,
-   "pausedUntil": "2026-12-20T07:17:44Z",
-   "skip": 1
+   "failStreak": 0,
+   "maxId": 15662
   },
   "panmysza": {
-   "failStreak": 2,
-   "maxId": 13129,
-   "pausedUntil": "2026-12-20T07:17:44Z",
-   "skip": 1
+   "failStreak": 0,
+   "maxId": 13129
   },
   "time4magic": {
-   "failStreak": 2,
-   "maxId": 1057,
-   "pausedUntil": "2026-12-20T07:17:44Z",
-   "skip": 1
+   "failStreak": 0,
+   "maxId": 1057
   },
   "wargamer": {
    "failStreak": 0,
    "maxId": 18320
   },
   "wilczek": {
-   "failStreak": 623,
+   "failStreak": 624,
    "maxId": 15690,
    "pausedUntil": "2026-12-20T09:17:34Z",
    "skip": 23
   },
   "xjoy": {
-   "failStreak": 2,
+   "failStreak": 3,
    "maxId": 27109,
-   "pausedUntil": "2026-12-20T07:17:44Z",
-   "skip": 1
+   "pausedUntil": "2026-12-20T10:17:45Z",
+   "skip": 2
   }
  }
 }
