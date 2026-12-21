@@ -5878,5 +5878,38 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/279473"
+ },
+ {
+  "at": "2026-12-21T23:14:39Z",
+  "best": {
+   "price": 209.99,
+   "shop": "wilczek"
+  },
+  "deck": "Secrets of Strixhaven Quandrix Unlimited",
+  "group": "cardtrader-370599",
+  "id": "frostmagic-mtg-secrets-of-strixhaven-quandrix-unlimited-commander-deck",
+  "inStock": 3,
+  "kind": "soldout",
+  "price": 159,
+  "shop": "frostmagic",
+  "status": "out_of_stock",
+  "url": "https://frostmagic.pl/pl/products/mtg-secrets-of-strixhaven-quandrix-unlimited-commander-deck"
+ },
+ {
+  "at": "2026-12-21T23:14:39Z",
+  "best": {
+   "price": 209.99,
+   "shop": "wilczek"
+  },
+  "cheapest": true,
+  "deck": "Secrets of Strixhaven Quandrix Unlimited",
+  "group": "cardtrader-370599",
+  "id": "cardtrader-370599",
+  "inStock": 3,
+  "kind": "cheapest",
+  "price": 179.02,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370599"
  }
 ]
