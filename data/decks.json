@@ -1763,8 +1763,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246482.webp",
-  "change": "price 491.66 → 489.67 zł",
-  "changedAt": "2026-12-21T14:17:33Z",
+  "change": "price 489.67 → 489.71 zł",
+  "changedAt": "2026-12-21T19:17:52Z",
   "cheapest": true,
   "deck": "the-lord-of-the-rings-tales-of-middle-earth-the-hosts-of",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -1775,9 +1775,9 @@
   "lowLogged": 416.19,
   "name": "Commander: The Lord of the Rings | \"The Hosts Of Mordor\" Commander Deck",
   "pid": 246482,
-  "price": 489.67,
+  "price": 489.71,
   "recent": [
-   489.67
+   489.71
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3358,8 +3358,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370635.webp",
-  "change": "price 260.77 → 259.72 zł",
-  "changedAt": "2026-12-21T14:17:33Z",
+  "change": "price 259.72 → 304.01 zł",
+  "changedAt": "2026-12-21T19:17:52Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-avengers-assemble-collector-deck",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3370,9 +3370,9 @@
   "lowLogged": 260.26,
   "name": "Marvel Super Heroes | \"Avengers Assemble\" Commander Deck Collector's Edition",
   "pid": 370635,
-  "price": 259.72,
+  "price": 304.01,
   "recent": [
-   259.72
+   304.01
   ],
   "shop": "cardtrader",
   "status": "in_stock",
