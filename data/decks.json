@@ -5701,8 +5701,8 @@
  },
  {
   "baseline": true,
-  "change": "listed",
-  "changedAt": "2026-10-02T14:29:54Z",
+  "change": "sold out",
+  "changedAt": "2026-12-21T12:17:32Z",
   "deck": "doctor-who-set",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "magiccafe-17230",
@@ -5712,7 +5712,7 @@
   "pid": 17230,
   "price": 1075.99,
   "shop": "magiccafe",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://magiccafe.eu/product/universes-beyond-doctor-who-commander-deck-set-4/"
  },
  {
@@ -6101,8 +6101,8 @@
  },
  {
   "baseline": true,
-  "change": "listed",
-  "changedAt": "2026-10-02T14:29:54Z",
+  "change": "sold out",
+  "changedAt": "2026-12-21T12:17:32Z",
   "deck": "modern-horizons-3-set",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "magiccafe-20526",
@@ -6112,7 +6112,7 @@
   "pid": 20526,
   "price": 1099.99,
   "shop": "magiccafe",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://magiccafe.eu/product/modern-horizons-3-commander-deck-set-4/"
  },
  {

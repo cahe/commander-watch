@@ -5873,5 +5873,29 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/322694"
+ },
+ {
+  "at": "2026-12-21T12:17:32Z",
+  "deck": "Modern Horizons 3",
+  "group": "magiccafe-20526",
+  "id": "magiccafe-20526",
+  "inStock": 0,
+  "kind": "soldout",
+  "price": 1099.99,
+  "shop": "magiccafe",
+  "status": "out_of_stock",
+  "url": "https://magiccafe.eu/product/modern-horizons-3-commander-deck-set-4/"
+ },
+ {
+  "at": "2026-12-21T12:17:32Z",
+  "deck": "Doctor Who",
+  "group": "magiccafe-17230",
+  "id": "magiccafe-17230",
+  "inStock": 0,
+  "kind": "soldout",
+  "price": 1075.99,
+  "shop": "magiccafe",
+  "status": "out_of_stock",
+  "url": "https://magiccafe.eu/product/universes-beyond-doctor-who-commander-deck-set-4/"
  }
 ]

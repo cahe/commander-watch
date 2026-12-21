@@ -212,9 +212,9 @@
    "ctPrice": null,
    "ctUrl": null,
    "name": "Doctor Who",
-   "shopName": "Magic Cafe",
-   "shopPrice": 1075.99,
-   "shopUrl": "https://magiccafe.eu/product/universes-beyond-doctor-who-commander-deck-set-4/"
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
   },
   "doctor-who-timey-wimey": {
    "ctPrice": 558.28,
@@ -964,9 +964,9 @@
    "ctPrice": null,
    "ctUrl": null,
    "name": "Modern Horizons 3",
-   "shopName": "Magic Cafe",
-   "shopPrice": 1099.99,
-   "shopUrl": "https://magiccafe.eu/product/modern-horizons-3-commander-deck-set-4/"
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
   },
   "modern-horizons-3-tricky-terrain": {
    "ctPrice": 336.15,
