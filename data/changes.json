@@ -5897,5 +5897,22 @@
   "shop": "magiccafe",
   "status": "out_of_stock",
   "url": "https://magiccafe.eu/product/universes-beyond-doctor-who-commander-deck-set-4/"
+ },
+ {
+  "at": "2026-12-21T14:17:33Z",
+  "best": {
+   "price": 429.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Outlaws of Thunder Junction Most Wanted",
+  "group": "cardtrader-279473",
+  "id": "cardtrader-279473",
+  "inStock": 1,
+  "kind": "notcheapest",
+  "price": 442.86,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/279473"
  }
 ]
