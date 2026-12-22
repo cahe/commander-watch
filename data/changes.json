@@ -1,58 +1,5 @@
 [
  {
-  "at": "2026-11-22T14:17:31Z",
-  "best": {
-   "price": 130,
-   "shop": "frostmagic"
-  },
-  "cheapest": true,
-  "deck": "Aetherdrift Living Energy",
-  "group": "cardtrader-314238",
-  "id": "cardtrader-314238",
-  "inStock": 5,
-  "kind": "cheapest",
-  "price": 126.55,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/314238"
- },
- {
-  "at": "2026-11-22T14:17:31Z",
-  "best": {
-   "price": 199.0,
-   "shop": "time4magic"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – Klingon Fury",
-  "group": "cardstore-31904",
-  "id": "cardtrader-400890",
-  "inStock": 5,
-  "kind": "price",
-  "old": 171.64,
-  "price": 158.23,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400890"
- },
- {
-  "at": "2026-11-22T14:17:31Z",
-  "best": {
-   "price": 485.0,
-   "shop": "panmysza"
-  },
-  "cheapest": true,
-  "deck": "Star Trek Landing Party",
-  "group": "cardtrader-400893",
-  "id": "cardtrader-400893",
-  "inStock": 1,
-  "kind": "price",
-  "old": 448.44,
-  "price": 426.12,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400893"
- },
- {
   "at": "2026-11-22T17:17:25Z",
   "cheapest": true,
   "deck": "Nauctis – The Sunken Realm",
