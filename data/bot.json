@@ -4,9 +4,9 @@
    "ctPrice": null,
    "ctUrl": null,
    "name": "Adventures in the Forgotten Realms 4",
-   "shopName": "Magic Cafe",
-   "shopPrice": 695.99,
-   "shopUrl": "https://magiccafe.eu/product/adventures-in-the-forgotten-realms-commander-deck-set-zestaw-4-deckow/"
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
   },
   "adventures-in-the-forgotten-realms-aura-of-courage": {
    "ctPrice": 443.84,
@@ -220,9 +220,9 @@
    "ctPrice": 557.25,
    "ctUrl": "https://www.cardtrader.com/en/cards/246952",
    "name": "Doctor Who – Timey-Wimey",
-   "shopName": null,
-   "shopPrice": null,
-   "shopUrl": null
+   "shopName": "Magic Cafe",
+   "shopPrice": 387.99,
+   "shopUrl": "https://magiccafe.eu/product/universes-beyond-doctor-who-timey-wimey-commander-deck/"
   },
   "dominaria-united-legends-legacy": {
    "ctPrice": null,
@@ -260,9 +260,9 @@
    "ctPrice": 1063.67,
    "ctUrl": "https://www.cardtrader.com/en/cards/299806",
    "name": "Duskmourn House of Horror Endless Punishment",
-   "shopName": "Magic Cafe",
-   "shopPrice": 599.99,
-   "shopUrl": "https://magiccafe.eu/product/magic-the-gathering-duskmourn-house-of-horror-commander-deck-endless-punishment/"
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
   },
   "duskmourn-house-of-horror-jump-scare": {
    "ctPrice": 393.46,
@@ -1020,9 +1020,9 @@
    "ctPrice": null,
    "ctUrl": null,
    "name": "Murders at Karlov Manor",
-   "shopName": "Magic Cafe",
-   "shopPrice": 620.99,
-   "shopUrl": "https://magiccafe.eu/product/murders-at-karlov-manor-commander-deck-set-4/"
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
   },
   "nauctis-the-sunken-realm-premium-set": {
    "ctPrice": null,
@@ -1052,9 +1052,9 @@
    "ctPrice": 668.66,
    "ctUrl": "https://www.cardtrader.com/en/cards/279477",
    "name": "Outlaws of Thunder Junction Grand Larceny",
-   "shopName": null,
-   "shopPrice": null,
-   "shopUrl": null
+   "shopName": "Magic Cafe",
+   "shopPrice": 559.99,
+   "shopUrl": "https://magiccafe.eu/product/outlaws-of-thunder-junction-commander-deck-grand-larceny/"
   },
   "outlaws-of-thunder-junction-most-wanted": {
    "ctPrice": 443.84,
@@ -1076,9 +1076,9 @@
    "ctPrice": null,
    "ctUrl": null,
    "name": "Outlaws of Thunder Junction",
-   "shopName": "Magic Cafe",
-   "shopPrice": 619.99,
-   "shopUrl": "https://magiccafe.eu/product/outlaws-of-thunder-junction-commander-deck-set-4/"
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
   },
   "phyrexia-all-will-be-one-corrupting-influence": {
    "ctPrice": null,
@@ -1252,9 +1252,9 @@
    "ctPrice": 564.39,
    "ctUrl": "https://www.cardtrader.com/en/cards/208728",
    "name": "Streets of New Capenna Cabaretti Cacophony",
-   "shopName": null,
-   "shopPrice": null,
-   "shopUrl": null
+   "shopName": "Magic Cafe",
+   "shopPrice": 449.99,
+   "shopUrl": "https://magiccafe.eu/product/streets-of-new-capenna-commander-deck-cabaretti-cacophony/"
   },
   "streets-of-new-capenna-maestros-massacre": {
    "ctPrice": 446.72,

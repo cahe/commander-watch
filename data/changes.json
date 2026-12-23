@@ -5961,5 +5961,156 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/299806"
+ },
+ {
+  "at": "2026-12-23T20:09:53Z",
+  "deck": "Duskmourn House of Horror Endless Punishment",
+  "group": "cardtrader-299806",
+  "id": "magiccafe-22778",
+  "inStock": 0,
+  "kind": "soldout",
+  "price": 599.99,
+  "shop": "magiccafe",
+  "status": "out_of_stock",
+  "url": "https://magiccafe.eu/product/magic-the-gathering-duskmourn-house-of-horror-commander-deck-endless-punishment/"
+ },
+ {
+  "at": "2026-12-23T20:09:53Z",
+  "deck": "Outlaws of Thunder Junction",
+  "group": "magiccafe-19982",
+  "id": "magiccafe-19982",
+  "inStock": 0,
+  "kind": "soldout",
+  "price": 619.99,
+  "shop": "magiccafe",
+  "status": "out_of_stock",
+  "url": "https://magiccafe.eu/product/outlaws-of-thunder-junction-commander-deck-set-4/"
+ },
+ {
+  "at": "2026-12-23T20:09:53Z",
+  "cheapest": true,
+  "deck": "Outlaws of Thunder Junction Grand Larceny",
+  "group": "cardtrader-279477",
+  "id": "magiccafe-19972",
+  "inStock": 1,
+  "kind": "restock",
+  "price": 559.99,
+  "shop": "magiccafe",
+  "status": "in_stock",
+  "url": "https://magiccafe.eu/product/outlaws-of-thunder-junction-commander-deck-grand-larceny/"
+ },
+ {
+  "at": "2026-12-23T20:09:53Z",
+  "deck": "Murders at Karlov Manor",
+  "group": "magiccafe-19016",
+  "id": "magiccafe-19016",
+  "inStock": 0,
+  "kind": "soldout",
+  "price": 620.99,
+  "shop": "magiccafe",
+  "status": "out_of_stock",
+  "url": "https://magiccafe.eu/product/murders-at-karlov-manor-commander-deck-set-4/"
+ },
+ {
+  "at": "2026-12-23T20:09:53Z",
+  "cheapest": true,
+  "deck": "Doctor Who – Timey-Wimey",
+  "group": "cardtrader-246952",
+  "id": "magiccafe-17222",
+  "inStock": 1,
+  "kind": "restock",
+  "price": 387.99,
+  "shop": "magiccafe",
+  "status": "in_stock",
+  "url": "https://magiccafe.eu/product/universes-beyond-doctor-who-timey-wimey-commander-deck/"
+ },
+ {
+  "at": "2026-12-23T20:09:53Z",
+  "cheapest": true,
+  "deck": "Streets of New Capenna Cabaretti Cacophony",
+  "group": "cardtrader-208728",
+  "id": "magiccafe-16091",
+  "inStock": 1,
+  "kind": "restock",
+  "price": 449.99,
+  "shop": "magiccafe",
+  "status": "in_stock",
+  "url": "https://magiccafe.eu/product/streets-of-new-capenna-commander-deck-cabaretti-cacophony/"
+ },
+ {
+  "at": "2026-12-23T20:09:53Z",
+  "deck": "Adventures in the Forgotten Realms 4",
+  "group": "magiccafe-16021",
+  "id": "magiccafe-16021",
+  "inStock": 0,
+  "kind": "soldout",
+  "price": 695.99,
+  "shop": "magiccafe",
+  "status": "out_of_stock",
+  "url": "https://magiccafe.eu/product/adventures-in-the-forgotten-realms-commander-deck-set-zestaw-4-deckow/"
+ },
+ {
+  "at": "2026-12-23T20:09:53Z",
+  "cheapest": true,
+  "deck": "Duskmourn House of Horror Endless Punishment",
+  "group": "cardtrader-299806",
+  "id": "cardtrader-299806",
+  "inStock": 0,
+  "kind": "cheapest",
+  "price": 1063.67,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/299806"
+ },
+ {
+  "at": "2026-12-23T20:09:53Z",
+  "best": {
+   "price": 449.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Streets of New Capenna Cabaretti Cacophony",
+  "group": "cardtrader-208728",
+  "id": "cardtrader-208728",
+  "inStock": 1,
+  "kind": "notcheapest",
+  "price": 564.39,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/208728"
+ },
+ {
+  "at": "2026-12-23T20:09:53Z",
+  "best": {
+   "price": 387.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Doctor Who – Timey-Wimey",
+  "group": "cardtrader-246952",
+  "id": "cardtrader-246952",
+  "inStock": 1,
+  "kind": "notcheapest",
+  "price": 557.25,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/246952"
+ },
+ {
+  "at": "2026-12-23T20:09:53Z",
+  "best": {
+   "price": 559.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Outlaws of Thunder Junction Grand Larceny",
+  "group": "cardtrader-279477",
+  "id": "cardtrader-279477",
+  "inStock": 1,
+  "kind": "notcheapest",
+  "price": 668.66,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/279477"
  }
 ]
