@@ -8072,8 +8072,8 @@
  },
  {
   "baseline": true,
-  "change": "back in stock",
-  "changedAt": "2026-12-04T14:18:11Z",
+  "change": "price 165.00 → 155.00 zł",
+  "changedAt": "2026-12-23T10:17:38Z",
   "deck": "teenage-mutant-ninja-turtles-turtle-power",
   "firstSeen": "2026-10-01T00:39:10Z",
   "group": "cardstore-30911",
@@ -8081,7 +8081,7 @@
   "id": "panmysza-9933",
   "name": "Teenage Mutant Ninja Turtles Commander Deck",
   "pid": 9933,
-  "price": 165.0,
+  "price": 155.0,
   "shop": "panmysza",
   "status": "in_stock",
   "url": "https://panmysza.pl/pl/p/Teenage-Mutant-Ninja-Turtles-Commander-Deck/9933"
