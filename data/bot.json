@@ -41,7 +41,7 @@
    "shopUrl": null
   },
   "aetherdrift-eternal-might": {
-   "ctPrice": 199.78,
+   "ctPrice": 199.82,
    "ctUrl": "https://www.cardtrader.com/en/cards/314239",
    "name": "Aetherdrift – Eternal Might",
    "shopName": "Frost Magic",
@@ -49,7 +49,7 @@
    "shopUrl": "https://frostmagic.pl/pl/products/aetherdrift-commander-deck-eternal-might"
   },
   "aetherdrift-living-energy": {
-   "ctPrice": 132.95,
+   "ctPrice": 134.68,
    "ctUrl": "https://www.cardtrader.com/en/cards/314238",
    "name": "Aetherdrift Living Energy",
    "shopName": "Wargamer",
@@ -385,7 +385,7 @@
    "shopUrl": "https://wilczek.poznan.pl/magic-the-gathering-fallout-commander-deck-mutant-menace.html"
   },
   "fallout-science": {
-   "ctPrice": 152.93,
+   "ctPrice": 157.19,
    "ctUrl": "https://www.cardtrader.com/en/cards/265028",
    "name": "Fallout Science",
    "shopName": "Wilczek",
@@ -425,7 +425,7 @@
    "shopUrl": "https://frostmagic.pl/pl/products/final-fantasy-counter-blitz-commander-deck"
   },
   "final-fantasy-counter-blitz-collector-deck": {
-   "ctPrice": 578.9,
+   "ctPrice": 598.27,
    "ctUrl": "https://www.cardtrader.com/en/cards/322104",
    "name": "FINAL FANTASY – \"Counter Blitz",
    "shopName": null,
@@ -489,7 +489,7 @@
    "shopUrl": "https://www.xjoy.pl/final-fantasy/23122-mtg-final-fantasy-commander-deck-display-4-decks.html"
   },
   "foundations-starter-calling-all-angels": {
-   "ctPrice": 269.57,
+   "ctPrice": 269.97,
    "ctUrl": "https://www.cardtrader.com/en/cards/389398",
    "name": "Foundations Starter – Calling All Angels",
    "shopName": "Magic Cafe",
@@ -505,7 +505,7 @@
    "shopUrl": null
   },
   "foundations-starter-reign-of-dragons": {
-   "ctPrice": 251.18,
+   "ctPrice": 251.58,
    "ctUrl": "https://www.cardtrader.com/en/cards/389401",
    "name": "Foundations Starter – Reign of Dragons",
    "shopName": null,
@@ -513,7 +513,7 @@
    "shopUrl": null
   },
   "foundations-starter-tramplesaurus-rex": {
-   "ctPrice": 387.94,
+   "ctPrice": 383.95,
    "ctUrl": "https://www.cardtrader.com/en/cards/389402",
    "name": "Foundations Starter – Tramplesaurus Rex",
    "shopName": null,
@@ -521,7 +521,7 @@
    "shopUrl": null
   },
   "foundations-starter-wretched-ranks": {
-   "ctPrice": 176.02,
+   "ctPrice": 176.29,
    "ctUrl": "https://www.cardtrader.com/en/cards/389400",
    "name": "Foundations Starter – Wretched Ranks",
    "shopName": null,
@@ -617,7 +617,7 @@
    "shopUrl": null
   },
   "kaldheim-elven-empire": {
-   "ctPrice": 887.03,
+   "ctPrice": 887.65,
    "ctUrl": "https://www.cardtrader.com/en/cards/151469",
    "name": "Kaldheim Elven Empire",
    "shopName": null,
@@ -713,7 +713,7 @@
    "shopUrl": "https://magiccafe.eu/product/lorwyn-eclipsed-commander-decks/"
   },
   "lorwyn-eclipsed-blight-curse": {
-   "ctPrice": 202.21,
+   "ctPrice": 210.9,
    "ctUrl": "https://www.cardtrader.com/en/cards/352408",
    "name": "Lorwyn Eclipsed – Blight Curse",
    "shopName": "Wilczek",
@@ -721,7 +721,7 @@
    "shopUrl": "https://wilczek.poznan.pl/magic-the-gathering-lorwyn-eclipsed-commander-deck-blight-curse.html"
   },
   "lorwyn-eclipsed-dance-of-the-elements": {
-   "ctPrice": 224.19,
+   "ctPrice": 224.42,
    "ctUrl": "https://www.cardtrader.com/en/cards/352407",
    "name": "Lorwyn Eclipsed – Dance of the Elements",
    "shopName": "Wargamer",
@@ -809,7 +809,7 @@
    "shopUrl": "https://frostmagic.pl/pl/products/mtg-marvel-super-heroes-commander-deck-collector-s-edition-set"
   },
   "marvel-super-heroes-doom-prevails": {
-   "ctPrice": 244.93,
+   "ctPrice": 246.57,
    "ctUrl": "https://www.cardtrader.com/en/cards/370633",
    "name": "Marvel Super Heroes – Doom Prevails",
    "shopName": "Dragoneye",
@@ -849,7 +849,7 @@
    "shopUrl": "https://time4magic.pl/marvel-super-heroes-commander-deck-set"
   },
   "marvel-super-heroes-wakanda-forever": {
-   "ctPrice": 156.97,
+   "ctPrice": 157.41,
    "ctUrl": "https://www.cardtrader.com/en/cards/370630",
    "name": "Marvel Super Heroes – Wakanda Forever",
    "shopName": "Dragoneye",
@@ -1065,8 +1065,8 @@
    "shopUrl": "https://magiccafe.eu/product/outlaws-of-thunder-junction-commander-deck-most-wanted/"
   },
   "outlaws-of-thunder-junction-quick-draw": {
-   "ctPrice": 571.14,
-   "ctUrl": "https://www.cardtrader.com/en/cards/279478",
+   "ctPrice": null,
+   "ctUrl": null,
    "name": "Outlaws of Thunder Junction Quick Draw",
    "shopName": null,
    "shopPrice": null,
@@ -1105,7 +1105,7 @@
    "shopUrl": null
   },
   "reality-fracture-multiverse-reforged": {
-   "ctPrice": 202.13,
+   "ctPrice": 195.61,
    "ctUrl": "https://www.cardtrader.com/en/cards/389403",
    "name": "Reality Fracture – Multiverse Reforged",
    "shopName": "Dragoneye",
@@ -1505,7 +1505,7 @@
    "shopUrl": null
   },
   "warhammer-40k-forces-of-the-imperium": {
-   "ctPrice": 974.91,
+   "ctPrice": 930.59,
    "ctUrl": "https://www.cardtrader.com/en/cards/211578",
    "name": "Warhammer 40K Forces of the Imperium",
    "shopName": null,

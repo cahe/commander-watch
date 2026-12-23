@@ -5952,5 +5952,31 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/279382"
+ },
+ {
+  "at": "2026-12-23T09:17:52Z",
+  "deck": "Outlaws of Thunder Junction Quick Draw",
+  "group": "cardtrader-279478",
+  "id": "cardtrader-279478",
+  "inStock": 0,
+  "kind": "notcheapest",
+  "price": 571.14,
+  "shop": "cardtrader",
+  "status": "out_of_stock",
+  "url": "https://www.cardtrader.com/en/cards/279478"
+ },
+ {
+  "at": "2026-12-23T09:17:52Z",
+  "cheapest": true,
+  "deck": "Warhammer 40K Forces of the Imperium",
+  "group": "cardtrader-211578",
+  "id": "cardtrader-211578",
+  "inStock": 0,
+  "kind": "price",
+  "old": 982.76,
+  "price": 930.59,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/211578"
  }
 ]
