@@ -5893,5 +5893,21 @@
   "shop": "panmysza",
   "status": "in_stock",
   "url": "https://panmysza.pl/pl/p/Teenage-Mutant-Ninja-Turtles-Commander-Deck/9933"
+ },
+ {
+  "at": "2026-12-23T16:17:35Z",
+  "best": {
+   "price": 189.0,
+   "shop": "time4magic"
+  },
+  "deck": "Secrets of Strixhaven Prismari Artistry",
+  "group": "cardtrader-370596",
+  "id": "xjoy-25760",
+  "inStock": 3,
+  "kind": "soldout",
+  "price": 189.99,
+  "shop": "xjoy",
+  "status": "out_of_stock",
+  "url": "https://www.xjoy.pl/secrets-of-strixhaven/25760-mtg-secrets-of-strixhaven-commander-deck-prismari-artistry.html"
  }
 ]

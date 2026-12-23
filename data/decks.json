@@ -12772,6 +12772,8 @@
  },
  {
   "baseline": true,
+  "change": "sold out",
+  "changedAt": "2026-12-23T16:17:35Z",
   "deck": "secrets-of-strixhaven-prismari-artistry",
   "firstSeen": "2026-09-30T16:17:16Z",
   "group": "cardtrader-370596",
@@ -12781,7 +12783,7 @@
   "pid": 25760,
   "price": 189.99,
   "shop": "xjoy",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://www.xjoy.pl/secrets-of-strixhaven/25760-mtg-secrets-of-strixhaven-commander-deck-prismari-artistry.html"
  },
  {
