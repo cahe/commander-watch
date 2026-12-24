@@ -6079,5 +6079,21 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/370632"
+ },
+ {
+  "at": "2026-12-24T18:17:33Z",
+  "best": {
+   "price": 219.99,
+   "shop": "xjoy"
+  },
+  "deck": "Final Fantasy Limit Break",
+  "group": "cardstore-29973",
+  "id": "frostmagic-final-fantasy-limit-break-commander-deck",
+  "inStock": 5,
+  "kind": "soldout",
+  "price": 210,
+  "shop": "frostmagic",
+  "status": "out_of_stock",
+  "url": "https://frostmagic.pl/pl/products/final-fantasy-limit-break-commander-deck"
  }
 ]

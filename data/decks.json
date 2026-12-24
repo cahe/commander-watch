@@ -4371,8 +4371,8 @@
  },
  {
   "baseline": false,
-  "change": "price 234.99 → 210.00 zł",
-  "changedAt": "2026-12-08T23:17:38Z",
+  "change": "sold out",
+  "changedAt": "2026-12-24T18:17:33Z",
   "deck": "final-fantasy-limit-break",
   "firstSeen": "2026-10-21T15:17:54Z",
   "group": "cardstore-29973",
@@ -4382,7 +4382,7 @@
   "pid": null,
   "price": 210,
   "shop": "frostmagic",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://frostmagic.pl/pl/products/final-fantasy-limit-break-commander-deck"
  },
  {
