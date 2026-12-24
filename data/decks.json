@@ -584,8 +584,8 @@
  {
   "baseline": true,
   "box": "data/boxes/151469.webp",
-  "change": "price 887.65 → 889.09 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 889.09 → 888.78 zł",
+  "changedAt": "2026-12-24T19:17:33Z",
   "cheapest": true,
   "deck": "kaldheim-elven-empire",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -596,9 +596,9 @@
   "lowLogged": 664.17,
   "name": "Commander: Kaldheim: \"Elven Empire\" Deck",
   "pid": 151469,
-  "price": 889.09,
+  "price": 888.78,
   "recent": [
-   889.09
+   888.78
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2058,8 +2058,8 @@
  {
   "baseline": true,
   "box": "data/boxes/265027.webp",
-  "change": "price 200.93 → 201.26 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 201.26 → 202.36 zł",
+  "changedAt": "2026-12-24T19:17:33Z",
   "cheapest": true,
   "deck": "fallout-hail-caesar",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -2070,9 +2070,9 @@
   "lowLogged": 180.51,
   "name": "Fallout | \"Hail Caesar\" Commander Deck",
   "pid": 265027,
-  "price": 201.26,
+  "price": 202.36,
   "recent": [
-   201.26
+   202.36
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2697,8 +2697,8 @@
  {
   "baseline": true,
   "box": "data/boxes/314239.webp",
-  "change": "price 200.15 → 202.36 zł",
-  "changedAt": "2026-12-24T14:17:45Z",
+  "change": "price 202.36 → 215.90 zł",
+  "changedAt": "2026-12-24T19:17:33Z",
   "cheapest": false,
   "deck": "aetherdrift-eternal-might",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2708,9 +2708,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/314239/show_commander-aetherdrift-eternal-might-commander-deck-commander-aetherdrift.jpg",
   "name": "Commander: Aetherdrift | \"Eternal Might\" Commander Deck",
   "pid": 314239,
-  "price": 202.36,
+  "price": 215.9,
   "recent": [
-   202.36
+   215.9
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3061,8 +3061,8 @@
  {
   "baseline": true,
   "box": "data/boxes/352407.webp",
-  "change": "price 224.78 → 237.70 zł",
-  "changedAt": "2026-12-24T14:17:45Z",
+  "change": "price 237.70 → 224.56 zł",
+  "changedAt": "2026-12-24T19:17:33Z",
   "cheapest": false,
   "deck": "lorwyn-eclipsed-dance-of-the-elements",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3072,9 +3072,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/352407/show_lorwyn-eclipsed-dance-of-the-elements-commander-deck-commander-lorwyn-eclipsed.jpg",
   "name": "Lorwyn Eclipsed: \"Dance of the Elements\" Commander Deck",
   "pid": 352407,
-  "price": 237.7,
+  "price": 224.56,
   "recent": [
-   237.7
+   224.56
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3312,8 +3312,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370633.webp",
-  "change": "price 246.97 → 242.54 zł",
-  "changedAt": "2026-12-24T14:17:45Z",
+  "change": "price 242.54 → 246.97 zł",
+  "changedAt": "2026-12-24T19:17:33Z",
   "cheapest": false,
   "deck": "marvel-super-heroes-doom-prevails",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3323,9 +3323,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/370633/show_marvel-super-heroes-doom-prevails-commander-deck-commander-marvel-super-heroes.jpg",
   "name": "Marvel Super Heroes | \"Doom Prevails\" Commander Deck",
   "pid": 370633,
-  "price": 242.54,
+  "price": 246.97,
   "recent": [
-   242.54
+   246.97
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3426,8 +3426,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389398.webp",
-  "change": "price 269.97 → 270.41 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 270.41 → 270.72 zł",
+  "changedAt": "2026-12-24T19:17:33Z",
   "cheapest": true,
   "deck": "foundations-starter-calling-all-angels",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3438,9 +3438,9 @@
   "lowLogged": 172.21,
   "name": "Foundations: \"Calling All Angels\" Commander Deck",
   "pid": 389398,
-  "price": 270.41,
+  "price": 270.72,
   "recent": [
-   270.41
+   270.72
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3472,8 +3472,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389400.webp",
-  "change": "price 176.29 → 176.58 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 176.58 → 176.75 zł",
+  "changedAt": "2026-12-24T19:17:33Z",
   "cheapest": true,
   "deck": "foundations-starter-wretched-ranks",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3484,9 +3484,9 @@
   "lowLogged": 146.74,
   "name": "Foundations: \"Wretched Ranks\" Commander Deck",
   "pid": 389400,
-  "price": 176.58,
+  "price": 176.75,
   "recent": [
-   176.58
+   176.75
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3495,8 +3495,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389401.webp",
-  "change": "price 251.58 → 251.99 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 251.99 → 252.26 zł",
+  "changedAt": "2026-12-24T19:17:33Z",
   "cheapest": true,
   "deck": "foundations-starter-reign-of-dragons",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3507,9 +3507,9 @@
   "lowLogged": 190.73,
   "name": "Foundations: \"Reign of Dragons\" Commander Deck",
   "pid": 389401,
-  "price": 251.99,
+  "price": 252.26,
   "recent": [
-   251.99
+   252.26
   ],
   "shop": "cardtrader",
   "status": "in_stock",
