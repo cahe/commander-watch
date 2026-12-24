@@ -1,30 +1,5 @@
 [
  {
-  "at": "2026-11-24T20:17:36Z",
-  "deck": "The Lost Caverns of Ixalan Ahoy Mateys",
-  "group": "cardtrader-261730",
-  "id": "magiccafe-18024",
-  "inStock": 0,
-  "kind": "soldout",
-  "price": 322.99,
-  "shop": "magiccafe",
-  "status": "out_of_stock",
-  "url": "https://magiccafe.eu/product/the-lost-caverns-of-ixalan-commander-deck-ahoy-mateys/"
- },
- {
-  "at": "2026-11-24T20:17:36Z",
-  "cheapest": true,
-  "deck": "The Lost Caverns of Ixalan Ahoy Mateys",
-  "group": "cardtrader-261730",
-  "id": "cardtrader-261730",
-  "inStock": 0,
-  "kind": "cheapest",
-  "price": 337.51,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/261730"
- },
- {
   "at": "2026-11-24T21:17:41Z",
   "best": {
    "price": 230,
