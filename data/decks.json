@@ -2173,8 +2173,8 @@
  {
   "baseline": true,
   "box": "data/boxes/270490.webp",
-  "change": "price 534.54 → 620.50 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 620.50 → 535.41 zł",
+  "changedAt": "2026-12-24T09:17:51Z",
   "cheapest": false,
   "deck": "murders-at-karlov-manor-blame-game",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2184,9 +2184,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/270490/show_commander-murders-at-karlov-manor-blame-game-commander-deck-commander-murders-at-karlov-manor.jpg",
   "name": "Commander: Murders at Karlov Manor | \"Blame Game\" Commander Deck",
   "pid": 270490,
-  "price": 620.5,
+  "price": 535.41,
   "recent": [
-   620.5
+   535.41
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2697,8 +2697,8 @@
  {
   "baseline": true,
   "box": "data/boxes/314239.webp",
-  "change": "price 199.82 → 202.36 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 202.36 → 200.15 zł",
+  "changedAt": "2026-12-24T09:17:51Z",
   "cheapest": false,
   "deck": "aetherdrift-eternal-might",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2708,9 +2708,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/314239/show_commander-aetherdrift-eternal-might-commander-deck-commander-aetherdrift.jpg",
   "name": "Commander: Aetherdrift | \"Eternal Might\" Commander Deck",
   "pid": 314239,
-  "price": 202.36,
+  "price": 200.15,
   "recent": [
-   202.36
+   200.15
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2969,8 +2969,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322532.webp",
-  "change": "price 215.55 → 220.12 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 220.12 → 215.90 zł",
+  "changedAt": "2026-12-24T09:17:51Z",
   "cheapest": true,
   "deck": "tarkir-dragonstorm-jeskai-striker",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2981,9 +2981,9 @@
   "lowLogged": 190.86,
   "name": "Commander: Tarkir Dragonstorm | \"Jeskai Striker\" Commander Deck",
   "pid": 322532,
-  "price": 220.12,
+  "price": 215.9,
   "recent": [
-   220.12
+   215.9
   ],
   "shop": "cardtrader",
   "status": "in_stock",
