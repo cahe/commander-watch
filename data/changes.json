@@ -1,39 +1,5 @@
 [
  {
-  "at": "2026-11-24T14:17:32Z",
-  "best": {
-   "price": 239.99,
-   "shop": "wilczek"
-  },
-  "cheapest": true,
-  "deck": "Star Trek – Landing Party",
-  "group": "cardstore-31903",
-  "id": "cardtrader-400889",
-  "inStock": 4,
-  "kind": "cheapest",
-  "price": 239.41,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/400889"
- },
- {
-  "at": "2026-11-24T14:17:32Z",
-  "best": {
-   "price": 180,
-   "shop": "frostmagic"
-  },
-  "cheapest": false,
-  "deck": "Secrets of Strixhaven Quandrix Unlimited",
-  "group": "cardtrader-370599",
-  "id": "cardtrader-370599",
-  "inStock": 4,
-  "kind": "notcheapest",
-  "price": 180.32,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/370599"
- },
- {
   "at": "2026-11-24T19:04:38Z",
   "best": {
    "price": 239.99,
@@ -6095,5 +6061,23 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/279477"
+ },
+ {
+  "at": "2026-12-24T14:17:45Z",
+  "best": {
+   "price": 160.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Fantastic Four",
+  "group": "cardstore-31274",
+  "id": "cardtrader-370632",
+  "inStock": 8,
+  "kind": "price",
+  "old": 152.9,
+  "price": 148.79,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370632"
  }
 ]
