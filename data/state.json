@@ -14,7 +14,7 @@
    "maxId": 13580
   },
   "frostmagic": {
-   "failStreak": 1,
+   "failStreak": 2,
    "maxId": 0,
    "pausedUntil": "2026-12-24T18:18:11Z",
    "skip": 1
@@ -40,13 +40,13 @@
    "maxId": 18320
   },
   "wilczek": {
-   "failStreak": 737,
+   "failStreak": 738,
    "maxId": 15690,
    "pausedUntil": "2026-12-25T09:17:51Z",
    "skip": 23
   },
   "xjoy": {
-   "failStreak": 1,
+   "failStreak": 2,
    "maxId": 27109,
    "pausedUntil": "2026-12-24T18:18:11Z",
    "skip": 1
