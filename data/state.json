@@ -14,10 +14,8 @@
    "maxId": 13580
   },
   "frostmagic": {
-   "failStreak": 2,
-   "maxId": 0,
-   "pausedUntil": "2026-12-24T10:17:51Z",
-   "skip": 1
+   "failStreak": 0,
+   "maxId": 0
   },
   "magiccafe": {
    "failStreak": 0,
@@ -40,16 +38,16 @@
    "maxId": 18320
   },
   "wilczek": {
-   "failStreak": 730,
+   "failStreak": 731,
    "maxId": 15690,
    "pausedUntil": "2026-12-25T09:17:51Z",
    "skip": 23
   },
   "xjoy": {
-   "failStreak": 2,
+   "failStreak": 3,
    "maxId": 27109,
-   "pausedUntil": "2026-12-24T10:17:51Z",
-   "skip": 1
+   "pausedUntil": "2026-12-24T13:17:52Z",
+   "skip": 2
   }
  }
 }
