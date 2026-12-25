@@ -14,7 +14,7 @@
    "maxId": 13580
   },
   "frostmagic": {
-   "failStreak": 1,
+   "failStreak": 2,
    "maxId": 0,
    "pausedUntil": "2026-12-25T15:18:29Z",
    "skip": 1
@@ -24,19 +24,19 @@
    "maxId": 29308
   },
   "mrpuggy": {
-   "failStreak": 1,
+   "failStreak": 2,
    "maxId": 15662,
    "pausedUntil": "2026-12-25T15:18:29Z",
    "skip": 1
   },
   "panmysza": {
-   "failStreak": 1,
+   "failStreak": 2,
    "maxId": 13129,
    "pausedUntil": "2026-12-25T15:18:29Z",
    "skip": 1
   },
   "time4magic": {
-   "failStreak": 1,
+   "failStreak": 2,
    "maxId": 1057,
    "pausedUntil": "2026-12-25T15:18:29Z",
    "skip": 1
@@ -46,13 +46,13 @@
    "maxId": 18320
   },
   "wilczek": {
-   "failStreak": 758,
+   "failStreak": 759,
    "maxId": 15690,
    "pausedUntil": "2026-12-26T09:18:16Z",
    "skip": 23
   },
   "xjoy": {
-   "failStreak": 1,
+   "failStreak": 2,
    "maxId": 27109,
    "pausedUntil": "2026-12-25T15:18:29Z",
    "skip": 1

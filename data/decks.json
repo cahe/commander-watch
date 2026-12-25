@@ -1401,8 +1401,8 @@
  {
   "baseline": true,
   "box": "data/boxes/224266.webp",
-  "change": "price 170.66 → 170.94 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 170.94 → 177.46 zł",
+  "changedAt": "2026-12-25T14:18:14Z",
   "cheapest": false,
   "deck": "evergreen-starter-commadner-token-triumph",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1412,9 +1412,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/224266/show_starter-commander-decks-token-triumph-commander-deck-starter-commander-decks.jpg",
   "name": "Starter Commander Decks | \"Token Triumph\" Commander Deck",
   "pid": 224266,
-  "price": 170.94,
+  "price": 177.46,
   "recent": [
-   170.94
+   177.46
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1762,8 +1762,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246482.webp",
-  "change": "price 490.00 → 490.80 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 490.80 → 513.26 zł",
+  "changedAt": "2026-12-25T14:18:14Z",
   "cheapest": true,
   "deck": "the-lord-of-the-rings-tales-of-middle-earth-the-hosts-of",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -1774,9 +1774,9 @@
   "lowLogged": 416.19,
   "name": "Commander: The Lord of the Rings | \"The Hosts Of Mordor\" Commander Deck",
   "pid": 246482,
-  "price": 490.8,
+  "price": 513.26,
   "recent": [
-   490.8
+   513.26
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2536,8 +2536,8 @@
  {
   "baseline": true,
   "box": "data/boxes/280703.webp",
-  "change": "price 379.92 → 397.85 zł",
-  "changedAt": "2026-12-24T14:17:45Z",
+  "change": "price 397.85 → 379.92 zł",
+  "changedAt": "2026-12-25T14:18:14Z",
   "cheapest": true,
   "deck": "bloomburrow-animated-army",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2548,9 +2548,9 @@
   "lowLogged": 378.11,
   "name": "Commander: Bloomburrow | \"Animated Army\" Commander Deck",
   "pid": 280703,
-  "price": 397.85,
+  "price": 379.92,
   "recent": [
-   397.85
+   379.92
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2674,8 +2674,8 @@
  {
   "baseline": true,
   "box": "data/boxes/314238.webp",
-  "change": "price 134.68 → 134.90 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 134.90 → 133.16 zł",
+  "changedAt": "2026-12-25T14:18:14Z",
   "cheapest": true,
   "deck": "aetherdrift-living-energy",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2686,9 +2686,9 @@
   "lowLogged": 126.04,
   "name": "Commander: Aetherdrift | \"Living Energy\" Commander Deck",
   "pid": 314238,
-  "price": 134.9,
+  "price": 133.16,
   "recent": [
-   134.9
+   133.16
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2697,8 +2697,8 @@
  {
   "baseline": true,
   "box": "data/boxes/314239.webp",
-  "change": "price 202.36 → 215.90 zł",
-  "changedAt": "2026-12-24T19:17:33Z",
+  "change": "price 215.90 → 200.15 zł",
+  "changedAt": "2026-12-25T14:18:14Z",
   "cheapest": false,
   "deck": "aetherdrift-eternal-might",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2708,9 +2708,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/314239/show_commander-aetherdrift-eternal-might-commander-deck-commander-aetherdrift.jpg",
   "name": "Commander: Aetherdrift | \"Eternal Might\" Commander Deck",
   "pid": 314239,
-  "price": 215.9,
+  "price": 200.15,
   "recent": [
-   215.9
+   200.15
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2763,8 +2763,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322100.webp",
-  "change": "price 268.24 → 268.68 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 268.68 → 268.95 zł",
+  "changedAt": "2026-12-25T14:18:14Z",
   "cheapest": false,
   "deck": "final-fantasy-scions-spellcraft",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2774,9 +2774,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322100/show_magic-the-gathering-final-fantasy-d20-scions-spellcraft-commander-deck-commander-magic-the-gathering-final-fantasy.jpg",
   "name": "FINAL FANTASY: \"Scions & Spellcraft\" Commander Deck",
   "pid": 322100,
-  "price": 268.68,
+  "price": 268.95,
   "recent": [
-   268.68
+   268.95
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3358,8 +3358,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370635.webp",
-  "change": "price 304.68 → 350.62 zł",
-  "changedAt": "2026-12-24T14:17:45Z",
+  "change": "price 350.62 → 335.75 zł",
+  "changedAt": "2026-12-25T14:18:14Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-avengers-assemble-collector-deck",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3370,9 +3370,9 @@
   "lowLogged": 260.26,
   "name": "Marvel Super Heroes | \"Avengers Assemble\" Commander Deck Collector's Edition",
   "pid": 370635,
-  "price": 350.62,
+  "price": 335.75,
   "recent": [
-   350.62
+   335.75
   ],
   "shop": "cardtrader",
   "status": "in_stock",
