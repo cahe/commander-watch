@@ -5365,5 +5365,38 @@
   "shop": "frostmagic",
   "status": "out_of_stock",
   "url": "https://frostmagic.pl/pl/products/final-fantasy-limit-break-commander-deck"
+ },
+ {
+  "at": "2026-12-25T00:17:32Z",
+  "best": {
+   "price": 260.0,
+   "shop": "cardstore"
+  },
+  "deck": "Marvel Super Heroes – Doom Prevails",
+  "group": "cardstore-31275",
+  "id": "dragoneye-12545",
+  "inStock": 6,
+  "kind": "soldout",
+  "price": 239.9,
+  "shop": "dragoneye",
+  "status": "out_of_stock",
+  "url": "https://dragoneye.pl/magic-the-gathering-marvel-super-heroes-commander-deck-doom-prevails-p-12545.html"
+ },
+ {
+  "at": "2026-12-25T00:17:32Z",
+  "best": {
+   "price": 260.0,
+   "shop": "cardstore"
+  },
+  "cheapest": true,
+  "deck": "Marvel Super Heroes – Doom Prevails",
+  "group": "cardstore-31275",
+  "id": "cardtrader-370633",
+  "inStock": 6,
+  "kind": "cheapest",
+  "price": 246.97,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370633"
  }
 ]
