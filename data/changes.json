@@ -1,21 +1,5 @@
 [
  {
-  "at": "2026-11-26T19:18:06Z",
-  "best": {
-   "price": 240,
-   "shop": "frostmagic"
-  },
-  "deck": "Marvel Super Heroes – Avengers Assemble",
-  "group": "cardstore-31272",
-  "id": "panmysza-11771",
-  "inStock": 7,
-  "kind": "soldout",
-  "price": 190.0,
-  "shop": "panmysza",
-  "status": "out_of_stock",
-  "url": "https://panmysza.pl/pl/p/MtG-Marvel-Super-Heroes-Commander-Deck-Avengers-Assemble/11771"
- },
- {
   "at": "2026-11-27T11:18:07Z",
   "best": {
    "price": 156.75,
