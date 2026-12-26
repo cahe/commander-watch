@@ -584,8 +584,8 @@
  {
   "baseline": true,
   "box": "data/boxes/151469.webp",
-  "change": "price 889.09 → 888.78 zł",
-  "changedAt": "2026-12-24T19:17:33Z",
+  "change": "price 888.78 → 888.74 zł",
+  "changedAt": "2026-12-26T09:01:54Z",
   "cheapest": true,
   "deck": "kaldheim-elven-empire",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -596,9 +596,9 @@
   "lowLogged": 664.17,
   "name": "Commander: Kaldheim: \"Elven Empire\" Deck",
   "pid": 151469,
-  "price": 888.78,
+  "price": 888.74,
   "recent": [
-   888.78
+   888.74
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2900,8 +2900,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322529.webp",
-  "change": "price 437.84 → 446.50 zł",
-  "changedAt": "2026-12-24T14:17:45Z",
+  "change": "price 446.50 → 437.84 zł",
+  "changedAt": "2026-12-26T09:01:54Z",
   "cheapest": true,
   "deck": "tarkir-dragonstorm-temur-roar",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2912,9 +2912,9 @@
   "lowLogged": 427.08,
   "name": "Commander: Tarkir Dragonstorm | \"Temur Roar\" Commander Deck",
   "pid": 322529,
-  "price": 446.5,
+  "price": 437.84,
   "recent": [
-   446.5
+   437.84
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3061,8 +3061,8 @@
  {
   "baseline": true,
   "box": "data/boxes/352407.webp",
-  "change": "price 237.70 → 224.56 zł",
-  "changedAt": "2026-12-24T19:17:33Z",
+  "change": "price 224.56 → 237.70 zł",
+  "changedAt": "2026-12-26T09:01:54Z",
   "cheapest": false,
   "deck": "lorwyn-eclipsed-dance-of-the-elements",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3072,9 +3072,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/352407/show_lorwyn-eclipsed-dance-of-the-elements-commander-deck-commander-lorwyn-eclipsed.jpg",
   "name": "Lorwyn Eclipsed: \"Dance of the Elements\" Commander Deck",
   "pid": 352407,
-  "price": 224.56,
+  "price": 237.7,
   "recent": [
-   224.56
+   237.7
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3427,8 +3427,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389398.webp",
-  "change": "price 270.41 → 270.72 zł",
-  "changedAt": "2026-12-24T19:17:33Z",
+  "change": "price 270.72 → 270.23 zł",
+  "changedAt": "2026-12-26T09:01:54Z",
   "cheapest": true,
   "deck": "foundations-starter-calling-all-angels",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3439,9 +3439,9 @@
   "lowLogged": 172.21,
   "name": "Foundations: \"Calling All Angels\" Commander Deck",
   "pid": 389398,
-  "price": 270.72,
+  "price": 270.23,
   "recent": [
-   270.72
+   270.23
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3473,8 +3473,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389400.webp",
-  "change": "price 176.58 → 176.75 zł",
-  "changedAt": "2026-12-24T19:17:33Z",
+  "change": "price 176.75 → 176.44 zł",
+  "changedAt": "2026-12-26T09:01:54Z",
   "cheapest": true,
   "deck": "foundations-starter-wretched-ranks",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3485,9 +3485,9 @@
   "lowLogged": 146.74,
   "name": "Foundations: \"Wretched Ranks\" Commander Deck",
   "pid": 389400,
-  "price": 176.75,
+  "price": 176.44,
   "recent": [
-   176.75
+   176.44
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3496,8 +3496,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389401.webp",
-  "change": "price 251.99 → 252.26 zł",
-  "changedAt": "2026-12-24T19:17:33Z",
+  "change": "price 252.26 → 251.86 zł",
+  "changedAt": "2026-12-26T09:01:54Z",
   "cheapest": true,
   "deck": "foundations-starter-reign-of-dragons",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3508,9 +3508,9 @@
   "lowLogged": 190.73,
   "name": "Foundations: \"Reign of Dragons\" Commander Deck",
   "pid": 389401,
-  "price": 252.26,
+  "price": 251.86,
   "recent": [
-   252.26
+   251.86
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3542,8 +3542,8 @@
  {
   "baseline": true,
   "box": "data/boxes/389403.webp",
-  "change": "price 195.93 → 202.45 zł",
-  "changedAt": "2026-12-24T14:17:45Z",
+  "change": "price 202.45 → 206.32 zł",
+  "changedAt": "2026-12-26T09:01:54Z",
   "cheapest": true,
   "deck": "reality-fracture-multiverse-reforged",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3554,9 +3554,9 @@
   "lowLogged": 194.0,
   "name": "Reality Fracture Commander Deck",
   "pid": 389403,
-  "price": 202.45,
+  "price": 206.32,
   "recent": [
-   202.45
+   206.32
   ],
   "shop": "cardtrader",
   "status": "in_stock",
