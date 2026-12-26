@@ -2741,8 +2741,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322098.webp",
-  "change": "price 224.19 → 224.56 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 224.56 → 224.34 zł",
+  "changedAt": "2026-12-26T14:18:18Z",
   "cheapest": false,
   "deck": "final-fantasy-counter-blitz",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2752,9 +2752,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322098/show_magic-the-gathering-final-fantasy-d20-counter-blitz-commander-deck-commander-magic-the-gathering-final-fantasy.jpg",
   "name": "FINAL FANTASY: \"Counter Blitz\" Commander Deck",
   "pid": 322098,
-  "price": 224.56,
+  "price": 224.34,
   "recent": [
-   224.56
+   224.34
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2763,8 +2763,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322100.webp",
-  "change": "price 268.68 → 268.95 zł",
-  "changedAt": "2026-12-25T14:18:14Z",
+  "change": "price 268.95 → 264.73 zł",
+  "changedAt": "2026-12-26T14:18:18Z",
   "cheapest": false,
   "deck": "final-fantasy-scions-spellcraft",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2774,9 +2774,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/322100/show_magic-the-gathering-final-fantasy-d20-scions-spellcraft-commander-deck-commander-magic-the-gathering-final-fantasy.jpg",
   "name": "FINAL FANTASY: \"Scions & Spellcraft\" Commander Deck",
   "pid": 322100,
-  "price": 268.95,
+  "price": 264.73,
   "recent": [
-   268.95
+   264.73
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3151,8 +3151,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370596.webp",
-  "change": "price 179.13 → 179.42 zł",
-  "changedAt": "2026-12-23T14:18:00Z",
+  "change": "price 179.42 → 179.86 zł",
+  "changedAt": "2026-12-26T14:18:18Z",
   "cheapest": true,
   "deck": "secrets-of-strixhaven-prismari-artistry",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3163,9 +3163,9 @@
   "lowLogged": 169.58,
   "name": "Commander: Secrets of Strixhaven | \"Prismari Artistry\" Commander Deck",
   "pid": 370596,
-  "price": 179.42,
+  "price": 179.86,
   "recent": [
-   179.42
+   179.86
   ],
   "shop": "cardtrader",
   "status": "in_stock",
