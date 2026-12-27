@@ -6611,8 +6611,8 @@
  },
  {
   "baseline": true,
-  "change": "price 219.99 → 239.99 zł",
-  "changedAt": "2026-12-16T11:18:02Z",
+  "change": "sold out",
+  "changedAt": "2026-12-27T18:18:16Z",
   "deck": "edge-of-eternities-counter-intelligence",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardstore-30218",
@@ -6622,7 +6622,7 @@
   "pid": 26671,
   "price": 239.99,
   "shop": "magiccafe",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://magiccafe.eu/product/magic-the-gathering-edge-of-eternities-counter-intelligence-commander-deck/"
  },
  {

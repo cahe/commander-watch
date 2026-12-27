@@ -4903,5 +4903,17 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/279381"
+ },
+ {
+  "at": "2026-12-27T18:18:16Z",
+  "deck": "Edge of Eternities – Counter Intelligence",
+  "group": "cardstore-30218",
+  "id": "magiccafe-26671",
+  "inStock": 0,
+  "kind": "soldout",
+  "price": 239.99,
+  "shop": "magiccafe",
+  "status": "out_of_stock",
+  "url": "https://magiccafe.eu/product/magic-the-gathering-edge-of-eternities-counter-intelligence-commander-deck/"
  }
 ]
