@@ -4530,5 +4530,36 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/279380"
+ },
+ {
+  "at": "2026-12-29T12:18:18Z",
+  "cheapest": true,
+  "deck": "Edge of Eternities – Counter Intelligence",
+  "group": "cardstore-30218",
+  "id": "magiccafe-26671",
+  "inStock": 1,
+  "kind": "restock",
+  "price": 239.99,
+  "shop": "magiccafe",
+  "status": "in_stock",
+  "url": "https://magiccafe.eu/product/magic-the-gathering-edge-of-eternities-counter-intelligence-commander-deck/"
+ },
+ {
+  "at": "2026-12-29T12:18:18Z",
+  "best": {
+   "price": 449.99,
+   "shop": "wilczek"
+  },
+  "cheapest": false,
+  "deck": "Edge of Eternities",
+  "group": "magiccafe-26529",
+  "id": "magiccafe-26529",
+  "inStock": 2,
+  "kind": "price",
+  "old": 549.99,
+  "price": 579.99,
+  "shop": "magiccafe",
+  "status": "in_stock",
+  "url": "https://magiccafe.eu/product/magic-the-gathering-edge-of-eternities-commander-decks-set-2/"
  }
 ]
