@@ -1,22 +1,5 @@
 [
  {
-  "at": "2026-11-29T14:17:13Z",
-  "best": {
-   "price": 223.25,
-   "shop": "panmysza"
-  },
-  "cheapest": false,
-  "deck": "Final Fantasy Counter Blitz",
-  "group": "cardstore-29974",
-  "id": "cardtrader-322098",
-  "inStock": 6,
-  "kind": "notcheapest",
-  "price": 261.52,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/322098"
- },
- {
   "at": "2026-11-29T19:17:16Z",
   "best": {
    "price": 223.25,
@@ -4561,5 +4544,22 @@
   "shop": "magiccafe",
   "status": "in_stock",
   "url": "https://magiccafe.eu/product/magic-the-gathering-edge-of-eternities-commander-decks-set-2/"
+ },
+ {
+  "at": "2026-12-29T14:18:14Z",
+  "best": {
+   "price": 199.99,
+   "shop": "xjoy"
+  },
+  "cheapest": false,
+  "deck": "Modern Horizons 3 – Creative Energy",
+  "group": "cardstore-28942",
+  "id": "cardtrader-279380",
+  "inStock": 2,
+  "kind": "notcheapest",
+  "price": 200.03,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/279380"
  }
 ]
