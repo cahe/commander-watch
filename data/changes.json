@@ -1,22 +1,5 @@
 [
  {
-  "at": "2026-11-29T19:17:16Z",
-  "best": {
-   "price": 223.25,
-   "shop": "panmysza"
-  },
-  "cheapest": true,
-  "deck": "Final Fantasy Counter Blitz",
-  "group": "cardstore-29974",
-  "id": "cardtrader-322098",
-  "inStock": 6,
-  "kind": "cheapest",
-  "price": 201.61,
-  "shop": "cardtrader",
-  "status": "in_stock",
-  "url": "https://www.cardtrader.com/en/cards/322098"
- },
- {
   "at": "2026-11-30T00:17:15Z",
   "best": {
    "price": 189.0,
@@ -4561,5 +4544,74 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/279380"
+ },
+ {
+  "at": "2026-12-29T19:18:20Z",
+  "cheapest": true,
+  "deck": "Adventures in the Forgotten Realms Draconic Rage",
+  "group": "cardtrader-160507",
+  "id": "cardtrader-160507",
+  "inStock": 0,
+  "kind": "cheapest",
+  "price": 813.14,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/160507"
+ },
+ {
+  "at": "2026-12-29T19:18:20Z",
+  "cheapest": true,
+  "deck": "Dominaria United Painbow",
+  "group": "cardtrader-219611",
+  "id": "cardtrader-219611",
+  "inStock": 0,
+  "kind": "cheapest",
+  "price": 875.4,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/219611"
+ },
+ {
+  "at": "2026-12-29T19:18:20Z",
+  "deck": "The Lost Caverns of Ixalan Veloci-ramp-tor",
+  "group": "cardtrader-261731",
+  "id": "cardtrader-261731",
+  "inStock": 0,
+  "kind": "notcheapest",
+  "price": 1236.16,
+  "shop": "cardtrader",
+  "status": "out_of_stock",
+  "url": "https://www.cardtrader.com/en/cards/261731"
+ },
+ {
+  "at": "2026-12-29T19:18:20Z",
+  "best": {
+   "price": 319.99,
+   "shop": "magiccafe"
+  },
+  "cheapest": false,
+  "deck": "Secrets of Strixhaven Witherbloom Pestilence",
+  "group": "cardtrader-370597",
+  "id": "cardtrader-370597",
+  "inStock": 1,
+  "kind": "notcheapest",
+  "price": 321.85,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/370597"
+ },
+ {
+  "at": "2026-12-29T19:18:20Z",
+  "cheapest": true,
+  "deck": "Strixhaven – School of Mages – Whiterbloom Witchcraft",
+  "group": "cardtrader-154977",
+  "id": "cardtrader-154977",
+  "inStock": 0,
+  "kind": "price",
+  "old": 355.29,
+  "price": 335.09,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/154977"
  }
 ]
