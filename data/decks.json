@@ -1626,8 +1626,8 @@
  {
   "baseline": true,
   "box": "data/boxes/238387.webp",
-  "change": "price 1374.92 → 1376.54 zł",
-  "changedAt": "2026-12-29T14:18:14Z",
+  "change": "price 1376.54 → 1327.79 zł",
+  "changedAt": "2026-12-30T09:17:54Z",
   "cheapest": true,
   "deck": "masters-eldrazi-unbound",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -1638,9 +1638,9 @@
   "lowLogged": 1316.05,
   "name": "Commander Masters | \"Eldrazi Unbound\" Commander Deck",
   "pid": 238387,
-  "price": 1376.54,
+  "price": 1327.79,
   "recent": [
-   1376.54
+   1327.79
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1810,8 +1810,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246950.webp",
-  "change": "price 445.40 → 445.92 zł",
-  "changedAt": "2026-12-29T14:18:14Z",
+  "change": "price 445.92 → 489.84 zł",
+  "changedAt": "2026-12-30T09:17:54Z",
   "cheapest": false,
   "deck": "doctor-who-masters-of-evil",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1821,9 +1821,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/246950/show_universes-beyond-doctor-who-masters-of-evil-commander-deck-universes-beyond-doctor-who.jpg",
   "name": "Universes Beyond: Doctor Who | \"Masters of Evil\" Commander Deck",
   "pid": 246950,
-  "price": 445.92,
+  "price": 489.84,
   "recent": [
-   445.92
+   489.84
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1877,8 +1877,8 @@
  {
   "baseline": true,
   "box": "data/boxes/246953.webp",
-  "change": "price 201.96 → 202.20 zł",
-  "changedAt": "2026-12-29T14:18:14Z",
+  "change": "price 202.20 → 179.33 zł",
+  "changedAt": "2026-12-30T09:17:54Z",
   "cheapest": false,
   "deck": "doctor-who-paradox-power",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -1888,9 +1888,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/246953/show_universes-beyond-doctor-who-paradox-power-commander-deck-universes-beyond-doctor-who.jpg",
   "name": "Universes Beyond: Doctor Who | \"Paradox Power\" Commander Deck",
   "pid": 246953,
-  "price": 202.2,
+  "price": 179.33,
   "recent": [
-   202.2
+   179.33
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -1968,23 +1968,24 @@
  {
   "baseline": true,
   "box": "data/boxes/261731.webp",
-  "change": "sold out",
-  "changedAt": "2026-12-29T19:18:20Z",
-  "cheapest": false,
+  "change": "back in stock",
+  "changedAt": "2026-12-30T09:17:54Z",
+  "cheapest": true,
   "deck": "the-lost-caverns-of-ixalan-veloci-ramp-tor",
   "firstSeen": "2026-10-01T09:47:49Z",
   "group": "cardtrader-261731",
   "groupName": "The Lost Caverns of Ixalan Veloci-ramp-tor",
   "id": "cardtrader-261731",
   "image": "https://www.cardtrader.com/uploads/blueprints/image/261731/show_commander-the-lost-caverns-of-ixalan-veloci-ramp-tor-commander-deck-commander-the-lost-caverns-of-ixalan.jpg",
+  "lowLogged": 1236.16,
   "name": "Commander: The Lost Caverns of Ixalan | \"Veloci-Ramp-Tor\" Commander Deck",
   "pid": 261731,
   "price": 1236.16,
   "recent": [
-   null
+   1236.16
   ],
   "shop": "cardtrader",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/261731"
  },
  {
@@ -2082,8 +2083,8 @@
  {
   "baseline": true,
   "box": "data/boxes/265028.webp",
-  "change": "price 156.99 → 157.18 zł",
-  "changedAt": "2026-12-29T14:18:14Z",
+  "change": "price 157.18 → 166.22 zł",
+  "changedAt": "2026-12-30T09:17:54Z",
   "cheapest": true,
   "deck": "fallout-science",
   "firstSeen": "2026-10-01T10:09:12Z",
@@ -2094,9 +2095,9 @@
   "lowLogged": 133.59,
   "name": "Fallout | \"Science!\" Commander Deck",
   "pid": 265028,
-  "price": 157.18,
+  "price": 166.22,
   "recent": [
-   157.18
+   166.22
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2311,8 +2312,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279379.webp",
-  "change": "price 618.06 → 618.79 zł",
-  "changedAt": "2026-12-29T14:18:14Z",
+  "change": "price 618.79 → 574.47 zł",
+  "changedAt": "2026-12-30T09:17:54Z",
   "cheapest": true,
   "deck": "modern-horizons-3-eldrazi-incursion",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2323,9 +2324,9 @@
   "lowLogged": 525.01,
   "name": "Commander: Modern Horizons 3 |\"Eldrazi Incursion\" Commander Deck",
   "pid": 279379,
-  "price": 618.79,
+  "price": 574.47,
   "recent": [
-   618.79
+   574.47
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2423,8 +2424,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279476.webp",
-  "change": "price 562.78 → 563.44 zł",
-  "changedAt": "2026-12-29T14:18:14Z",
+  "change": "price 563.44 → 441.53 zł",
+  "changedAt": "2026-12-30T09:17:54Z",
   "cheapest": true,
   "deck": "outlaws-of-thunder-junction-desert-bloom",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -2435,9 +2436,9 @@
   "lowLogged": 398.9,
   "name": "Commander: Outlaws of Thunder Junction | \"Desert Bloom\" Commander Deck",
   "pid": 279476,
-  "price": 563.44,
+  "price": 441.53,
   "recent": [
-   563.44
+   441.53
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -2446,8 +2447,8 @@
  {
   "baseline": true,
   "box": "data/boxes/279477.webp",
-  "change": "price 666.75 → 667.53 zł",
-  "changedAt": "2026-12-29T14:18:14Z",
+  "change": "price 667.53 → 663.10 zł",
+  "changedAt": "2026-12-30T09:17:54Z",
   "cheapest": false,
   "deck": "outlaws-of-thunder-junction-grand-larceny",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2457,9 +2458,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/279477/show_commander-outlaws-of-thunder-junction-grand-larceny-commander-deck-commander-outlaws-of-thunder-junction.jpg",
   "name": "Commander: Outlaws of Thunder Junction | \"Grand Larceny\" Commander Deck",
   "pid": 279477,
-  "price": 667.53,
+  "price": 663.1,
   "recent": [
-   667.53
+   663.1
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3219,8 +3220,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370599.webp",
-  "change": "price 179.12 → 179.33 zł",
-  "changedAt": "2026-12-29T14:18:14Z",
+  "change": "price 179.33 → 179.11 zł",
+  "changedAt": "2026-12-30T09:17:54Z",
   "cheapest": true,
   "deck": "secrets-of-strixhaven-quandrix-unlimited",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3231,9 +3232,9 @@
   "lowLogged": 179.02,
   "name": "Commander: Secrets of Strixhaven | \"Quandrix Unlimited\" Commander Deck",
   "pid": 370599,
-  "price": 179.33,
+  "price": 179.11,
   "recent": [
-   179.33
+   179.11
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3242,8 +3243,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370630.webp",
-  "change": "price 152.97 → 153.15 zł",
-  "changedAt": "2026-12-29T14:18:14Z",
+  "change": "price 153.15 → 157.40 zł",
+  "changedAt": "2026-12-30T09:17:54Z",
   "cheapest": true,
   "deck": "marvel-super-heroes-wakanda-forever",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3254,9 +3255,9 @@
   "lowLogged": 153.89,
   "name": "Marvel Super Heroes | \"Wakanda Forever\" Commander Deck",
   "pid": 370630,
-  "price": 153.15,
+  "price": 157.4,
   "recent": [
-   153.15
+   157.4
   ],
   "shop": "cardtrader",
   "status": "in_stock",
