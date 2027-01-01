@@ -4269,5 +4269,17 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/314239"
+ },
+ {
+  "at": "2027-01-01T09:17:35Z",
+  "deck": "Streets of New Capenna Riveteers Rampage",
+  "group": "cardtrader-208727",
+  "id": "cardtrader-208727",
+  "inStock": 0,
+  "kind": "notcheapest",
+  "price": 668.92,
+  "shop": "cardtrader",
+  "status": "out_of_stock",
+  "url": "https://www.cardtrader.com/en/cards/208727"
  }
 ]
