@@ -4335,8 +4335,8 @@
  },
  {
   "baseline": false,
-  "change": "sold out",
-  "changedAt": "2026-12-30T14:17:50Z",
+  "change": "back in stock",
+  "changedAt": "2027-01-01T18:17:18Z",
   "deck": "star-trek-we-are-the-borg",
   "firstSeen": "2026-11-25T19:17:34Z",
   "group": "cardstore-31905",
@@ -4346,7 +4346,7 @@
   "pid": null,
   "price": 339,
   "shop": "frostmagic",
-  "status": "out_of_stock",
+  "status": "in_stock",
   "url": "https://frostmagic.pl/pl/products/commander-star-trek-we-are-the-borg-commander-deck"
  },
  {

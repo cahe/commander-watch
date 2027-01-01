@@ -4715,5 +4715,22 @@
   "shop": "cardtrader",
   "status": "in_stock",
   "url": "https://www.cardtrader.com/en/cards/352408"
+ },
+ {
+  "at": "2027-01-01T18:17:18Z",
+  "best": {
+   "price": 340.0,
+   "shop": "panmysza"
+  },
+  "cheapest": true,
+  "deck": "Star Trek We Are the Borg",
+  "group": "cardstore-31905",
+  "id": "frostmagic-commander-star-trek-we-are-the-borg-commander-deck",
+  "inStock": 3,
+  "kind": "restock",
+  "price": 339,
+  "shop": "frostmagic",
+  "status": "in_stock",
+  "url": "https://frostmagic.pl/pl/products/commander-star-trek-we-are-the-borg-commander-deck"
  }
 ]
