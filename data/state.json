@@ -7,7 +7,7 @@
   },
   "cardtrader": {
    "failStreak": 0,
-   "maxId": 400895
+   "maxId": 423296
   },
   "dragoneye": {
    "failStreak": 0,
@@ -38,14 +38,16 @@
    "maxId": 18320
   },
   "wilczek": {
-   "failStreak": 942,
+   "failStreak": 943,
    "maxId": 15690,
    "pausedUntil": "2027-01-02T09:17:35Z",
    "skip": 23
   },
   "xjoy": {
-   "failStreak": 0,
-   "maxId": 27109
+   "failStreak": 1,
+   "maxId": 27109,
+   "pausedUntil": "2027-01-01T21:17:32Z",
+   "skip": 1
   }
  }
 }
