@@ -1024,10 +1024,74 @@
    "shopPrice": null,
    "shopUrl": null
   },
+  "nauctis-the-sunken-realm-blood-in-the-water": {
+   "ctPrice": null,
+   "ctUrl": null,
+   "name": "Nauctis – The Sunken Realm – Blood in the Water",
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
+  },
+  "nauctis-the-sunken-realm-blood-in-the-water-premium": {
+   "ctPrice": null,
+   "ctUrl": null,
+   "name": "Nauctis – The Sunken Realm – Blood in the Water Premium",
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
+  },
+  "nauctis-the-sunken-realm-komplet-4-talii": {
+   "ctPrice": null,
+   "ctUrl": null,
+   "name": "Nauctis – The Sunken Realm – Komplet 4 talii",
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
+  },
+  "nauctis-the-sunken-realm-merfolk-regiment": {
+   "ctPrice": null,
+   "ctUrl": null,
+   "name": "Nauctis – The Sunken Realm – Merfolk Regiment",
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
+  },
+  "nauctis-the-sunken-realm-merfolk-regiment-premium": {
+   "ctPrice": null,
+   "ctUrl": null,
+   "name": "Nauctis – The Sunken Realm – Merfolk Regiment Premium",
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
+  },
+  "nauctis-the-sunken-realm-premium-komplet-4-talii": {
+   "ctPrice": null,
+   "ctUrl": null,
+   "name": "Nauctis – The Sunken Realm – Premium – Komplet 4 talii",
+   "shopName": "Frost Magic",
+   "shopPrice": 1250,
+   "shopUrl": "https://frostmagic.pl/pl/products/nauctis-the-sunken-realm-premium-edition-commander-decks-komplet-4-talii"
+  },
   "nauctis-the-sunken-realm-premium-set": {
    "ctPrice": null,
    "ctUrl": null,
    "name": "Nauctis – The Sunken Realm – Premium",
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
+  },
+  "nauctis-the-sunken-realm-seal-the-deal": {
+   "ctPrice": null,
+   "ctUrl": null,
+   "name": "Nauctis – The Sunken Realm – Seal the Deal",
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
+  },
+  "nauctis-the-sunken-realm-seal-the-deal-premium": {
+   "ctPrice": null,
+   "ctUrl": null,
+   "name": "Nauctis – The Sunken Realm – Seal the Deal Premium",
    "shopName": null,
    "shopPrice": null,
    "shopUrl": null
@@ -1039,6 +1103,22 @@
    "shopName": "Time4Magic",
    "shopPrice": 899.0,
    "shopUrl": "https://time4magic.pl/mtg-nauctis-the-sunken-realm-commander-deck-set-4"
+  },
+  "nauctis-the-sunken-realm-terrors-of-the-abyss": {
+   "ctPrice": null,
+   "ctUrl": null,
+   "name": "Nauctis – The Sunken Realm – Terrors of the Abyss",
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
+  },
+  "nauctis-the-sunken-realm-terrors-of-the-abyss-premium": {
+   "ctPrice": null,
+   "ctUrl": null,
+   "name": "Nauctis – The Sunken Realm – Terrors of the Abyss Premium",
+   "shopName": null,
+   "shopPrice": null,
+   "shopUrl": null
   },
   "outlaws-of-thunder-junction-desert-bloom": {
    "ctPrice": 564.61,
