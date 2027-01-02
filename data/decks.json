@@ -4687,8 +4687,8 @@
  },
  {
   "baseline": true,
-  "change": "price 209.00 → 240.00 zł",
-  "changedAt": "2027-01-01T00:17:52Z",
+  "change": "sold out",
+  "changedAt": "2027-01-02T13:17:27Z",
   "deck": "marvel-super-heroes-avengers-assemble",
   "firstSeen": "2026-10-02T14:29:54Z",
   "group": "cardstore-31272",
@@ -4698,7 +4698,7 @@
   "pid": null,
   "price": 240,
   "shop": "frostmagic",
-  "status": "in_stock",
+  "status": "out_of_stock",
   "url": "https://frostmagic.pl/pl/products/mtg-marvel-super-heroes-avengers-assemble-commander-deck"
  },
  {
