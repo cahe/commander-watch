@@ -4134,5 +4134,19 @@
   "shop": "frostmagic",
   "status": "in_stock",
   "url": "https://frostmagic.pl/pl/products/commander-star-trek-we-are-the-borg-commander-deck"
+ },
+ {
+  "at": "2027-01-02T09:17:18Z",
+  "cheapest": true,
+  "deck": "Nauctis The Sunken Realm | \"Blood in the Water\" Premium",
+  "group": "cardtrader-423293",
+  "id": "cardtrader-423293",
+  "inStock": 0,
+  "kind": "price",
+  "old": 554.97,
+  "price": 535.26,
+  "shop": "cardtrader",
+  "status": "in_stock",
+  "url": "https://www.cardtrader.com/en/cards/423293"
  }
 ]

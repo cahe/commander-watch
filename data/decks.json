@@ -2854,8 +2854,8 @@
  {
   "baseline": true,
   "box": "data/boxes/322106.webp",
-  "change": "price 668.65 → 726.64 zł",
-  "changedAt": "2027-01-01T19:17:32Z",
+  "change": "price 726.64 → 668.65 zł",
+  "changedAt": "2027-01-02T09:17:18Z",
   "cheapest": true,
   "deck": "final-fantasy-scions-spellcraft-collector-deck",
   "firstSeen": "2026-10-02T15:17:14Z",
@@ -2866,9 +2866,9 @@
   "lowLogged": 613.39,
   "name": "FINAL FANTASY: \"Scions & Spellcraft\" Commander Deck Collector's Edition",
   "pid": 322106,
-  "price": 726.64,
+  "price": 668.65,
   "recent": [
-   726.64
+   668.65
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3105,8 +3105,8 @@
  {
   "baseline": true,
   "box": "data/boxes/354096.webp",
-  "change": "price 175.49 → 175.44 zł",
-  "changedAt": "2027-01-01T19:17:32Z",
+  "change": "price 175.44 → 175.49 zł",
+  "changedAt": "2027-01-02T09:17:18Z",
   "cheapest": false,
   "deck": "teenage-mutant-ninja-turtles-turtle-power",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3116,9 +3116,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/354096/show_teenage-mutant-ninja-turtles-turtle-power-commander-deck-commander-teenage-mutant-ninja-turtles.jpg",
   "name": "Teenage Mutant Ninja Turtles: \"Turtle Power!\" Commander Deck",
   "pid": 354096,
-  "price": 175.44,
+  "price": 175.49,
   "recent": [
-   175.44
+   175.49
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3172,8 +3172,8 @@
  {
   "baseline": true,
   "box": "data/boxes/370597.webp",
-  "change": "price 322.51 → 326.95 zł",
-  "changedAt": "2027-01-01T19:17:32Z",
+  "change": "price 326.95 → 322.51 zł",
+  "changedAt": "2027-01-02T09:17:18Z",
   "cheapest": false,
   "deck": "secrets-of-strixhaven-witherbloom-pestilence",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3183,9 +3183,9 @@
   "image": "https://www.cardtrader.com/uploads/blueprints/image/370597/show_commander-secrets-of-strixhaven-witherbloom-pestilence-commander-deck-commander-secrets-of-strixhaven.jpg",
   "name": "Commander: Secrets of Strixhaven | \"Witherbloom Pestilence\" Commander Deck",
   "pid": 370597,
-  "price": 326.95,
+  "price": 322.51,
   "recent": [
-   326.95
+   322.51
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3606,8 +3606,8 @@
  {
   "baseline": true,
   "box": "data/boxes/400890.webp",
-  "change": "price 139.52 → 139.96 zł",
-  "changedAt": "2027-01-01T19:17:32Z",
+  "change": "price 139.96 → 139.52 zł",
+  "changedAt": "2027-01-02T09:17:18Z",
   "cheapest": true,
   "deck": "star-trek-klingon-fury",
   "firstSeen": "2026-10-01T09:47:49Z",
@@ -3618,9 +3618,9 @@
   "lowLogged": 126.72,
   "name": "Star Trek | \"Klingon Fury\" Commander Deck",
   "pid": 400890,
-  "price": 139.96,
+  "price": 139.52,
   "recent": [
-   139.96
+   139.52
   ],
   "shop": "cardtrader",
   "status": "in_stock",
@@ -3832,20 +3832,20 @@
  {
   "baseline": true,
   "box": "data/boxes/423293.webp",
-  "change": "listed",
-  "changedAt": "2027-01-01T19:17:32Z",
+  "change": "price 554.97 → 535.26 zł",
+  "changedAt": "2027-01-02T09:17:18Z",
   "cheapest": true,
   "deck": "nauctis-the-sunken-realm-blood-in-the-water-premium",
   "firstSeen": "2027-01-01T19:17:32Z",
   "group": "cardtrader-423293",
   "groupName": "Nauctis The Sunken Realm | \"Blood in the Water\" Premium",
   "id": "cardtrader-423293",
-  "lowLogged": 554.97,
+  "lowLogged": 535.26,
   "name": "Commander: Nauctis The Sunken Realm | \"Blood in the Water\" Commander Deck Premium Edition",
   "pid": 423293,
-  "price": 554.97,
+  "price": 535.26,
   "recent": [
-   554.97
+   535.26
   ],
   "shop": "cardtrader",
   "status": "in_stock",
